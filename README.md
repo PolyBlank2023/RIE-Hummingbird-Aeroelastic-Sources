@@ -1,8 +1,21 @@
-# A PteraSoftware–SHARPy Framework for Deformation-Informed Hummingbird Wing Design
+# ‘PteraSoftware–SHARPy’ framework for deformation-informed hummingbird wing design
 
 Research source release accompanying the Results in Engineering paper.
 Repository: https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources
-The final article DOI must be supplied by the authors; no DOI is inferred here.
+
+**Paper:** [Read on ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2590123026055106)
+| [DOI: 10.1016/j.rineng.2026.114503](https://doi.org/10.1016/j.rineng.2026.114503)
+
+An, J., Zou, J., Nan, Y., Lakany, H., Luo, Y., Zhu, Y., & Chen, Y. (2027).
+*Results in Engineering, 33*, 114503. The issue year is 2027; the DOI contains 2026.
+
+## Framework preview
+
+![Surface reconstruction schematic showing the prescribed geometry, mapped beam response and aerodynamic update](docs/images/surface-reconstruction.png)
+
+*Schematic surface reconstruction: prescribed cambered geometry, mapped beam
+response and the resulting aerodynamic surface. Shapes and arrows illustrate
+the method; they are not measured deformation.*
 
 ## What this repository contains
 
@@ -24,6 +37,20 @@ source-guard-required scientific bindings** identified in the archived audit.
 That claim concerns the selected file bindings, not all raw study data or a new
 solver validation. `provenance/RELEASE_CONTENTS.json` gives every selected file's
 archive path, original source path, byte size and SHA256.
+
+## Recorded wing loading and wake
+
+![Recorded Native-F5 wing loading and UVLM wake in oblique, top and front views](docs/images/wing-loading-and-wake.png)
+
+*Recorded Native-F5 state at 0.470 s, cycle 12, phase 270°. Wing colours show
+signed normal-load density; wake colours show age. This fixed-rig calculation
+uses zero physical ambient velocity and prescribed wake-marker transport
+(0, 0, −2) m/s. It is a UVLM result, not a viscous flow-field visualization.*
+
+These unmodified author-original figure previews accompany the linked article
+and are credited under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+See [image attribution and provenance](docs/images/README.md). The figure licence
+is separate from the MIT licence for code.
 
 ## Inspect and verify without running a solver
 
@@ -104,6 +131,9 @@ byte-for-byte intact; `THIRD_PARTY_NOTICES.md` identifies them.
 `LICENSE_STATUS.md` explains scope and the older archived packaging notes that
 predate this licence authorization.
 
-For citation, use the published article titled **A PteraSoftware–SHARPy Framework
-for Deformation-Informed Hummingbird Wing Design** and its author-confirmed final
-bibliographic record. This source repository has not been assigned a DOI.
+For citation, use **‘PteraSoftware–SHARPy’ framework for deformation-informed
+hummingbird wing design**, *Results in Engineering, 33* (2027), 114503,
+[doi:10.1016/j.rineng.2026.114503](https://doi.org/10.1016/j.rineng.2026.114503).
+See `CITATION.bib` for a BibTeX entry and `provenance/PAPER_METADATA.json` for the
+verified Crossref metadata. That DOI identifies the article; this source
+repository has not been assigned a separate DOI.

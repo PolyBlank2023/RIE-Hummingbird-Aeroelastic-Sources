@@ -11,3 +11,8 @@ PteraSoftware is a patched source snapshot based on upstream commit `9a186a1247f
 Original author/custom code and release tooling are MIT-licensed under the root
 `LICENSE`, following the author's 11 December 2026 authorization. See
 `LICENSE_STATUS.md` for scope and the treatment of historical packaging notes.
+
+The two unmodified author-original article previews in `docs/images/` are
+attributed to An, Zou, Nan, Lakany, Luo, Zhu and Chen under CC BY 4.0. Their
+source article is https://doi.org/10.1016/j.rineng.2026.114503; see
+`docs/images/README.md` for exact file hashes and image-specific attribution.

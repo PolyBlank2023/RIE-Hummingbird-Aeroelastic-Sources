@@ -1,7 +1,7 @@
 {
   "schema": "rie-local-github-source-staging-1",
   "createdUtc": "2026-12-11T03:20:40.188182+00:00",
-  "title": "A PteraSoftware\u9225\u63ddHARPy Framework for Deformation-Informed Hummingbird Wing Design",
+  "title": "A PteraSoftware鈥揝HARPy Framework for Deformation-Informed Hummingbird Wing Design",
   "state": "LOCAL_AUTHOR_REVIEW_ONLY_NOT_PUBLICLY_RELEASED",
   "sourceArchiveSha256": "e37489925100fe099eb6bd03d131057563854565e288146e83823cb43f68aab0",
   "sourceArchiveName": "Simulator_Source_and_Inputs_Rev65_v2.zip",
@@ -19100,18 +19100,18 @@
   "authoredFiles": [
     {
       "path": "README.md",
-      "bytes": 6303,
-      "sha256": "d537231809bd1e14691b97e85f6eb7446dfd032501bd76be7a07a8673a6e6fbe"
+      "bytes": 7912,
+      "sha256": "1be18758d8ee3761a9a9226647e477a73810118b0b66f19ed0d37ea9a6416134"
     },
     {
       "path": "LICENSE_STATUS.md",
-      "bytes": 1251,
-      "sha256": "07fa804fc86e39443552a0d6c8d69050f38e06a6b58751896c54dc343fb69f73"
+      "bytes": 1507,
+      "sha256": "55a4a5745b0d738aa889458294500ed3b64d55820cf218fb57a1dafa6e4b01c3"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 1297,
-      "sha256": "b4b3817398daa5d5d3c201fc5d66d9891be8f31d0b3f3c299ba4474fc9508a06"
+      "bytes": 1595,
+      "sha256": "dea9e8cf83ca132f3a573d5a44af572f54511178ccec0de922d05a32ba5025a2"
     },
     {
       "path": ".gitignore",
@@ -19147,6 +19147,31 @@
       "path": "LICENSE",
       "bytes": 1070,
       "sha256": "99b0d13b2d8fd04572d4303b3cdf6c42d156ceb5bf2e147bcf806c3b7e4952fa"
+    },
+    {
+      "path": "CITATION.bib",
+      "bytes": 469,
+      "sha256": "22090c900227488fe616f6f7a539d0ecddc6877869c439f7f6b631415d36822f"
+    },
+    {
+      "path": "docs/images/README.md",
+      "bytes": 2387,
+      "sha256": "301977ee92c3a0e81ac4ed0ab85469273d3fc516128daccbe438f0fcbf652804"
+    },
+    {
+      "path": "docs/images/surface-reconstruction.png",
+      "bytes": 247775,
+      "sha256": "41f007db0b5b2b7ce4378697eb056083fe15b8631ba3aae3e4c58fadbbaa7877"
+    },
+    {
+      "path": "docs/images/wing-loading-and-wake.png",
+      "bytes": 728060,
+      "sha256": "d4d26149b12d921048479ae834ef91358f67047318e79f1cda15512ce0bc5580"
+    },
+    {
+      "path": "provenance/PAPER_METADATA.json",
+      "bytes": 3913,
+      "sha256": "56400878598488609fbde9deb13ae40b05a3da223ed90747831b5be1335aa28b"
     }
   ],
   "requiredScientificBindingCount": 1905,
@@ -28703,5 +28728,17 @@
     "thirdPartyLicensesPreserved": true,
     "priorReviewManifestSha256": "31ead286da908323a25aeb29b43230a57f9e9e79e986732fe4c38702e8c0bb77",
     "scientificSourceBytesChanged": false
+  },
+  "paperAndPreviewUpdate": {
+    "createdUtc": "2026-12-11T14:35:32.164168+00:00",
+    "priorReleaseManifestSha256": "5807700370ed7b225245567511075852c780fd671b30e99511df30b40462ff68",
+    "DOI": "10.1016/j.rineng.2026.114503",
+    "publisherURL": "https://www.sciencedirect.com/science/article/pii/S2590123026055106",
+    "bibliographicIssueYear": 2027,
+    "previewLicense": "CC-BY-4.0",
+    "customCodeLicense": "MIT",
+    "figureOriginalBytesPreserved": true,
+    "scientificSourceBytesChanged": false,
+    "nativeSolverRun": false
   }
 }

@@ -1,0 +1,171 @@
+{
+  "DOI": "10.1016/j.rineng.2026.114503",
+  "title": [
+    "‘PteraSoftware–SHARPy’ framework for deformation-informed hummingbird wing design"
+  ],
+  "container-title": [
+    "Results in Engineering"
+  ],
+  "volume": "33",
+  "article-number": "114503",
+  "published": {
+    "date-parts": [
+      [
+        2027,
+        3
+      ]
+    ]
+  },
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0006-6390-8691",
+      "authenticated-orcid": false,
+      "given": "Jiabao",
+      "family": "An",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Junjia",
+      "family": "Zou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yanghai",
+      "family": "Nan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3079-0392",
+      "authenticated-orcid": false,
+      "given": "Heba",
+      "family": "Lakany",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yang",
+      "family": "Luo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yuyi",
+      "family": "Zhu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7960-8374",
+      "authenticated-orcid": false,
+      "given": "Yi",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "URL": "https://doi.org/10.1016/j.rineng.2026.114503",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2027,
+            3,
+            1
+          ]
+        ],
+        "date-time": "2027-03-01T00:00:00Z",
+        "timestamp": 1803859200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2027,
+            3,
+            1
+          ]
+        ],
+        "date-time": "2027-03-01T00:00:00Z",
+        "timestamp": 1803859200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            30
+          ]
+        ],
+        "date-time": "2026-11-30T00:00:00Z",
+        "timestamp": 1795996800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2590123026055106"
+    }
+  },
+  "publisherURL": "https://www.sciencedirect.com/science/article/pii/S2590123026055106",
+  "metadataSource": "https://api.crossref.org/works/10.1016/j.rineng.2026.114503",
+  "verifiedUtc": "2026-12-11T14:34:42.167318+00:00",
+  "scope": "Article metadata, not a DOI assigned to this software repository."
+}
