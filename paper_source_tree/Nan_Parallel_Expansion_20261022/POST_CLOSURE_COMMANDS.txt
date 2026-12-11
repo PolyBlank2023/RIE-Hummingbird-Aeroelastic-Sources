@@ -1,0 +1,61 @@
+POST-CLOSURE COMMANDS - ROOT ONLY; NOT EXECUTED BY SOURCE PREPARATION
+
+Use only after root has written the final real old-parent operational handover:
+D:/A_paper_revision_RIE/Nan_Parallel_Expansion_20261022/evidence/prior_campaign_drained_handover.json
+It must prove actual retained wrapper43956 exit1, lineage-bound realowner44824
+kernel1, all eight granted child exits0 (six designs +two historical probes),
+all old owned containers absent, original leases released and immutable prefence
+snapshots. Both drained designs need the original full scientific gates.
+Old failed aggregate/grant.running states are preserved honestly.
+
+1. Build six immutable prior references once using the frozen library API.
+Run this exact PowerShell block AFTER those closure facts exist:
+
+@'
+from pathlib import Path
+import json, runpy
+root = Path("D:/A_paper_revision_RIE/Nan_Parallel_Expansion_20261022")
+cfg = json.loads((root / "coordinator_config.json").read_text(encoding="utf-8"))
+api = runpy.run_path(str(root / "handover/closed_reference_set.py"))
+packet = api["prepare_closed_references"](
+    root / "evidence/prior_campaign_drained_handover.json",
+    cfg["referencedCaseNames"],
+    root / "evidence/verified_prior_design_references.json")
+print({"qualifiedPriorDesigns": len(packet["cases"]), "newRecordingsClaimed": packet["newRecordingsClaimed"]})
+'@ | & "D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe" -B -
+
+Expected: new evidence/verified_prior_design_references.json and derived closed
+hash cache. It refuses missing handover, incomplete/prefix/duplicate/changed
+cases, wrong lineage/actual exits and an existing reference output. No Native run.
+
+2. Root registers/runs the separate hidden one-shot retained Task Scheduler
+supervisor using the existing frozen action script:
+powershell.exe -NoProfile -NonInteractive -WindowStyle Hidden -File "D:/A_paper_revision_RIE/Nan_Parallel_Expansion_20261022/handover/run_scheduled.ps1"
+The script invokes the retained supervisor, which runs the exact Native command:
+"D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe" -B "D:/A_paper_revision_RIE/Nan_Parallel_Expansion_20261022/coordinator/parallel_study.py" --config "D:/A_paper_revision_RIE/Nan_Parallel_Expansion_20261022/coordinator_config.json" --launch
+Use that Native command through the retained supervisor/owned scheduled task,
+not an unretained tool-job launch. Source readiness is PARALLEL_SOURCE_READY.json
+SHA714df1bb7d1cbd4f68bd31d630f5bd8be030d41056c42ea94cdc2b16815fd966.
+Independent final review SHA4929695126c2b2e74553a124a0ecf979073d1828aeb6b60540d91a987d682059.
+
+Expected after actual launch: coordinator_owner.json/progress.json, retained launch
+and actual coordinator-exit receipts, logs/coordinator.stdout.log+stderr.log;
+fresh original Nan runs/p_<UUID>/campaign_owner.json and execution_receipt.json;
+three fresh c_<UUID> diagnostic outputs, actual3-container barrier and closed
+parallel_isolation_assessment.json. Only after all three native prefixes pass
+may up to3 of22 fresh design workers run. Final success0 requires six bound prior
+plus22 newly closed qualified designs =28 unique original design names.
+
+3. Supported future admission-stop command for THIS NEW owner only:
+& "D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe" -B "D:/A_paper_revision_RIE/Nan_Parallel_Expansion_20261022/handover/request_drain.py" --campaign-owner "<exact-new-campaign>/campaign_owner.json"
+Expected: evidence/drain_request.json, stopped future admissions, preserved pending
+names and naturally closed retained children. Actual code3/operationally_drained
+means incomplete; no design is terminated or declared successful by the request.
+
+Remaining root gates: actual old handover/six-reference qualification; owned task
+registration; fresh wrapper-to-real identity/lineage; actual three-way native
+probe results; resource admission for each new worker; new process-scoped awake
+guard; active-pointer handover; all22 actual full new case completions; all28 final
+offline admission. Whole-study data/plot/manuscript continuation is separate.
+No actual new Native run, live fence, task registration or pointer mutation was
+performed by this source-preparation agent.

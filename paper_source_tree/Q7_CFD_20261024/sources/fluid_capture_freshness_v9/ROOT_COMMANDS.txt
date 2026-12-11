@@ -1,0 +1,40 @@
+ROOT COMMANDS - V9 held-file freshness fluid-only workflow
+
+These are templates, not executed commands or evidence. Replace every <PLACEHOLDER> with an actual verified path/binding. Do not create review/admission/result files by copying an example. All operational guard/admission/launch/wait actions belong to root. This documentation performs no current-machine query or lifecycle action.
+
+Known fixed source
+Root writer: Q/analysis/prepare_held_freshness_v9_fluid_root_20261025.py
+Frozen writer SHA256:8b79e9086ed16de7d2d524ab52250c9d627a221fce41bdf98eb4d865d9ef1740 (29078B).
+Its used V2 base00b5f5a3 and exact derivative manifest remain immutable. Writer author checks passed117 source/file/memory-fixture assertions. Final independent writer review remains a separate gate and must bind this exact writer. Operational use also waits for the ACTUAL final V9 SOURCE_READY/native fixture and independent V9 source review. This file does not state those gates passed.
+
+PowerShell interpreter variable:
+$AnsysPy = 'C:\Program Files\ANSYS Inc\v261\commonfiles\CPython\3_10\winx64\Release\python\python.exe'
+
+1. Source-only defaults (no engine/admission/native handles)
+& $AnsysPy -X utf8 -B '<Q>\analysis\prepare_held_freshness_v9_fluid_root_20261025.py'
+& $AnsysPy -X utf8 -B '<Q>\sources\fluid_capture_freshness_v9\check_owned_temp_handles.py'
+& $AnsysPy -X utf8 -B '<Q>\sources\fluid_capture_freshness_v9\freshness_fluid_runner.py'
+The driver default requires real frozen readiness first; a missing readiness file is a stop, not a result or permission to bypass a gate.
+
+2. Package author/native-fixture phase, only when expressly authorized
+& $AnsysPy -X utf8 -B '<Q>\sources\fluid_capture_freshness_v9\check_owned_temp_handles.py' --test-owned-temp
+& $AnsysPy -X utf8 -B '<Q>\sources\fluid_capture_freshness_v9\freeze_ready.py' --freeze --native-receipt '<ACTUAL_FINAL_NATIVE_RECEIPT>'
+Use the retained actual receipt for the exact final source, including handle-open/close/share-denial and confined cleanup outcomes. Preserve unsuccessful/earlier receipts. Independently review the frozen package before any operational admission. A temporary-file fixture is not CFD qualification.
+
+3. Root-only fresh operational admission, after every source/review gate passes
+& $AnsysPy -X utf8 -B '<Q>\analysis\prepare_held_freshness_v9_fluid_root_20261025.py' --prepare --output '<NEW_OUTPUT_DIRECTORY_UNDER_Q_ANALYSIS>' --preparation '<EXACT_QUALIFIED_V8_PREPARATION_PATH>' --command-exit '<GENUINE_V8_QUALIFICATION_TERMINAL0_WITNESS>' --registration-admission '<EXACT_USED_V8_REGISTRATION_ADMISSION>' --namespace-review '<ACTUAL_FROZEN_V8_SOURCE_REVIEW>' --capture-review '<ACTUAL_FROZEN_V9_SOURCE_REVIEW>' --writer-review '<ACTUAL_INDEPENDENT_V9_ROOT_WRITER_REVIEW>'
+
+--namespace-review is the existing V8 package review. --capture-review is the distinct V9 held-freshness package review. --writer-review binds the new root writer itself; no field substitutes for another.
+The predecessor inputs must be the exact already qualified V8 preparationcdb2ca6b, terminal witness0b014ead (retained qualification command64597/exit0), registration admissionbf2416b7 and independent assessment33751bba. Four failed p02 fluid steps cannot satisfy them. No serial or mesher repeat is requested.
+
+This explicit root action performs fresh original full guards and floors, all old controller coverage plus freshness_fluid_runner.py, exact current kernel PID/birth and recorded-port absence checks for the previous three recovery owners, both qualified V8 owners and failed V8 fluid owner11744/birth134374006085299564/port59390 (recorded success=false, natural0). It preserves the original loss/orphan proof and never moves a lock. It creates a new source-bound admission within the unchanged same-host/boot300s validity window, then calls V9 driver.admission only for validation. A passing preflight does not launch fluid or establish a CFD result.
+
+4. Root-only separately authorized immediate bounded launch
+& $AnsysPy -X utf8 -B '<Q>\sources\fluid_capture_freshness_v9\freshness_fluid_runner.py' --run --admission '<ACTUAL_ADMISSION_FROM_SUCCESSFUL_FRESH_V9_PREFLIGHT>'
+
+Run through the retained tool execution lifecycle. Save the actual start result/session ID, every same-session nonterminal observation with original output, and the genuine terminal tool result. Wait for natural completion and actual owner closure; preserve stdout even when the final actualFluidReceipt line arrives in a nonterminal poll followed by an empty terminal result. Use only the actual returned session ID for later waits. Do not detach, kill/restart, invent exit0 from elapsed time or an empty poll, or infer completion from a timeout. A terminal1 or failed owner remains failed; preserve partial data and report it for a new decision.
+
+Before declaring success require genuine command terminal0, successful normal retained Fluent launcher0/owner closure, exact final wrapper/source/bindings, complete100-step body, and every required held freshness/cleanup, geometry, callback, mesh and residual record. Source readiness and natural process closure alone do not mean100 strict residual passes. No full-cycle, grid independence, GCI/order, wall-normal independence or physical accuracy claim follows.
+
+5. Assessment handoff only after a genuinely closed new V9 result
+Do not run the existing closed-V8 consumer on the new V9 wrapper. Prepare/review a distinct honest V9 consumer that preserves the new wrapper/held-proof provenance and uses the unchanged original V2 scientific body only after source/owner/root-terminal gates. No result paths, postprocess authorizations, plots, manuscript edits or promotions are supplied by this template.

@@ -1,0 +1,108 @@
+V6 SOURCE-ONLY PRIVATE-NAMESPACE REPAIR; NO ENGINE HAS BEEN RUN HERE
+
+The actual V5 --prepare attempt returned exit1/toolchunk4185b1 before recipe
+dispatch, Owner construction or Fluent launch. The ModuleType name was
+overwritten by legacy.run.__globals__ before V5 inspected recipe.__name__.
+This was a source startup failure, not a numerical/mesh failure or old owner
+closure. Preserve frozen V5 and its actual failure/admission records unchanged.
+
+Actual failure proof:
+ Q/analysis/actual_V5_pre_engine_startup_failure_20261025.json
+ SHA934b1b890d4d4c816d0637906b83a00d492a642f51a6cb341b9700a7d6213b27
+It preserves actual exit1/trace,no recipe dispatch,no Owner/engine/new result,
+old outcome unknown and unchanged source. V6 binds this exact proof plus its
+genuine failed admission; it never turns that failure into a successful run.
+
+Minimal change:
+ namespace_recovery.build_recipe holds an independent stable name constant,
+ checks it is unused, copies legacy globals, THEN restores __name__ to that
+ constant, registers precisely sys.modules[constant], checks key/name/globals
+ agreement and constructs the exact V2 run.__code__/defaults/closure.
+ The rank16 helper=sys.modules[__name__] therefore resolves this private module.
+ All other scientific helper globals remain the exact V2 references; only the
+ already-reviewed admission,Owner metadata,codec and generic-copy substitutions
+ remain. No global frozen module is monkeypatched by production code.
+
+Common helper delegates V5 pre_admission UNCHANGED. All V2/V3/V4/V5 source and
+independent-review bindings,actual old-execution-loss proof,current same-host/
+boot300s clearance,Native/Docker/no engines/controllers/ports/exclusive lock,
+physical20/commit18/disk50GiB launch and commit12/disk50GiB runtime floors stay.
+No lock/proof/admission/process action is performed by source authoring/tests.
+
+Old retained92903 tool/owner exits remain UNKNOWN; old b47 attempt remains
+scientifically incomplete. Only actual first user-approved child25864 exit1
+is preserved; no second interruption or historical normal closure is claimed.
+Prime parent1/server3221225786,old generic compiler0 and forced runtime1 remain
+explicit. Baseline600-inner99/100 remains a finite diagnostic,not a strict pass.
+
+Fresh serial then16 owners BOTH require successful natural normal0, actual
+retained waits/release/engine absence,complete new material/serial boundary
+union,1e-12m geometry,positive volume/quality>=.01,64routes,100mesh-only preview,
+genuine quiescentT0 case+data restoration and fresh registration. No physics,
+mesh,threshold,residual/marker gate or original execute_fluid body changes.
+Separate fluid remains16ranks/100us/100steps/600inner only after actual gates.
+No new mesher,compiler,queue,longer cycle,accuracy or independence claim.
+
+CPU/file-only defaults (installed ANSYS Python3.10):
+ python -B register_namespace_recovery.py
+ python -B namespace_fluid_runner.py
+ python -B -m unittest -v test_namespace
+ python -B freeze_ready.py --freeze
+The freeze runs V6 dispatch regressions and unchanged V5 gate regressions with
+process/kernel/network APIs blocked. Regression calls registration.run through
+actual private FunctionType construction and actual V2 code into mocked
+admission; separately verifies the exact rank16 sys.modules[__name__] lookup.
+No mocks are used in production admission or actual engine paths.
+
+ROOT-ONLY FUTURE REGISTRATION, after real reviewed evidence/fresh validation:
+ python -B register_namespace_recovery.py --prepare --admission NEW_V6.json
+
+Keep ALL V5 admission keys and exact bindings,including ownerLossSourceReadiness
+V5b6744b10 and ownerLossIndependentReviewV5a986a85a,oldExecutionLossProof and
+fresh rootCurrentOwnershipClearance. Add:
+ namespaceSourceReadiness:actual V6 SOURCE_READY.json binding
+ namespaceIndependentReview:actual q7-private-namespace-recovery-source-review-v6
+   receipt,passed:true,sourceReadiness actual V6,engineLaunched:false
+ priorV5NamespaceFailure:the exact934b1b89 actual failure binding above
+ namespaceRepairIsProceduralOnly:true,priorV5FailureIsNotNumerical:true.
+Use NEW checkedUtc/computerName within300s and NEW actual driverSource.
+Registration schema:authorized-q7-namespace-recovery-registration-v6
+rootAuthorizedMeshOnly:true,steps100,dtS.0001,
+boundedDiagnosticDespiteResidualMisses:true. No old V4 closure substitution.
+Do not rerun a lock-preservation writer already actually executed; root must
+reuse its genuine historical loss/orphan evidence and refresh current guards.
+
+Readiness events/file layout retain the exact original Owner behavior:
+ fresh16_ready is printed for BOTH ranks; read processorCount1/16 in actual
+ NEW console_stage.json. Preserve immutable snapshots because that file changes.
+ Actual output/runtime/token/launcher PID+creationFILETIME+image/port/Cortex and
+ the NEW retained tool session/chunk must be observed,never copied from b47.
+ actual_refined_preparation_receipt.json precedes16 closure and is not terminal.
+
+Only after BOTH NEW normal owners0 does V6 create in the new16 output:
+ actual_namespace_recovery_preparation_receipt.json
+ schema actual-namespace-recovery-independent-Fluent-preparation-v6.
+It binds actualSerialOwnerExit,actualParallelOwnerExit,actualV2RecipePreparation,
+actualSerialCaptureReuse,actualPreview,actualFinalRegistration,
+actualInitializedCaseData,rootAdmission,old loss proof and actual V5 failure.
+Generic-copy receipt retains its honest V4 readiness; wrapper uses V6 readiness
+and originalV5Readiness binds the unchanged V5 source envelope.
+Final stdout key:namespaceRecoveryPreparation. Root must still retain the NEW
+actual parent terminal exit_code/chunk/session_id and independently verify it.
+
+LATER SEPARATE ROOT-ONLY FLUID:
+ python -B namespace_fluid_runner.py --run --admission NEW_FLUID_V6.json
+schema:authorized-q7-namespace-recovery-fluid-v6
+rootAuthorizedFluidPilot:true,steps100,dtS.0001,maxInnerIterations600,
+namespacePreparationReceipt:actual V6 wrapper above,
+preparationReceipt:wrapper.actualV2RecipePreparation,
+preparationOwnerExit:wrapper.actualParallelOwnerExit.
+Use the same oldExecutionLossProof and priorV5NamespaceFailure as preparation,
+fresh clearance/admission,all older source/review bindings and new V6 bindings.
+The V6 fluid consumer requires the actual V6 wrapper/source/readiness and both
+normal owners plus all exact original V2 scientific predicates. V5 wrappers are
+not relabelled or silently accepted. The actual fluid wrapper schema is
+actual-namespace-recovery-bounded-fluid-result-v6,with actual underlying V2
+fluid result and actual normal16owner links. No actual fluid result exists now.
+
+No active/released manuscript,figure or earlier result is changed by V6.

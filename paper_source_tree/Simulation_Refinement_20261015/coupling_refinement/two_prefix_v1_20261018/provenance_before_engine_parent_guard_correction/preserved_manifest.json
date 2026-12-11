@@ -1,0 +1,33 @@
+{
+  "reason": "Preserve25check package before peer hostengine-parent exemption correction",
+  "files": {
+    "owner_support.py": {
+      "sha256": "b3215657a0be899bc603462f156a7dc39702869f6c384935e9aff844e26c60f8",
+      "bytes": 10600
+    },
+    "source_checks.py": {
+      "sha256": "b51d378487e7908a59952a71257ce08ab07ff50b0610a475fc7409c51d92de90",
+      "bytes": 10232
+    },
+    "source_checks.json": {
+      "sha256": "642ce760f8e24fba9d8e7a60c6cc2c441f4405d5e55c8b707c1783ee82d2a590",
+      "bytes": 242
+    },
+    "source_checks_actual_terminal.json": {
+      "sha256": "b487139812f7de0009693b8c99eb365d4790dafe5d9cb2a38deddd3e5b6f7ff9",
+      "bytes": 180
+    },
+    "source_readiness.json": {
+      "sha256": "390efa58635f871292f21f3e8f29c0d90c2d385e602c56648566825021660830",
+      "bytes": 4033
+    },
+    "dry_plan.json": {
+      "sha256": "451ad5afc5b5a15a3dd0e64f47b85ea2cbb30333ef0bf750a53b91a7190860eb",
+      "bytes": 603140
+    },
+    "actual_dry_plan_terminal.json": {
+      "sha256": "d3dcd1f7265e640d8d952fdcb8f87fdf6a090ab87b8d2161965c5bcb5386f33e",
+      "bytes": 196
+    }
+  }
+}

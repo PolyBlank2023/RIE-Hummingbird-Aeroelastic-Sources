@@ -1,0 +1,44 @@
+Prospective runtime pool12 adapter: one fresh EV64032-interval prefix only.
+No native prefix has been launched by this preparation.
+
+Native source, mathematical method, force signs/all six loads, gravity/inertia,
+materials, moving-root deformation, exact elastic-rate profile, panel/wake
+settings, four structural quarters and stopping tolerances stay frozen. The
+fresh_environment function is copied from exact run_candidate.py and AST-
+checked to differ ONLY by NUMBA_NUM_THREADS string4->12. BLAS/MKL/OMP remain1;
+the existing proven short-D cache function is retained. Pool12 is set before
+frozen imports in this fresh CLI and ACTUAL numba.config pool12 is recorded
+before any aerodynamic kernel import on a future launch.
+
+Kernel evidence: actual isolated_wake_kernel_v2 run_20261018T100932Z_e7a252f4,
+actual exit0, all960velocity components exactly equal at pools4/8/12, singularity
+counts exact, warm kernel ratio12=2.395080484. This is not a whole-run speedup.
+Its code/readiness/actual terminal/arrays are hash-bound, as are the exact
+original prefix p_0d318fbd83e745b8/c_4648cbc1c8824d46 and historical prerequisite
+family/component campaigns. No old record or native identity is reused.
+
+Future root command, after fresh resource/process/ownership checks:
+& 'D:\RIE_runtime_20261014_235156\native_venv\Scripts\python.exe' -B 'D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\parallel12_v1_20261018\run_prefix.py' --wall-budget-s 600 --launch
+
+Omit --launch for a dry plan. Original resource admission is retained (20GiB
+physical,18GiB commit,50GiB D), fresh Docker inventory and all native ownership
+locks plus this adapter's own exclusive lock. Results go to a NEW original-EV
+runs/p12_<fresh>/c_<fresh> so frozen backend output guards remain unchanged.
+One retained command runs only32intervals/33frames/129quarters, not three cycles.
+
+Only AFTER actual retained exit0 and owned native closure, root saves the tool
+terminal as campaign/actual_retained_tool_terminal.json and runs:
+& 'D:\RIE_runtime_20261014_235156\native_venv\Scripts\python.exe' -B 'D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\parallel12_v1_20261018\analyze_prefix.py' --campaign 'D:\ACTUAL_NEW_EV_RUN_CAMPAIGN'
+
+The analyzer verifies source/config/actual closure, frozen replay and endpoint
+interface gates; compares all numeric/boolean accepted frame fields0..32 plus
+all endpoint and129quarter CSV data using frozen abs1e-12+rel1e-10. Only known
+structuralGuard capture metadata and elapsed timings are excluded. Nonnumeric
+provenance labels are not physical numeric data; source/config identities are
+separately bound. Any mismatch is a failed admission, preserved for diagnosis.
+
+Future temporal320 pool12 wrapper remains pending, not implemented/admitted,
+until that ACTUAL fresh prefix passes. Existing temporal15/source6 baseline
+proofs remain historical; they are not relabeled as new pool12 evidence. No
+automatic long study, general/three-cycle thread equivalence or physical
+validation is claimed by this short prefix.

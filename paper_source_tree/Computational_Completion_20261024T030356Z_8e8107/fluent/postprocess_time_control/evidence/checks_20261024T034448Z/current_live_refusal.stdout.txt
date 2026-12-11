@@ -1,0 +1,1 @@
+{"analysisAdmitted": false, "error": "New pilot closure/end receipts absent; no new raw history admitted", "solverLaunched": false}

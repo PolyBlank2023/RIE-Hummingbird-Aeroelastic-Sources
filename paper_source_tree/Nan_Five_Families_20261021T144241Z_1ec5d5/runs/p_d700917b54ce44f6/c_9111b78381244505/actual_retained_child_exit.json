@@ -1,0 +1,26 @@
+{
+  "schema": "actual-retained-isolated-nan-child-exit-v1",
+  "completedUtc": "2026-10-24T01:56:02.321967+00:00",
+  "actualChildPid": 40712,
+  "actualExitCode": 0,
+  "actualRetainedPopenWaitReturned": true,
+  "command": [
+    "D:\\RIE_runtime_20261014_235156\\native_venv\\Scripts\\python.exe",
+    "-B",
+    "D:\\A_paper_revision_RIE\\Nan_Parallel_Expansion_20261022\\workers\\run_worker.py",
+    "--case",
+    "nan_w68_beta18_f20",
+    "--output",
+    "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\runs\\p_d700917b54ce44f6\\c_9111b78381244505",
+    "--campaign-owner",
+    "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\runs\\p_d700917b54ce44f6\\campaign_owner.json",
+    "--worker-token",
+    "fc191c34001047a68dd0e60b8af4319b",
+    "--launch",
+    "--control",
+    "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\runs\\p_adc80022de8b4da7\\c_7c2deda1a1cd4afb"
+  ],
+  "workerToken": "fc191c34001047a68dd0e60b8af4319b",
+  "campaignToken": "nanp_9d52ae7894cd4dfcbce668ebbe019101",
+  "output": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\runs\\p_d700917b54ce44f6\\c_9111b78381244505"
+}

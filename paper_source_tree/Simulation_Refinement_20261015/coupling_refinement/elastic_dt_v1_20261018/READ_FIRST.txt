@@ -1,0 +1,83 @@
+ELASTIC-RATE TEMPORAL320 vs EXISTING CLOSED640 — SOURCE READY, NO NEW NATIVE RESULT
+
+Priority
+This study fills the missing actualelastic-rate320/640 temporal comparison before
+broadAR/frequency labels. It calls the exact existing elastic_velocity_v1 backend
+API; no numerical backend,physicalmodel,force/velocity/wake kernel,uniformbeam,
+sourceproject,historicalresult or activecamber source isedited orcopied.
+
+Exactcase
+Fresh320steps/cycle x12cycles at25Hz;3840nativeintervals,3841frames,15361actual
+acceptedquarterrows; nativeh125us,structuralh31.25us. Existingreference640x12
+l_5faaf4fb26764c8d/c_878f71703d0e40c5,identity
+elasticlong1_20261016T234353Z_5faaf4fb26764c8d97f6f12d07900220 remainsclosedand
+read-only; no rerun,oldPIDresume,recordingIDreuseorresultrepublication.
+Sourcecontract proves exactlysixresolvedkeys differ:steps_per_cycle,native/structural
+resolveddt,interval/framecount andwake rows640vs1280. Allphysicalinputs,.48shorizon,
+20x8panels,10beamelements,fourrealquarters,2physicalwakeperiods=.08s,signedloads,
+gravity/frameinertia,J/Jdot,SHARPy andAitken/tolerances remainidentical.
+
+Invocation(onefreshownedretainednativecommand;ROOTchoosesadmissionaftercurrentstudy)
+Dryplan:
+ & 'D:\RIE_runtime_20261014_235156\native_venv\Scripts\python.exe' -B 'D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\elastic_dt_v1_20261018\run_temporal320.py'
+Native:
+ & 'D:\RIE_runtime_20261014_235156\native_venv\Scripts\python.exe' -B 'D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\elastic_dt_v1_20261018\run_temporal320.py' --launch
+Outputs are fresh elastic_velocity_v1/runs/t_<new>/c_<new>,requiredbyoriginalbackend
+containment. Newwrapper/sources/receipts stay in this separateelastic_dtbranch.
+Wait actualnativecommandexit; record actual_retained_tool_terminal.json in its
+campaign. Onlythenrun closedrecordofflineanalysis:
+ & 'D:\RIE_runtime_20261014_235156\native_venv\Scripts\python.exe' -B 'D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\elastic_dt_v1_20261018\analyze_temporal.py' --case '<actualcasepath>'
+Noautomaticfollowingnativecase.
+
+Resources/ownership
+8GiBphysical,6GiBcommit,50GiB Dfree beforefreshadmission; originalglobal/candidate/long
+andnewcamber/AR/temporal locks; runningnativeDocker inventorymustbeempty. Caches/temp
+freshD: viaoriginalshortpathpolicy; host24hguard. Expected320cost~8.23h/~9.74GiBraw
+fromexisting64016.46h/19.48GiB,indicativeonly. Alltrial/acceptedfailuresremainretained.
+
+ScopedoperationalI/Oguard
+Originalbackend hasnoexternalbudgetcallback. Its numericalsource remainsbyteidentical.
+Onlyfreshloadedmodule.backend.gzip isassignedScopedGzipProxy,delegatingoriginalgzip;
+stdlibgzip.open isnevermutated. Beforewriteropenandboundedwriteitchecks16GiBfree.
+Maximumuncompressedwrite256MiBplusdeflateoverhead is~1/64ofreserve;largerwriteisfailed
+operationally beforewrite. Flush/close/trailer andplainfailure/ownershipreceipts areallowed
+withinreserve,so alreadywrittenprefixcanclosevalidly. Proxyisrestoredinfinally.
+ThisisNOTaprecommitresourceguarantee:acceptedwritecanhappenAFTERaero.accept. Areserve
+failurethere isafailedincompletecase withpreservedcommittedprefix andcleanownedworker
+closure,neverreportedcompleted. Native/sourcecriteriaandactualwrittenvalidbytesunchanged.
+
+Offlineassessment
+Requiresactualcoarsecommandterminal0,releasedownership,workerexit0/absence,completehorizon,
+smalloutputhashes/exactnativequarter andelastic-rateA/B/Areplays,exactsourceclosurematching
+existingclosedfinecase. Keepsactualindependentleft/right sixsignedloadsandtotals.
+Uses unchanged canonicalpiecewise-linear signedstatistics andcriteria:finalmeanscycles10–12
+(excludesstartup),unshiftedfinalcyclewaveform160phaseintervals,mean2%/waveform5%,separate
+.0001Nfloors; periodicity at4,6,8,12 usingexisting2%/.0001Nlimits. Reportsall18signedchannels
+descriptively; liftcriteriaremainsoledeclaredpairthresholds.
+Source-bindingruntimeprovenance explicitly saysseparatelyclosedcampaigns,sameexactnumerics;
+we do not copytheolderanalysisclaimofonesharedfamilyprocess.
+
+Spectrum
+Native endpointcoarse8kHzsampling/Nyquist4k,fine16k/Nyquist8k. Commonordinarycomparison
+is[0,4kHz),500Hzdisjointbands. Coarse4kNyquistbinisseparatelyreportedbecauseone-sided
+weight/aliasing differfromfineinteriorbin. Neverclaimcoarse4–8kHzbandisresolvedorzero.
+Nativequarterscoarse32kHz/Nyquist16k,fine64k/Nyquist32k:common[0,16kHz),edgesseparate.
+Fullnative500Hzbandseachexistingresolutionarealsoretained,includingfine-only23–25kHz
+residualgrowth; nothingabovecommonrangeiscomparedtofabricatedcoarsezeros.
+Nativecompletecycle FFTs useexactParseval,unfiltered/unshifted,no window/detrend/fittedphase.
+Cycle3to12growthdescriptiveonly,no newstabilitythreshold.
+
+Deliverablesafteractualcompletion
+analysis_temporal/assessment.json andfinal_cycle_phase_waveforms.csv. Temporalmean/wave
+andperiodicityflagsremainseparatefromnativeFSIstability,physicalvalidationandsecondorder
+claims(allfalse). Twolevels do notestablishasymptoticorder/Richardsonuncertainty. Existing
+finegrowingderivativeband caveatremains. ThisdoesnotcalibratePI/rods,validateviscousCFD,
+produceCI/SobolindicesorqualifybroadARrankingsalone.
+
+Sourceverification
+15actualnon-native tests passed,exit0,24.564s:exactphysicalconfig/timecontract,
+actualquarterclocks/physicalwakeperiods,existingfineidentity/replays/sourceclosure,
+unchangedcriteria,manufacturedsignedpassing/failingpairsandstartupexclusion,
+validcommonNyquistcutoffs/fine-onlybands,scopedgzipreadthrough/bit-identicalvalidbytes,
+resourceabortfinallyclosure/validprefix,maximumwritebound,globalmoduleunchanged.
+See test_terminal_receipt.json andsource_readiness.json. Noneis a newnativeresult.

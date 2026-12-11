@@ -1,0 +1,120 @@
+NEW Q7 refined-material mesh and motion source, 24 October 2026
+
+This folder is independent of every old mesh, manuscript and recording.
+No solver or mesher has been launched by the source preparation. SOURCE_READY
+and the fixture test receipt report source/fixture evidence only.
+
+Geometry
+The original 20x8 native bilinear panels per wing are each subdivided2x2 in
+material coordinates:40x16 subpanels and2560 physical triangles across both
+wings. Shared material-edge nodes are welded;1394 wing vertices plus2080
+unchanged outer vertices give3474 input nodes. The4156 outer triangles and
+their coordinates/orientation remain identical modulo renumbering. Source
+motion, its7681knots,0-0.48s clock, zero thickness and zero offsets are intact.
+
+The new polygonal surface is NOT identical to the old640triangle surface.
+Full recorded-window same-parameter bilinear-to-triangle position bounds are
+38.13470442546um(old) and9.533676106365um(new). These are geometric bounds,
+not normal-angle, aerodynamic-force, mesh-quality or physical-error bounds.
+
+Prime
+The proven TET/build/RPC/binary-readback bodies are reused read-only, with
+fresh input namespace and an exact new complete-carrier verifier. Wing-local
+soft target1mm,growth1.15,bulk cap20mm; no prisms or declared first-cell height.
+Initial import must preserve all oriented wing and outer triangles. The
+known post-volume outer-only winding reversal is allowed explicitly; changed
+wing faces/nodes or undeclared surface remeshing fail. Outputs remain
+UNQUALIFIED until separate actual Fluent quality/motion gates succeed.
+
+Executable stages, NEVER run concurrently with baseline or other solvers
+Use ANSYS's installed Python3.10 for engine stages; the native3.13 Python was
+used for the offline geometry/fixture tests. Default invocations are dry.
+
+1. run_prime_refined.py --launch --admission <fresh-root-admission.json>
+   Admission schema authorized-q7-refined-material-mesh-only-v2 requires:
+   rootAuthorizedMeshOnly:true,driverSource and sourceReadiness bindings;
+   checkedUtc within300s,computerName;closedBaselineOwner and closedBaselineEnd
+   bindings(actual normal exit0, all100 finite actual steps, positive-volume
+   and unchanged minOrth>=.01);boundedDiagnosticDespiteResidualMisses:true;
+   independentSourceReview. Any residual misses remain explicit and do not
+   become passes. No400step/fullcycle admission is provided by this source.
+   The independent review must have schema
+   q7-refined-mesh-independent-source-review-v1,passed:true,engineLaunched:false,
+   and sourceReadiness bound to SOURCE_READY.json. Other reviewer observations
+   and test receipts may be included. All bindings use path,bytes,sha256.
+   Actual output receipt is in Q7_CFD_20261024/runs/refined_prime_<fresh id>.
+   Actual candidate mesh is a new direct child current_volume_<id> here,
+   retained by the unchanged builder containment contract. No old file changes.
+
+2. run_refined_registration.py --prepare --admission <fresh-root-admission.json>
+   Schema authorized-q7-refined-registration-preview-v2; driverSource,
+   sourceReadiness,independentSourceReview,checkedUtc,computerName,
+   rootAuthorizedMeshOnly:true,primeReceipt,closedBaselineOwner,
+   closedBaselineEnd,steps:100,dtS:0.0001,boundedDiagnosticDespiteResidualMisses:true.
+   Actual Prime normal closure0 required.
+   The script creates one fresh serial owner, imports the actual mesh, compiles
+   a fresh unchanged capture-only C library, and registers the entire NEW
+   material surface. Only after that owner's actual normal closure does a
+   fresh16rank owner partition/capture/map/install the new fractional routes.
+   Every wall/shadow face and node must cover the new material surface; all
+   current rank-local captures are compared to that fresh serial proof.
+   Old serial378vertex maps and old Fluent NODE_IDs are never reused.
+   Existing actual-qualified16rank motion C/table are unchanged; compile proof
+   is checked through the existing closed compiler guard. The injected routes
+   use original20x8 cell indices with fractional u,v values and zero offsets.
+   The16rank owner first reads the frozen original genuineT0 solely to obtain
+   complete physical/operating/fluid-zone/reference/initialization settings.
+   It then reads the NEW serial case and applies the matched air/open boundary,
+   laminar SIMPLE100us600 settings with explicit actual zone-name mapping.
+   It initializes the new volume to the same quiescent zero-gauge state and
+   saves its own genuine T0 case/data. Original old-node maps are never used.
+   100 actual100us mesh-only updates require positive volumes,minOrth>=.01,
+   all64 callbacks and exact new-node positions at T0 and selected knot/off-knot
+   clocks. The actual savedT0 fields are restored, both UDF libraries unloaded
+   to clear mapping caches, new final16 captures/maps installed, and exact
+   restoredT0 geometry checked. The genuine final initialized pair is saved.
+   All actual source inputs and initial captures are preserved. The preparation
+   receipt is actual_refined_preparation_receipt.json and must have its own
+   actual normal16rank owner exit0 before fluid admission.
+
+3. ../refined_fluid_runner.py --run --admission <fresh-root-admission.json>
+   Schema authorized-q7-refined-fluid-startup-diagnostic-v2; driverSource,
+   sourceReadiness,independentSourceReview,checkedUtc,computerName,
+   rootAuthorizedFluidPilot:true,steps:100,dtS:0.0001,maxInnerIterations:600,
+   boundedDiagnosticDespiteResidualMisses:true,closedBaselineOwner,
+   closedBaselineEnd,preparationReceipt,preparationOwnerExit.
+   All actual Prime/serial/16rank closure0 proofs and registration inputs are
+   checked. A new16rank owner restores the genuine preparedT0, captures/maps
+   fresh identities, saves its ownT0, repeats the requested100step mesh-only
+   preview, then restores actualfields and captures/maps all64routes again.
+   Only then100 actualfluid steps run. T0 and every returnedstep preserve all
+   six signed force/moment vectors, pressure/viscous/left/right/pair arithmetic,
+   actualresiduals, strict1e-5+marker assessment, meshquality and64callbacks.
+   Selectedoff-knot new-node geometry, mass reports and nativewall diagnostics
+   are recorded. Residualmisses remain misses. The final owner must exit0.
+
+Both drivers retain actual process handles and wait for actual exit. Neither
+kills a process on timeout. Old PIDs/leases are not adopted. Shared engine lock
+and actual solver/Native inventory prevent overlap. Original launch resource
+floors20GiB physical,18GiB commit,50GiB D free remain; preview floor12GiB commit.
+
+Interpretation and remaining evidence
+These sources have not executed a mesher or solver. They must pass independent
+source review and actual runtime gates. The old unlaunched v1 source and its
+strict-baseline guard remain in source_snapshot_v1_489ab966. V2 explicitly
+permits a closed, finite baseline with residual misses only as a bounded
+diagnostic control, preserving the1e-5 threshold and all misses. This combined
+control changes surface triangulation AND local-volume sizing; it does not
+isolate wall-normal spacing. Do not continue fluid from the preview endpoint.
+Report
+actual normal and tangential spacing/y+;1mm sizing is not first-layer height
+or proof of near-wall independence. No physical validation is established.
+
+Model applicability: use SST+Intermittency(gamma-transport-eqn), if admitted,
+as a moving-surface-compatible conditional model comparison, not standard
+gamma-Re_theta Transition SST. Ambient/initial/backflow turbulence is unmeasured
+and must be explicit. Source: Ansys2026R1 TheoryGuide4.8.1 and UserGuide16.9:
+https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_th/flu_th_sec_turb_intermittency_over.html
+https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_ug/flu_ug_int_trans_setup.html
+The moving-wall-compatible option does not validate a separated hummingbird
+wake; free-shear transition and physical inflow uncertainties remain.

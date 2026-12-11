@@ -1,0 +1,124 @@
+{
+  "schema": "fixed-area-ar-frequency-startup-study-v1",
+  "caseMatrix": [
+    {
+      "name": "r070_f25",
+      "semiSpanM": 0.07,
+      "frequencyHz": 25.0,
+      "caseDat": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r070_f25\\case.dat",
+      "sha256": "1c3061a5e8af5b5b2870df45a302514a014d46e6c81a798452703f09fb56700a",
+      "fullWingAspectRatio": 9.271523178807948,
+      "halfWingAreaM2": 0.001057,
+      "control": true
+    },
+    {
+      "name": "r060_f20",
+      "semiSpanM": 0.06,
+      "frequencyHz": 20.0,
+      "caseDat": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r060_f20\\case.dat",
+      "sha256": "d650898a0591e0bf4948cd9278d216fff054d82efa044b10909077fa5207df41",
+      "fullWingAspectRatio": 6.811731315042573,
+      "halfWingAreaM2": 0.001057,
+      "control": false
+    },
+    {
+      "name": "r060_f25",
+      "semiSpanM": 0.06,
+      "frequencyHz": 25.0,
+      "caseDat": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r060_f25\\case.dat",
+      "sha256": "e8a84a9e68a7fc653530c1720f61344c5344366b53e070af6cefe41295a73d4a",
+      "fullWingAspectRatio": 6.811731315042573,
+      "halfWingAreaM2": 0.001057,
+      "control": false
+    },
+    {
+      "name": "r060_f30",
+      "semiSpanM": 0.06,
+      "frequencyHz": 30.0,
+      "caseDat": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r060_f30\\case.dat",
+      "sha256": "1cf0dfbe00c94a6cffabbaa63e4af44d2884b28d92093b976e8635efb4222d1c",
+      "fullWingAspectRatio": 6.811731315042573,
+      "halfWingAreaM2": 0.001057,
+      "control": false
+    },
+    {
+      "name": "r070_f20",
+      "semiSpanM": 0.07,
+      "frequencyHz": 20.0,
+      "caseDat": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r070_f20\\case.dat",
+      "sha256": "eb583feb946ca1434432147539f701786af9437edd9e182a16b04b6e35d8af59",
+      "fullWingAspectRatio": 9.271523178807948,
+      "halfWingAreaM2": 0.001057,
+      "control": false
+    },
+    {
+      "name": "r070_f30",
+      "semiSpanM": 0.07,
+      "frequencyHz": 30.0,
+      "caseDat": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r070_f30\\case.dat",
+      "sha256": "b90099d8a3d051d394618430f94ac6d6335777c413d904927aecfa1915c579b1",
+      "fullWingAspectRatio": 9.271523178807948,
+      "halfWingAreaM2": 0.001057,
+      "control": false
+    },
+    {
+      "name": "r080_f20",
+      "semiSpanM": 0.08,
+      "frequencyHz": 20.0,
+      "caseDat": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r080_f20\\case.dat",
+      "sha256": "e31f1be5072d950cd7b8602b6b83764207c1e3e77be95db8c40fd505722f7c73",
+      "fullWingAspectRatio": 12.109744560075686,
+      "halfWingAreaM2": 0.001057,
+      "control": false
+    },
+    {
+      "name": "r080_f25",
+      "semiSpanM": 0.08,
+      "frequencyHz": 25.0,
+      "caseDat": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r080_f25\\case.dat",
+      "sha256": "8dd7a7bfaa08fa29718f814702e58562ce2d70fe91d02d944688d58c242e2c80",
+      "fullWingAspectRatio": 12.109744560075686,
+      "halfWingAreaM2": 0.001057,
+      "control": false
+    },
+    {
+      "name": "r080_f30",
+      "semiSpanM": 0.08,
+      "frequencyHz": 30.0,
+      "caseDat": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r080_f30\\case.dat",
+      "sha256": "edb4d816dd75679f24f58eab6b4aee3330b78a94f5196fb02077ab5ecbd75a29",
+      "fullWingAspectRatio": 12.109744560075686,
+      "halfWingAreaM2": 0.001057,
+      "control": false
+    }
+  ],
+  "stepsPerCycle": 640,
+  "cycles": 3,
+  "structuralSubsteps": 4,
+  "wakePeriods": 2,
+  "scope": "conditional updated effectivebeam designresponse, notphysicaloptimum/CI",
+  "allScientificStoppingCriteriaUnchanged": true,
+  "nativeControl": "fresh70mm25Hz fullfield/quarter equivalence against exactclosed3cycle",
+  "wallBudgetPerCaseS": 21600.0,
+  "resources": {
+    "minimumAvailablePhysicalGiB": 8.0,
+    "minimumCommitHeadroomGiB": 6.0,
+    "minimumDfreeFloorGiB": 50.0,
+    "reserveGiB": 16.0,
+    "transientCacheAllowanceGiB": 2.0,
+    "forecastPerCaseGiB": 48.90942604323828,
+    "forecastFormula": "1.25*(actual3cyclecompressedtrialGiB*40/actualmeanacceptediterations+actualacceptedGiB)+1GiB/case; storageforecast,pessimisticnotamathematicalcompressionbound",
+    "evidenceMeanIterations": 4.000520833333334,
+    "evidenceTrialGiB": 3.7496719481423497,
+    "evidenceAcceptedGiB": 0.8357031028717756,
+    "numericalMaximumIterations": 40,
+    "serializationSizeFactor": 1.25,
+    "admissionFormula": "50GiBminimum Dfree before each newcase; expected/worst remainingcostsreportedprospectively, not preallocationbarriers;16GiB live reserve checked before eachnative trialevent/interval/commit",
+    "runtimeStorageGuard": "Abortpreservingfailure before eachactualbudgetcheck ifDfree<16GiB; no outputthinning or scientificcriteriarelaxation",
+    "forecastExpectedPerCaseGiB": 5.585375051014125,
+    "incrementalAdmissionAllowed": true
+  },
+  "automaticLongExtension": false,
+  "rodMetadataOnly": true,
+  "continuationPolicy": "Only completed sourcebound closedcases referenced by --completed-campaign; neverresumePID/container/partialcase; every remainingcase gets freshidentity"
+}

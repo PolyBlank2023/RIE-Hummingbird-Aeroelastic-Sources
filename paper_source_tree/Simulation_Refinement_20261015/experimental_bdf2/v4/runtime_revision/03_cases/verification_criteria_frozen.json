@@ -1,0 +1,50 @@
+{
+  "schema": "rineng-verification-criteria-1",
+  "frozenBeforeProductionRanking": true,
+  "sourceEquivalence": {
+    "absoluteTolerance": 1e-12,
+    "relativeTolerance": 1e-10,
+    "minimumReferenceDurationS": 0.4
+  },
+  "periodicCycleMean": {
+    "completeCycles": [
+      4,
+      6,
+      8,
+      12
+    ],
+    "finalCompleteCycles": 3,
+    "relativeTolerance": 0.02,
+    "absoluteLiftToleranceN": 0.0001
+  },
+  "refinement": {
+    "relativeMeanTolerance": 0.02,
+    "relativePhaseWaveformRmsTolerance": 0.05,
+    "absoluteLiftToleranceN": 0.0001,
+    "absoluteWaveformRmsToleranceN": 0.0001,
+    "phaseSamplesPerCycle": 160
+  },
+  "limitations": [
+    "Criteria apply to the effective beam numerical branch only; no physical PI/rod qualification.",
+    "Changing panel/time/beam/wake resolution is a separately evidenced numerical trial.",
+    "Generalized bounded storage at nonnominal dt/wake needs its own donor-oracle comparison.",
+    "Coupling stays exactly four structural quarters; no measured within-step convergence is claimed.",
+    "A failed gate cannot be relaxed to keep a preferred case.",
+    "Production and S7 rankings remain inadmissible until all applicable gates pass."
+  ],
+  "family5FrameDeclaration": "Identity fixture quaternion, zero reference offset, fixed origin; donor hover-trim quaternion is retained only for exact source equivalence.",
+  "cases": [
+    "family5_effective_baseline",
+    "family5_effective_space_8x4",
+    "family5_effective_space_12x6",
+    "family5_effective_space_16x8",
+    "family5_effective_time_80",
+    "family5_effective_time_160",
+    "family5_effective_wake_1period",
+    "family5_effective_wake_4periods",
+    "family5_effective_beam_5elements",
+    "family5_effective_beam_20elements",
+    "family5_effective_rigid_geometry",
+    "family5_effective_stiffness_double"
+  ]
+}

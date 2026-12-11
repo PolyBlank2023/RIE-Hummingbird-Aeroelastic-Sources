@@ -1,0 +1,63 @@
+CURRENT NAN FIVE-FAMILY RECOVERY BATCH — 22 OCTOBER 2026
+
+Read progress.json for live state. The original parallel batch stopped around
+08:25 with Wing46/63 incomplete. Its processes and owned containers were absent;
+no final actual exit receipts were saved. The precise interruption cause is
+unproven. All partial recordings and old source/owner receipts are preserved.
+
+The genuinely completed full control and prior native isolation tests were
+independently reverified. The closed control's 1,806 source bindings, eight
+output bindings, full physical-field equivalence and actual retained exit0
+remain intact. The control is referenced only; it is not a new recording.
+
+This new batch uses entirely fresh campaign/case identities. Before any design
+case it must pass TWO NEW simultaneous native two-interval isolation probes.
+Only then may the 28 designs run, two at a time. The interrupted Wing46/63 pair
+starts again from zero. Old incomplete records are never resumed or counted as
+completed. Original model/resolution/tolerances/pinned SHARPy image are unchanged.
+
+Execution supervision
+The batch is a one-time current-user Windows Task Scheduler job, with no
+recurring trigger. Its hidden action retains the actual coordinator process
+through its real exit and records that exit. It is independent of the chat
+app's terminal session. Read evidence/task_registration.json for its exact
+name, evidence/registered_task_definition.xml for its stored definition, and
+evidence/actual_retained_coordinator_exit.json only after actual completion.
+
+Source checks: 50 focused tests passed before launch. Fresh native gate results
+are recorded separately; source/mock tests never count as native success.
+
+Primary evidence
+evidence/verified_closed_control_reference.json
+evidence/interruption_resource_release.json
+evidence/stale_lease_quarantine_inventory.json
+evidence/PARALLEL_SOURCE_READY.json
+progress.json
+logs/coordinator.stdout.log
+logs/coordinator.stderr.log
+
+Ten stale operational lease files were moved byte-for-byte into this packet's
+evidence/quarantined_stale_leases ONLY after verifying their exact dead owner
+and absence of all native processes/containers. No scientific output or source
+was moved, deleted, rewritten or promoted to success.
+
+SYSTEM-AWAKE GUARD - independently verified 22 October 2026, 10:01 China
+Task: NanSystemAwake_7b8078c09dbe42d69b0587cd5578e490 (hidden, one shot, zero triggers).
+Source and receipts: D:/A_paper_revision_RIE/Nan_Postprocess_20261022/operational_check/system_awake_guard_20261022
+The actual guard PID is 41840, creation FILETIME 134371079160881990.
+It holds ES_CONTINUOUS|ES_SYSTEM_REQUIRED (0x80000001); the actual API returned
+nonzero 0x80000000. No DISPLAY_REQUIRED or global power-plan setting was changed.
+The retained target is the actual coordinator PID44824, creation FILETIME
+134371031325464764, active Nan_Parallel_Recovery_20261022 root, and canonical
+r12_C_Python313/python.exe image SHA256
+d932e5e2f324d57f392e8fd063dcf6d0185be8a664c57c6d24e7762ed02c28ca.
+Kernel/task/API proof is in api_acquisition.json and actual_kernel_observation.json;
+the independent live review is ../independent_guard_review_20261022T020120Z.json.
+On that exact target's exit or verification mismatch, the same guard thread
+resets to ES_CONTINUOUS (0x80000000), records terminal_receipt.json, and exits.
+Internal waits are50seconds. The scheduled runner then writes scheduled_exit.json.
+The terminal reset is future cleanup, not a completion already claimed here.
+The inactive one-shot task registration may be removed by its exact task name
+after actual guard termination is verified; no native process needs stopping.
+No Native model, solver, ownership lease, priority, affinity or worker count
+was changed. This is operational sleep protection, not scientific completion.

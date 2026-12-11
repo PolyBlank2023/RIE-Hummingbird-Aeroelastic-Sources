@@ -1,0 +1,199 @@
+{
+  "schema": "native-open-loop-structural-component640-v1",
+  "startedUtc": "2026-10-16T19:36:22.688641+00:00",
+  "status": "completed",
+  "mode": "full_drive",
+  "sourceBindings": {
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\components640_v1\\runs\\s_e311cb4dec62484b\\a_fb0ef0b9f4c14dfe\\drive_metadata.json": {
+      "sha256": "cd4717b00e703081d94f6df6883891b2570aa1fef35c3f836130097f4187e7a8",
+      "bytes": 15364
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\components640_v1\\runs\\s_e311cb4dec62484b\\a_fb0ef0b9f4c14dfe\\run_manifest.json": {
+      "sha256": "b71c2a5d72255ee462eaee814a202e833f9dc2d970dc5d2346b8a6549a2f3b05",
+      "bytes": 32529
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\components640_v1\\runs\\s_e311cb4dec62484b\\a_fb0ef0b9f4c14dfe\\structural_drive.jsonl.gz": {
+      "sha256": "f4ac94578e9d92d531557e483dd11351a11a0aaecdd7dc485b62b44717126b4c",
+      "bytes": 222621905
+    }
+  },
+  "initializeRequest": {
+    "command": "initialize",
+    "left": {
+      "dtS": 1.5625e-05,
+      "numSteps": 30720,
+      "spanM": 0.07,
+      "meanChordM": 0.015099999999999999,
+      "elements": 10,
+      "stiffnessScale": 4.285714285714286,
+      "thicknessM": 0.001,
+      "initialFrameMotion": {
+        "frameVelocityA": [
+          0.0,
+          0.0,
+          0.0,
+          150.78562279439564,
+          -0.0,
+          -0.0
+        ],
+        "frameAccelerationA": [
+          9.80665,
+          0.0,
+          0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "physicalHingeAccelerationWorldMps2": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physicalVelocityDerivativeA": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gravityEquivalentAccelerationA": [
+          9.80665,
+          -0.0,
+          -0.0
+        ],
+        "phaseRad": 0.0,
+        "phaseRateRadps": 157.07963267948966,
+        "phaseAccelerationRadps2": 0.0,
+        "accelerationConvention": "d(v_A)/dt=Q^-1*a_world-omega_A cross v_A; worker gravity disabled, subtract Q^-1*g",
+        "gravityAppliedToBodyHere": false,
+        "vehicleFixed": true
+      }
+    },
+    "right": {
+      "dtS": 1.5625e-05,
+      "numSteps": 30720,
+      "spanM": 0.07,
+      "meanChordM": 0.015099999999999999,
+      "elements": 10,
+      "stiffnessScale": 4.285714285714286,
+      "thicknessM": 0.001,
+      "initialFrameMotion": {
+        "frameVelocityA": [
+          0.0,
+          0.0,
+          0.0,
+          150.78562279439564,
+          0.0,
+          0.0
+        ],
+        "frameAccelerationA": [
+          9.80665,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physicalHingeAccelerationWorldMps2": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physicalVelocityDerivativeA": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gravityEquivalentAccelerationA": [
+          9.80665,
+          -0.0,
+          -0.0
+        ],
+        "phaseRad": 0.0,
+        "phaseRateRadps": 157.07963267948966,
+        "phaseAccelerationRadps2": 0.0,
+        "accelerationConvention": "d(v_A)/dt=Q^-1*a_world-omega_A cross v_A; worker gravity disabled, subtract Q^-1*g",
+        "gravityAppliedToBodyHere": false,
+        "vehicleFixed": true
+      }
+    }
+  },
+  "requestedIntervals": 7680,
+  "structuralDtS": 1.5625e-05,
+  "fixedVehicle": true,
+  "aerodynamicEngineLaunched": false,
+  "feedbackToAerodynamics": false,
+  "beamOrDampingChanged": false,
+  "positiveNativeConvergenceFlagAvailable": false,
+  "originalConfigurationWallBudgetS": 3600.0,
+  "effectiveOperationalWallBudgetS": 21600.0,
+  "operationalOverrideScope": "Elapsed host wall-time abort guard only; numerical and physical settings unchanged",
+  "endpointLoadPolicy": "Q_j=(1-j/4)*Q_n+(j/4)*Q_endpoint; four native h/4 advances",
+  "initialLoadConvention": "Q_0 is the mapped actual native cold-start aerodynamic frame 0; no zero-load replacement",
+  "matchedIntervalSource": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\structural_interface\\fixed_rig_interface.py",
+  "matchedIntervalSourceSha256": "fe865a14f246b934d425db41cd74a1902fefbe0651d274ce7388bf9021b6f4f1",
+  "nativeCheckpointProbeQuarterStepsRequested": [
+    1,
+    2561
+  ],
+  "aeroSampleRateHz": 16000.0,
+  "aeroNyquistHz": 8000.0,
+  "structuralSampleRateHz": 64000.0,
+  "structuralNyquistHz": 32000.0,
+  "completionMeaning": "Requested native horizon returned, finite screen passed, no explicit native failure diagnostic observed. No positive native convergence proof.",
+  "endedUtc": "2026-10-16T20:00:51.004142+00:00",
+  "elapsedWallS": 1468.307659299986,
+  "acceptedNativeQuarterSteps": 30720,
+  "requestedNativeQuarterSteps": 30720,
+  "checkpointProbesPassed": 2,
+  "successfulCheckpointProbeQuarterSteps": [
+    1,
+    2561
+  ],
+  "failure": null,
+  "ownership": {
+    "containerName": "v5-coupling-guard-4e3b1bc63e3d",
+    "dockerClientPid": 31600,
+    "createdByThisSequence": true,
+    "status": "after_owned_close",
+    "actualDockerClientExitCode": 0,
+    "nativeClosed": true,
+    "ownedContainerFinalCheck": {
+      "command": [
+        "docker",
+        "inspect",
+        "--format",
+        "{{json .State}}",
+        "v5-coupling-guard-4e3b1bc63e3d"
+      ],
+      "exitCode": 1,
+      "stdout": "\n",
+      "stderr": "error: no such object: v5-coupling-guard-4e3b1bc63e3d\n",
+      "confirmedAbsent": true
+    }
+  },
+  "outputs": {
+    "worker_ownership.json": {
+      "sha256": "d253dc3ae86deca1c54d7369054aa56148c05df6e5c989b32f4e1ec75bb78850",
+      "bytes": 546
+    },
+    "initial_native_state.json": {
+      "sha256": "213048a8fb899b34deb07ec3e68c7659abb4ee650edaea857efd92ae4c7e2e12",
+      "bytes": 42767
+    },
+    "native_structure_states.jsonl.gz": {
+      "sha256": "f9e9a6285ada1ba0901c1348c5511101057d64d6ac92cc00a3bf97aac4d19d05",
+      "bytes": 318520221
+    },
+    "checkpoint_probe_00001.json": {
+      "sha256": "70b5e943f7c130762de2cd0f94beef3f2b20ef72fa039738a0d4633325a7d0a7",
+      "bytes": 340359
+    },
+    "checkpoint_probe_02561.json": {
+      "sha256": "ad50827e2b73bb5b0fa25329c15c3f3cdcca661449f22cfbc0b73e3049ce438c",
+      "bytes": 431207
+    },
+    "history.csv": {
+      "sha256": "d40205918f8efda5afd5f0b268860e1da6b711062e3623774c4ffb4849d661c8",
+      "bytes": 13477469
+    }
+  }
+}

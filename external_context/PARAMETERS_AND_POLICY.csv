@@ -1,0 +1,76 @@
+﻿source,key,value_json,definition_scope
+exact_closed_640_3cycle_resolved_config,schema,"""rineng-experimental-bdf2-native-v4-short-cache""",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,case_dat,"""D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\03_cases\\native_inputs\\S6_C1_baseline\\case.dat""",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,frequency_hz,25.0,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,flap_amplitude_deg,55.0,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,twist_amplitude_deg,24.0,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,twist_phase_deg,90.0,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,membrane_flexibility,0.35,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,stiffness_scale,4.285714285714286,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,effective_beam_thickness_m,0.001,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,user_film_material,"""polyimide""",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,user_film_thickness_m,2.5e-05,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,native_dt_s,0.001,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,steps_per_cycle,640,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,duration_s,0.4,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,cycle_count,3,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,span_panels,20,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,chord_panels,8,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,beam_elements,10,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,structural_substeps,4,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,wake_horizon_s,0.064,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,wake_periods,2,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,wake_marker_velocity_world_mps,"[0.0, 0.0, -2.0]",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,physical_ambient_world_mps,"[0.0, 0.0, 0.0]",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,quaternion_body_to_world,"[1, 0, 0, 0]",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,rig_origin_to_reference_body_m,"[0, 0, 0]",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,position_world_m,"[0, 0, 0.2]",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,shared_root_x_mm,0,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,shared_root_y_mm,0,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,rig_mount_height_m,0.025,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,gravity_mps2,9.80665,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,method_branch,"""experimental_bdf2_native_pair_all_ring_influences_v3""",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,geometry_branch,"""live_effective_beam_z""",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,storage_branch,"""bounded_adjacent_native""",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,implementation_branch,"""fixed_port""",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,diagnostics_stride,20,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,wake_output_stride,1,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,wall_budget_s,3600.0,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,resolved_native_dt_s,6.25e-05,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,resolved_structural_dt_s,1.5625e-05,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,resolved_duration_s,0.12,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,num_intervals,1920,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,num_frames,1921,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,max_wake_rows,1280,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,resolved_wake_horizon_s,0.08,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,structural_model,"""empirical-effective-uniform-beam; retained Z interface""",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,film_hardware_facts_consumed_by_constitutive_law,false,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,saved_rods_consumed_by_constitutive_law,false,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,vehicle_fixed,true,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,free_body_integration,false,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,controller_enabled,false,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,potential_flow_with_imposed_marker_transport,true,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,temporal_algorithm_branch,"""experimental-causal-bdf2-local-aero-derivatives-runtime-v3""",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,temporal_startup,"""native zero movement at n0; backward first-order movement at n1; Gamma first-order at n0/n1""",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,full_coupled_second_order_qualified,false,Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+exact_closed_640_3cycle_resolved_config,runtime_implementation_branch,"""short-D-fresh-per-run-cache-v4""",Resolved_* values govern actual clock/wake; requested historical fields are retained separately.
+unchanged_same_time_coupling_policy,schema,"""prospective-same-time-coupling-policy-1""",Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,status,"""EXPERIMENTAL_UNEXECUTED_UNQUALIFIED""",Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,intervalLoads,"""Four structural quarters, Q_j=(1-j/4)*Q_accepted_start+(j/4)*Q_endpoint_guess in the same work-conjugate material beam-Z coordinates.""",Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,maximumIterationsPerInterval,40,Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,generalizedLoadAbsoluteToleranceN,1e-09,Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,generalizedLoadRelativeTolerance,1e-06,Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,interfaceGeometryAbsoluteToleranceM,1e-09,Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,interfaceGeometryRelativeTolerance,1e-06,Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,geometryRelativeScale,"""full wing coordinates relative to fixed reference CG; absolute differences unchanged; relative criterion invariant to common world translation""",Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,convergenceRequirement,"""Both componentwise generalized-load residual and actual mesh change from preceding trial pass. First trial cannot satisfy the mesh-change condition.""",Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,guessRelaxation,"""Vector Aitken on generalized Z load residuals only; relaxation affects the next trial guess, never accepted native aerodynamic loads.""",Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,initialRelaxation,0.2,Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,minimumRelaxation,0.01,Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,maximumRelaxation,1.0,Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,onFailure,"""End run and preserve unaccepted interval, all native diagnostics, requests and residuals. No state snapping, clipping, reuse of invalidated worker or threshold change.""",Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,structuralObservation,"""Finite state and no synchronous native failure diagnostic observed. Current prescribed-step API has no positive convergence boolean.""",Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,existingResearchScreens,"""Unchanged frozen 2% mean, 5% waveform, separate 0.0001 N absolute floors. A passed mean/waveform screen does not establish bounded high-frequency response.""",Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,physicsParametersChanged,false,Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,fullCoupledSecondOrderEstablished,false,Exact machine-readable policy; no threshold change.
+unchanged_same_time_coupling_policy,physicalPI_CFRPWingQualified,false,Exact machine-readable policy; no threshold change.

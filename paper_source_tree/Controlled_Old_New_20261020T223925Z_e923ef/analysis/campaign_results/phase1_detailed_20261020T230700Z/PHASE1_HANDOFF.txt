@@ -1,0 +1,19 @@
+PHASE1 ACTUAL CLOSED RESULTS — INDEPENDENT HANDOFF
+
+6 actual completed aerodynamic replay cases. Cycle4 exact window [0.12,0.16]s; WORLD +Z pair lift in mN; moments about common CG(0,0,0.2)m. All321 frames/case were finite; all18 signed channels retained and L+R arithmetic checked. Four-cycle geometry/beam response is recorded and held fixed: this is not a fresh coupled SHARPy solve, physical validation, exact archival reconstruction, or independent-repeat CI.
+
+Case                 Mean mN         Delta/control mN    Difference-waveform RMS/control RMS
+baseline             57.2727433869    0                    0
+ambient -0.45m/s      58.0102239823   +0.7374805954          16.0699603792%
+grid12x6             58.6324870709   +1.3597436840           2.5175854408%
+zero elastic         57.0872350101   -0.1855083768           0.3216451282%
+neutral bulge1       57.2329465059   -0.0397968809           3.6369372521%
+physical fixture90   12.0352629767  -45.2374804102          97.9070189973%
+
+Cycle3-to4 mean change / |cycle4 mean|: .0009594541%, .0000332281%, .0012194910%, .0076012090%, .0008625088%, .1607913937% respectively. These are deterministic descriptors, not numerical or physical gate passes. The fixture test rotates the physical geometry relative to unchanged WORLD wake and lift axis. It does not prove the cause of the old/new gap; co-rotated vector covariance and refinement are distinct tests.
+
+Reproduce detailed phase1:
+D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe analyze_closed_batches_v2.py --closed-receipt ../../new_engine/batch_runs/b_e9c66fb148/closed_campaign_receipt.json --baseline-case baseline --out <FRESH DIRECTORY UNDER analysis/campaign_results>
+Use absolute receipt paths from this receipt in actual invocation. Repeating --closed-receipt supports future actual CLOSED batches, merging their immutable bound manifests without constructing a synthetic closure. Baseline80 must remain present in phase2 comparisons. legacy_reconstructed_geometry is explicitly a compound geometry bridge, not one-factor attribution. V2 does not yet implement the full6-vector covariance diagnostic needed for future covariant case.
+
+Actual preview: figures/phase1_preview_v2_20261020T231100Z.pdf/.png. Direct PNG plus actual Poppler PDF render visually checked. First preview was clipped and is NOT a deliverable; preserved separately. Final combined figure remains pending closed follow-up evidence.

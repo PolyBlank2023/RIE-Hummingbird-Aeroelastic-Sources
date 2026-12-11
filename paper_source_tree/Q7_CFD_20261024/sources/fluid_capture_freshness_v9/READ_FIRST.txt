@@ -1,0 +1,154 @@
+ATT-Q7 V9 HELD-CURRENT-OBJECT FRESHNESS -- SOURCE ONLY, FLUID-ONLY RETRY
+
+The original V8 mesh qualification remains COMPLETE (actual wrapper cdb2ca6b,
+independent mesh assessment33751bba). Do not repeat its serial/16 qualification,
+mesher or compiler. V9 reuses that exact prepared mesh/T0/source chain only.
+
+Failed retained FLUID command50767 is genuinely terminal1. Its owner
+p_02e33de45fe8 is successfalse despite natural launcher0, retained wait, release
+and absence. T0+four returned steps end at0.0004s; all four have continuity and
+strict-screen misses. There is no full fluid end wrapper. The partial history
+is bound PROVENANCE ONLY and can never count as a completed numerical control.
+There is no51207 receipt. All V2-V8/codec-writer sources, failed records and
+successful mesh qualification are preserved byte-for-byte. Original lost tool/
+owner exits stay unknown; original Prime parent1/server3221225786 stay nonzero.
+
+ACTUAL DIAGNOSIS / LIMIT
+The failed step4 preservation records show32/32 archive IDs changed across the
+actual cross-directory rename on D:exFAT. Two new same-name runtime file IDs
+reuse historical PRE-move IDs. Current32 archive POST IDs are unique/stable and
+disjoint from current32 unique fresh IDs; all preserved bytes match. Current
+raw data has complete2882keys/full memberships/64completion rows and offline
+bilinear error0m at0.0004s. This does NOT retrospectively pass the failed gate:
+the original start_ns was not persisted and neither original fresh-ID nor
+geometry-comparison receipt was produced. The full100-step fluid result is
+still missing. We do not claim undocumented exFAT allocator internals.
+
+MICROSOFT/PYTHON CONTRACT
+Python Windows st_ino is a file index with device scope. Microsoft documents
+filesystem-specific IDs that may change/reuse over time. Compare actual
+simultaneously open volumeSerial+fileIndex, not obsolete PRE-rename identities:
+ https://docs.python.org/3.10/library/os.html#os.stat_result.st_ino
+ https://learn.microsoft.com/en-us/windows/win32/api/fileapi/ns-fileapi-by_handle_file_information
+ https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-createfilew
+
+EXPLICIT FRESHNESS PRIMITIVE CHANGE
+fresh_capture.py does not load WinDLL by import/default. In an actual capture it
+opens archives AFTER the exact original hash-preserving rename with CreateFileW:
+ GENERIC_READ; FILE_SHARE_READ only; OPEN_EXISTING; OPEN_REPARSE_POINT.
+GetFileInformationByHandle supplies volumeSerial/fileIndex/size/write time/
+attributes/link count. GetFinalPathNameByHandle verifies the exact expected path.
+GetVolumeInformationByHandle limits64-bit identity support to exFAT/NTFS; ReFS,
+unsupported/zero IDs, reparse/directory paths and multiple links fail closed.
+Current path stat must match handle volume/index/size/write time/attributes.
+
+All32 archives remain held while source paths are observed absent. Request
+timestamp and32-path absence are saved BEFORE the exact original capture UDF;
+return timestamp is recorded afterward. All32 fresh files open read-only with
+the same sharing constraints. Their IDs must be positive, unique and disjoint
+from the ENTIRE32 current held archive-ID set. The original two-second fresh
+mtime tolerance remains. Creation time and hash-difference alone are never used
+as freshness proof: empty/unchanged records can legitimately have identical bytes.
+
+SHARE_READ denies conflicting data-write/delete/rename opens while held. It does
+not freeze all attributes; therefore current handle/path/size/write/attributes
+and hashes are rechecked through copying and after the full geometry calculation.
+Every immutable copied capture must hash-match its held fresh source. All64
+handles are closed in finally on success, open/query/TUI/copy/scientific failures;
+cleanup failures prevent success. Actual cleanup receipt counts all acquired and
+closed handles. No old PRE ID is claimed to remain the archived object's ID.
+
+PRIVATE AST / NUMERICAL SCOPE
+build_capture_geometry copies the exact frozen runner.capture_geometry AST.
+Six explicit freshness seams add post-rename holds, bracket the exact TUI call,
+replace the PRE-ID inequality, recheck all current held objects/copies and bind
+freshness evidence. The new function is NOT called unchanged capture code.
+Every original scientific node --64complete rows, finite coordinates, duplicate
+coordinate agreement, exact key/member coverage, normal-offset bound and full
+bilinear position tolerance1e-12-- remains unchanged. An automatic reverse-AST
+regression restores only those freshness seams and must equal the entire original
+function AST. Original32 path-absence and two-second mtime assertions remain.
+
+A new private runner ModuleType differs only in capture_geometry. No original
+module/global runner patch occurs. execute_fluid is reconstructed with EXACT
+original __code__/defaults/closure and only its r global points to the private
+runner. Original V8 private runtime functions receive that same runner for true
+T0 restore, post-save route refresh and full100-step preview. Physics/numerics,
+four active equations,1e-5+final-global marker,16ranks/100us/100steps/600inner,
+resource/ownership floors, signed reports and strict misses are unchanged.
+No longer cycle, new control, mesher, C source/DLL compile or serial repeat.
+
+ADMISSION / ROOT WRITER INTERFACE
+freshness_fluid_runner.py provides verify_ready(), admission(a) validate-only,
+original=the unchanged numerical producer, and SCHEMA:
+ authorized-q7-held-file-freshness-fluid-v9
+fresh_capture.py exports pc8=unchanged routes_recovery, v5/v6/v7/v4/recovery/
+legacy/encoding_compat/binding/read/verified/require. HERE/READY refer to V9;
+pc8.HERE/READY refer to the genuinely used V8 preparation source.
+
+The exact V8 admission code is reused with only a private final guard/schema/
+driver router; it still accepts ONLY the genuine V8 preparation schema/source.
+It does not invent a V9 mesh-preparation result. All V8/V7/V6/V5/V4/V3/V2 source,
+review, actual Prime/export/baseline, old-loss/orphan, samehost/boot300s current
+Native/Docker/controller/ports/kernel/resource/lock checks remain. Root must also
+freshly audit the failed50767 owner's actual launcher11744 birth134374006085299564
+and RPC port59390 in addition to every older owner. Agents never run those audits.
+
+New exact bindings:
+ captureFreshnessSourceReadiness -> this SOURCE_READY.json
+ captureFreshnessIndependentReview -> q7-held-file-freshness-source-review-v9
+ priorV8FluidFreshnessFailure -> actual_V8_fluid_capture_freshness_failure...
+ priorV8FailedFluidOwner -> p_02e33de45fe8/actual_owner_exit.json
+ priorV8PartialFluidHistory -> same owner's pilot_history.jsonl, provenance only
+ actualV8FreshnessDiagnosis -> bound02bae03c diagnosis
+ independentV8FreshnessFailureAssessment -> bound2029d234 assessment
+Flags alltrue: reuseQualifiedV8PreparationOnly,
+ historicalPreMoveIDsNotStableObjectIDs, heldReadOnlyObjectIdentityRequired,
+ all32CapturePathsAbsentBeforeUDFRequired, fullOriginalGeometryAndResidualGatesRetained,
+ failedFourStepsAreNotNumericalControl.
+ captureCompilerOrMesherExecutedNow=false.
+Retain the actual V8 preparation/underlying prep/owner source fields and all prior
+fields. processorCount16,steps100,dtS.0001,maxInnerIterations600 and separate fresh
+rootAuthorizedFluidPilot=true; no root mesh-only or initialization admission.
+
+Dry: python freshness_fluid_runner.py
+Root only AFTER source/native-Temp checks, independent reviews and fresh guards:
+ python freshness_fluid_runner.py --run --admission ACTUAL_ROOT_ADMISSION.json
+No default/mocked test creates an engine, admission, process mutation or old lock
+move. Only root may execute a new worker or observe machine/process/VM state.
+
+NEW ACTUAL OUTPUT CONTRACT (NOT YET A RESULT)
+Each geometry directory keeps the original runtime_capture_preservation.json with
+truthful historical PRE and sampled POST IDs. It adds:
+ actual_capture_request_before_UDF.json (saved before UDF)
+ actual_held_current_object_freshness_proof.json (all64 current held objects,
+  original archives, immutable fresh copies, chronology and rechecked hashes)
+ actual_held_file_cleanup.json (all acquired handles closed, no errors)
+Original fresh_capture_file_identity.json explicitly labels CURRENT_HELD identity
+comparison. Original geometry comparison adds heldCurrentObjectFreshnessProof.
+Capture correctness is prospective; failed V8 captures are never relabelled.
+
+After a NEW successful normally closed100-step owner, V9 emits
+actual_held_freshness_fluid_end_receipt.json with schema
+actual-held-file-freshness-bounded-fluid-result-v9. It binds original numerical
+body/history, actual new normal owner, unchanged V8 preparation, all24 required
+held capture/cleanup proofs, original failed Prime/unknown history, failed50767/
+four misses and explicit changed-freshness/source provenance. Final stdout key
+actualFluidReceipt binds it. Physical accuracy/full-cycle qualification remains
+false; strict residual misses remain explicit. No partial record is admitted.
+The frozen V8 assessment consumer intentionally does not silently accept a V9
+wrapper; any future V9 assessment requires its own honest source adaptation.
+
+SOURCE / REAL OWNED-TEMP CHECKS
+check_owned_temp_handles.py is dry unless --test-owned-temp. Explicit mode ONLY
+creates a NEW resolved TEST_ONLY_v9_native_handles_* folder directly under analysis,
+opens64 owned test files, tests current identity/stat/path and sharing denials,
+closes all, demonstrates operations work after release, verifies confinement and
+removes only that owned directory. No real run/runtime/protected path is accessed.
+The final native evidence must bind the FINAL tested backend/script hashes; prior
+native evidence is preserved and never misattributed to changed code.
+CPU tests block native/process/socket APIs, exercise full original scientific
+geometry AST with simulated historical-ID reuse, and force open/info/path/zero/
+volume/ReFS/attribute/alias/duplicate/stale/hash/TUI/copy/geometry/close faults.
+Source readiness requires both passed CPU checks and actual owned-Temp Windows
+checks. Independent frozen review must pass before any root admission/retry.

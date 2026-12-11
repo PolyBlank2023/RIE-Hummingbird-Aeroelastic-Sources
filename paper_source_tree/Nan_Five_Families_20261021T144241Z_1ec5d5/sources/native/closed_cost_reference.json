@@ -1,0 +1,201 @@
+{
+  "schema": "closed-native-nine-case-cost-reference-v1",
+  "createdUtc": "2026-10-21T15:01:56.726355+00:00",
+  "newNativeExecuted": false,
+  "closedCases": [
+    {
+      "case": "r060_f20",
+      "manifest": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_08c7ff145a87\\c_8276aa7a3af6\\run_manifest.json",
+        "bytes": 628812,
+        "sha256": "5b2e061c464e99fb5f82624420a7f1cf567517ac55716bca20d9344c2e6dec75"
+      },
+      "ownership": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_08c7ff145a87\\c_8276aa7a3af6\\worker_ownership.json",
+        "bytes": 558,
+        "sha256": "0a3122708a287ee7eb2d56faec3e613d9984d577694e72abc7442c5329445cfc"
+      },
+      "elapsedWallS": 10853.881754599977,
+      "rawGzipBytes": 4611528732,
+      "rawFilePaths": [
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_08c7ff145a87\\c_8276aa7a3af6\\raw_outputs\\accepted_frames.jsonl.gz",
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_08c7ff145a87\\c_8276aa7a3af6\\raw_outputs\\all_trial_evidence.jsonl.gz"
+      ],
+      "rawHashedOrRead": false
+    },
+    {
+      "case": "r070_f25",
+      "manifest": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_0e62cf4e2157\\c_bce29a695bb1\\run_manifest.json",
+        "bytes": 628812,
+        "sha256": "80b276598f03ae64beea21c30103cd9f23dcfe836d839edc1f1074adccb4720e"
+      },
+      "ownership": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_0e62cf4e2157\\c_bce29a695bb1\\worker_ownership.json",
+        "bytes": 557,
+        "sha256": "8d7ba682620d87a45f9df7bf52cc75af777eb63b1a35ade5dab6b5e991849849"
+      },
+      "elapsedWallS": 10515.47080400004,
+      "rawGzipBytes": 4923508971,
+      "rawFilePaths": [
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_0e62cf4e2157\\c_bce29a695bb1\\raw_outputs\\accepted_frames.jsonl.gz",
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_0e62cf4e2157\\c_bce29a695bb1\\raw_outputs\\all_trial_evidence.jsonl.gz"
+      ],
+      "rawHashedOrRead": false
+    },
+    {
+      "case": "r060_f30",
+      "manifest": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_2824dd1bc464\\c_d23aae6e1576\\run_manifest.json",
+        "bytes": 628869,
+        "sha256": "3a8471de50cb555a684d18429e98484382a1f0d5cfca12bd7f9d7d03727a4c2b"
+      },
+      "ownership": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_2824dd1bc464\\c_d23aae6e1576\\worker_ownership.json",
+        "bytes": 558,
+        "sha256": "bc0819a9f9fde4982e4fa3077e6603d7ab7aa0d42f2f61eb60f93229b61deca9"
+      },
+      "elapsedWallS": 10863.175787999993,
+      "rawGzipBytes": 4609398458,
+      "rawFilePaths": [
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_2824dd1bc464\\c_d23aae6e1576\\raw_outputs\\accepted_frames.jsonl.gz",
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_2824dd1bc464\\c_d23aae6e1576\\raw_outputs\\all_trial_evidence.jsonl.gz"
+      ],
+      "rawHashedOrRead": false
+    },
+    {
+      "case": "r080_f25",
+      "manifest": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_32eb934cc78a\\c_04d303e72b69\\run_manifest.json",
+        "bytes": 628815,
+        "sha256": "d63abe17b66f2247c78044f74006d3e1c7dfefdbfe30ebae047c18f47405be7e"
+      },
+      "ownership": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_32eb934cc78a\\c_04d303e72b69\\worker_ownership.json",
+        "bytes": 558,
+        "sha256": "39601c5969bce60c198e0349d613c89acfbc9660f385ba25a0f039c7c894db9a"
+      },
+      "elapsedWallS": 11300.504370799987,
+      "rawGzipBytes": 4908419997,
+      "rawFilePaths": [
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_32eb934cc78a\\c_04d303e72b69\\raw_outputs\\accepted_frames.jsonl.gz",
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_32eb934cc78a\\c_04d303e72b69\\raw_outputs\\all_trial_evidence.jsonl.gz"
+      ],
+      "rawHashedOrRead": false
+    },
+    {
+      "case": "r080_f30",
+      "manifest": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_391ec1fbf948\\c_71793b3cbefc\\run_manifest.json",
+        "bytes": 628870,
+        "sha256": "4bab3e8ba39ff4ab684d66ab84c5b3c13f881834e8f3d28237d6864f7c4a0759"
+      },
+      "ownership": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_391ec1fbf948\\c_71793b3cbefc\\worker_ownership.json",
+        "bytes": 558,
+        "sha256": "05009d4970cdd83a464b19a549c8bd07f850d31491795e89d3de696570a32013"
+      },
+      "elapsedWallS": 11323.147067999933,
+      "rawGzipBytes": 4900599199,
+      "rawFilePaths": [
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_391ec1fbf948\\c_71793b3cbefc\\raw_outputs\\accepted_frames.jsonl.gz",
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_391ec1fbf948\\c_71793b3cbefc\\raw_outputs\\all_trial_evidence.jsonl.gz"
+      ],
+      "rawHashedOrRead": false
+    },
+    {
+      "case": "r060_f25",
+      "manifest": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_6153e62cbf95\\c_921f083816f3\\run_manifest.json",
+        "bytes": 628813,
+        "sha256": "caca60b62635b5d884ee80b3534e5facb988b8877dedc4e8d6c3e12d9191abf6"
+      },
+      "ownership": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_6153e62cbf95\\c_921f083816f3\\worker_ownership.json",
+        "bytes": 558,
+        "sha256": "fd18c386d2fd728e87d26c2b5059c2bb9a9e807476f2fae53369a6d4940f5e77"
+      },
+      "elapsedWallS": 10882.88754419994,
+      "rawGzipBytes": 4613933613,
+      "rawFilePaths": [
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_6153e62cbf95\\c_921f083816f3\\raw_outputs\\accepted_frames.jsonl.gz",
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_6153e62cbf95\\c_921f083816f3\\raw_outputs\\all_trial_evidence.jsonl.gz"
+      ],
+      "rawHashedOrRead": false
+    },
+    {
+      "case": "r080_f20",
+      "manifest": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_683fd0480659\\c_a4a74f3a2b4a\\run_manifest.json",
+        "bytes": 628812,
+        "sha256": "59a1be93f023e8318dacbe5cd46c8b01815b2619c94234b172353aa78077284c"
+      },
+      "ownership": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_683fd0480659\\c_a4a74f3a2b4a\\worker_ownership.json",
+        "bytes": 558,
+        "sha256": "ef8ea9505350cf19a0a1dce4a6ec453714f4b6b88cc88b02dcdfdc626a11ff61"
+      },
+      "elapsedWallS": 11341.32871859998,
+      "rawGzipBytes": 4910856224,
+      "rawFilePaths": [
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_683fd0480659\\c_a4a74f3a2b4a\\raw_outputs\\accepted_frames.jsonl.gz",
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_683fd0480659\\c_a4a74f3a2b4a\\raw_outputs\\all_trial_evidence.jsonl.gz"
+      ],
+      "rawHashedOrRead": false
+    },
+    {
+      "case": "r070_f30",
+      "manifest": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_9d01be56530c\\c_4e4864f999d0\\run_manifest.json",
+        "bytes": 628869,
+        "sha256": "6fd018bbdacddae80ad84d81b29beec8f602eaa0c6325b299e7bbe9d3e90d439"
+      },
+      "ownership": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_9d01be56530c\\c_4e4864f999d0\\worker_ownership.json",
+        "bytes": 558,
+        "sha256": "e7e49fb1400a2d532609a75a23e7f57f765179a09511222a261f2b6be24c8b59"
+      },
+      "elapsedWallS": 11376.766573200002,
+      "rawGzipBytes": 4915224081,
+      "rawFilePaths": [
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_9d01be56530c\\c_4e4864f999d0\\raw_outputs\\accepted_frames.jsonl.gz",
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_9d01be56530c\\c_4e4864f999d0\\raw_outputs\\all_trial_evidence.jsonl.gz"
+      ],
+      "rawHashedOrRead": false
+    },
+    {
+      "case": "r070_f20",
+      "manifest": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_cc99edce901d\\c_869fe40feaed\\run_manifest.json",
+        "bytes": 628811,
+        "sha256": "d70c6b4818ac667726127d406140e5c8fa7b03e5b53365244266059b8359ba7e"
+      },
+      "ownership": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_cc99edce901d\\c_869fe40feaed\\worker_ownership.json",
+        "bytes": 557,
+        "sha256": "6181bdbaac4acaf5f2de0de53f77e209401bd5d3562a5033fbcfa68f00ceb380"
+      },
+      "elapsedWallS": 11444.018485500012,
+      "rawGzipBytes": 4925458636,
+      "rawFilePaths": [
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_cc99edce901d\\c_869fe40feaed\\raw_outputs\\accepted_frames.jsonl.gz",
+        "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\runs\\ap12_cc99edce901d\\c_869fe40feaed\\raw_outputs\\all_trial_evidence.jsonl.gz"
+      ],
+      "rawHashedOrRead": false
+    }
+  ],
+  "caseHoursMin": 2.9209641122222334,
+  "caseHoursMedian": 3.1390289918888854,
+  "caseHoursMax": 3.1788940237500034,
+  "rawGzipGiBMin": 4.292836839333177,
+  "rawGzipGiBMax": 4.587190818041563,
+  "rough29CaseHoursAtMedian": 91.03184076477768,
+  "rough29RawGiBRange": [
+    124.49226834066212,
+    133.02853372320533
+  ],
+  "forecastOnly": true,
+  "serialWalltimeNotGuaranteed": true,
+  "geometryIterationsAndMachineContentionDiffer": true,
+  "newStudyMayStopAtStorageFloor": true
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "project-only-short-cache-kernel-benchmark-v2-source-readiness",
+  "createdUtc": "2026-10-18T10:08:15.809140+00:00",
+  "files": [
+    {
+      "path": "benchmark.py",
+      "sha256": "4729c68cba7d968c6414960d058a577d1be70956c919ed3f5d7ac5bc92141478",
+      "bytes": 19096
+    },
+    {
+      "path": "bindings.json",
+      "sha256": "552b2d8b079741e165fef9fe6243fb73a8b214ce325aa1fb72691fbc1103b335",
+      "bytes": 6545
+    },
+    {
+      "path": "dry_plan.json",
+      "sha256": "02651bfa8bea580063afb2b0f293f96abb7893729f2cc6c9586f4c50ed084262",
+      "bytes": 4441
+    },
+    {
+      "path": "dry_plan_actual_terminal.json",
+      "sha256": "0c4d22acfc0a0bfe3270aef01ad821879f6837bc5c451f10c1a0228b48c3f7e4",
+      "bytes": 265
+    },
+    {
+      "path": "READ_FIRST.txt",
+      "sha256": "4c402c0e87f38517b47b025e82f0bf9ffde18ab72e9078bbbc4c7fd23234149c",
+      "bytes": 2138
+    }
+  ],
+  "externalBindingsSha256": "552b2d8b079741e165fef9fe6243fb73a8b214ce325aa1fb72691fbc1103b335",
+  "externalBindings": 20,
+  "previousV1ReadinessSha256": "75c5764e2305e89f79efbf94f1dce9442eea84eb3542623f1ce42c0532394b2e",
+  "previousV1CodeSha256": "63fd05224235bf5a9ecfc53fef4529924131f8a1ba9eddbaf0153fedf9d62a95",
+  "actualV1FailureWorkerSha256": "120c8c6806eae22fa3696cb3d63a99182edade3e5cc7cc9903f34a7f6a983257",
+  "actualV1FailureKind": "FileNotFoundError",
+  "normalizedFailedPathLength": 319,
+  "actualV1EntireBranchAndRunPreserved": true,
+  "onlyRuntimeCachePlacementChanged": true,
+  "scientificKernelInputGuardFunctionsAstEqual": [
+    "arrays",
+    "process_memory",
+    "run_worker",
+    "verify",
+    "helper",
+    "closed_native_guard",
+    "sha",
+    "save"
+  ],
+  "allDerivedInputArraysAndScientificDryPlanIdentical": true,
+  "maximumAnticipatedTemporaryPathCharacters": 187,
+  "guardBelowCharacters": 240,
+  "actualNativePythonDryValidationExit": 0,
+  "actualDryToolChunk": "498576",
+  "benchmarkExecuted": false,
+  "NumbaPteraImportedOrKernelCalled": false,
+  "newRuntimeCacheCreated": false,
+  "registryOrAdminChanges": false,
+  "futureAdmissionOwnedByParent": true
+}

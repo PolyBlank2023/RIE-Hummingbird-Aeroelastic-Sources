@@ -1,0 +1,10 @@
+{
+  "schema": "actual-retained-command-terminal-v1",
+  "originalRetainedSession": 99244,
+  "session_id": null,
+  "exit_code": 0,
+  "chunk_id": "4b84e3",
+  "wall_time_seconds": 32.8979259,
+  "observedUtc": "2026-10-18T10:22:56Z",
+  "result": "32interval coupled prefix completed with actualPool12; driverexit0 ownershipReleasedtrue"
+}

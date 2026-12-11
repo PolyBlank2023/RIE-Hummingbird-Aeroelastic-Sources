@@ -1,0 +1,101 @@
+AUTHORIZED MANUSCRIPT FOLLOW-UP â€” 22 OCTOBER 2026
+
+The user explicitly requested that the manuscript be updated after simulation
+completion. This is future execution guidance, not evidence that cases are done.
+Read actual current process/task state and closed case receipts first.
+
+Current manuscript pointer:
+D:/A_paper_revision_RIE/ACTIVE_PAPER_REVISION_WORKING_ROOT.txt
+At this handoff it points to Rev44_INTERIM_COMPARISON_20261021T163300Z_9efeba.
+Read the pointer again before editing. Preserve the entire current manuscript
+and create an independent fresh revision on D:; never overwrite old sources,
+raw results or manuscript versions. Read the original revision brief and
+applicable project instructions, and use the PDF skill for build/visual QA.
+
+Relevant evidence
+Current native batch: progress.json and its actual campaign execution_receipt.
+Native study definition and 28 distinct designs:
+D:/A_paper_revision_RIE/Nan_Five_Families_20261021T144241Z_1ec5d5/study.json
+Published Nan reference extraction and reference/case map are under that
+study's reference/ and analysis/ folders. The 28 unique 20-Hz simulations cover
+32 family/design incidences; 218 extracted frequency cells are reference data,
+not 218 completed native simulations. The closed 25-Hz control is a referenced
+control, not a Nan design result or a new full control recording.
+
+Nine-case Native/Fluent comparison sources:
+D:/A_paper_revision_RIE/Simulation_Refinement_20261015/coupling_refinement/ar_f_v1_20261018
+D:/A_paper_revision_RIE/Fluent_Extension_20261021T110615Z_e79eee
+All nine Fluent force histories are available, including the reused 70/25-Hz
+three-cycle prefix. Their actual convergence and abnormal shutdown limitations
+must remain visible. The final 80/20-Hz mean is 10.7065965716 mN for cycle3,
+434/600 strict residual passes, with abnormal native launcher exit3221225477.
+Do not label the complete nine-case grid a normal-closure or accuracy pass.
+Keep the original 12-cycle 13.989-mN Fluent comparison distinct from C3 prefixes.
+
+Update scope after actual completion
+Update the main results narrative, Nan five-family trends, Native/Fluent grid,
+comparison tables, data plots, captions and figure references, and appropriate
+supplementary detail. Preserve concise formal prose and the established visual
+style. Do not alter protected schematic diagrams. Do not add flight, PID or
+path-planning functions. Use actual signed forces and actual recorded clocks.
+Include an actual case only after complete recordings, original scientific
+gates and actual retained process/container exits have been checked. Preserve
+and separately explain failed or interrupted recordings.
+
+Limits that must stay explicit
+These are deterministic three-cycle startup/trend calculations. They do not
+establish physical accuracy, experimental confidence intervals, settled ranking
+or an optimum. Nan assembly angle is mapped numerically to the current bulge
+parameter, without identified mechanical equivalence. Material properties and
+film/frame/slackness identification remain limitations/future work. External
+published SDs are not confidence intervals for this robot. Keep R1-06's missing
+new-robot repeated physical measurements unresolved unless real data exist.
+Maintain the quick lift-evaluation/UDF workflow focus and the illustrative
+status of Fluent and historical physical references.
+
+Deliverables
+Compile the complete primary manuscript, alternate full version if maintained,
+and supplement; inspect rendered layouts and cross-references. Keep the main
+version within the user's 50-page preference. Update the reviewer response and
+progress canvas from verified evidence without marking physical-validation
+requests fully addressed from simulations alone. Activate a fresh revision only
+after the required build and visual checks pass, and provide the actual PDFs.
+
+
+REV45 COMPLETED FOLLOW-UP — 22 OCTOBER 2026, 09:15 CHINA
+
+The current active manuscript is now:
+D:/A_paper_revision_RIE/Rev45_NINE_FLUENT_DIAGNOSTICS_20261022T005821Z_8b487b
+Read ACTIVE_PAPER_REVISION_WORKING_ROOT.txt again before any future edit.
+Rev45 integrates all nine Fluent signed force comparisons: eight fresh abnormal-
+closure histories and one exact reused baseline prefix. It includes Table 5,
+Figure 13 with the discrepancy ratios, all nine C3 waveforms in S3 Figure S3.14,
+updated abstract/results/conclusion and the final reviewer response/canvas.
+Actual builds and visual QA passed: CAS 35 pages, Interact 44, S3 37.
+Release authority is analysis/REV45_RELEASE.json in that revision.
+Rev44 and all original numerical sources, results and existing figures remain
+unchanged. Do not repeat the all-nine integration or edit Rev45 in place.
+
+The Nan native task is still actually running: verified Task Scheduler state 4
+and two live owned Docker containers at 09:15 China. Zero of 28 full design
+cases are closed, two are active and 26 pending. No full design result was
+inserted in Rev45. Task name is recorded in evidence/task_registration.json.
+The current campaign is p_9ed53f2dff174297. Its execution_receipt.json is inside
+that campaign folder, not at the recovery packet root. Do not infer liveness
+from a saved JSON alone, resume interrupted prefixes, or restart the owner.
+
+Offline validator and future integration plan are ready:
+D:/A_paper_revision_RIE/Nan_Postprocess_20261022/validator/validate_nan.py
+D:/A_paper_revision_RIE/Nan_Postprocess_20261022/validator/README_VALIDATOR.txt
+D:/A_paper_revision_RIE/Nan_Postprocess_20261022/manuscript_plan/INTEGRATION_PLAN.txt
+Twenty-six source/mock checks passed. Its current --require-complete invocation
+correctly exits 2 at 0/28 and emits no paper_dataset.json. The final gate must
+admit all 28 actual closed design records, original unchanged criteria, retained
+process/container exits, source/output hashes, trusted control and fresh native
+isolation. Preserve all 32 published family/design incidences and source SDs;
+do not average the separate source references for shared numerical cases.
+
+After actual final admission, create a fresh independent revision from the
+then-current active pointer. Keep the beta = 18 deg Nan mapping separate from
+the beta = 16 deg matched-motion UVLM/Fluent grid. R1-06 remains open for new
+physical measurements and identified experimental confidence intervals.

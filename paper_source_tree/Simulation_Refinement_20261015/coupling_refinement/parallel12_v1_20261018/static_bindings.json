@@ -1,0 +1,122 @@
+{
+  "schema": "prospective-parallel12-static-proof-bindings-v1",
+  "files": {
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\run_candidate.py": {
+      "sha256": "41532e84b0c81f459a135bb45d6987be6212ad0f789eae3bc7b1e0c01f2e41f2",
+      "bytes": 18978
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\coupled_backend_elastic.py": {
+      "sha256": "a8fd6d9527411bbf744e14a39bedfff18be493325e9e5853b62de13314bcbed9",
+      "bytes": 29085
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_dt_v1_20261018\\source_readiness.json": {
+      "sha256": "08509cc3cd91922cb605e122e34d8985b40f3951e159fe626322773c2e88b410",
+      "bytes": 578128
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_dt_v1_20261018\\run_temporal320.py": {
+      "sha256": "1dcf5677087dc32d49232831df125f03bfba14e896fc1ce6a13f8e213ad66c05",
+      "bytes": 5264
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_dt_v1_20261018\\test_terminal_receipt.json": {
+      "sha256": "0cae65f9d45bdf877f2f502e970e015eda2d2ed7e2f97aa5678c9a039ecb8dc0",
+      "bytes": 964
+    },
+    "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\benchmark.py": {
+      "sha256": "4729c68cba7d968c6414960d058a577d1be70956c919ed3f5d7ac5bc92141478",
+      "bytes": 19096
+    },
+    "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\source_readiness.json": {
+      "sha256": "1cf7b90f12bb71dec4ec57d3477c1325b07ac7d91e6f8d08b0d293b372c504fb",
+      "bytes": 2150
+    },
+    "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\execution_receipt.json": {
+      "sha256": "9dbdc5d8a134d501fc3c7c85b4df3f8577d094765b878fb393ab84884a6dc876",
+      "bytes": 22095
+    },
+    "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\actual_retained_tool_terminal.json": {
+      "sha256": "f68e20899af20a196a4de33ca2ad91d686da3b42fc18c7bb16e76c6eea77eaf8",
+      "bytes": 299
+    },
+    "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool4\\worker_receipt.json": {
+      "sha256": "ba4744f6913efed5b8ae2e12dc7460652e90148aee33a792f6c43ba8ee4658bb",
+      "bytes": 4558
+    },
+    "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool4\\velocity.npy": {
+      "sha256": "ccc00ef3ad5ee04c2a1bd6212034ede568202ecbfb5a31777bf2d9a1661beffc",
+      "bytes": 7808
+    },
+    "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool4\\singularity_counts.npy": {
+      "sha256": "f7cf4ad3a954133b57f3e54a44235710094ba0eeeba50f52174f1ed5c9e75c3f",
+      "bytes": 152
+    },
+    "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool8\\worker_receipt.json": {
+      "sha256": "cc9a3eee98e44237ec1c3d6ded079a7845169444a9ec7f602664cded139a1435",
+      "bytes": 4556
+    },
+    "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool8\\velocity.npy": {
+      "sha256": "ccc00ef3ad5ee04c2a1bd6212034ede568202ecbfb5a31777bf2d9a1661beffc",
+      "bytes": 7808
+    },
+    "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool8\\singularity_counts.npy": {
+      "sha256": "f7cf4ad3a954133b57f3e54a44235710094ba0eeeba50f52174f1ed5c9e75c3f",
+      "bytes": 152
+    },
+    "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool12\\worker_receipt.json": {
+      "sha256": "9a5e6c5f5af99ba37aa265edb2fc2bc6bebb9959b5aabaafae427689e841ad6b",
+      "bytes": 4565
+    },
+    "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool12\\velocity.npy": {
+      "sha256": "ccc00ef3ad5ee04c2a1bd6212034ede568202ecbfb5a31777bf2d9a1661beffc",
+      "bytes": 7808
+    },
+    "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool12\\singularity_counts.npy": {
+      "sha256": "f7cf4ad3a954133b57f3e54a44235710094ba0eeeba50f52174f1ed5c9e75c3f",
+      "bytes": 152
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p_0d318fbd83e745b8\\c_4648cbc1c8824d46\\run_manifest.json": {
+      "sha256": "69b207c1db148990434caf837a0dee0c8da922c073477f19dab813b31d3d2819",
+      "bytes": 37940
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p_0d318fbd83e745b8\\c_4648cbc1c8824d46\\resolved_config.json": {
+      "sha256": "91ff37d3ebfe34ed8f11bc8e7995f94509f9e968ae758a1296da7ac89c4cbbcc",
+      "bytes": 2431
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p_0d318fbd83e745b8\\c_4648cbc1c8824d46\\history.csv": {
+      "sha256": "30c7b888714e10f08fc08699b3300795472988db173050b8f14c01f071d65147",
+      "bytes": 21356
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p_0d318fbd83e745b8\\c_4648cbc1c8824d46\\accepted_quarters.csv": {
+      "sha256": "da7ac0d5abfee1b4630178c1e0cd75af4354a3e3251761da73d2a472340caa06",
+      "bytes": 18285
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p_0d318fbd83e745b8\\c_4648cbc1c8824d46\\raw_outputs\\accepted_frames.jsonl.gz": {
+      "sha256": "8f02326884fce75cdf1459be45d890a1fc62c9ecc74130af75c52359b727066f",
+      "bytes": 9805694
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p_0d318fbd83e745b8\\c_4648cbc1c8824d46\\endpoint_replay_000001.json": {
+      "sha256": "4b0a4b8ec75f419883d01eb373ae9d64cf6e1a6f7fafd731d73b7e2f5b2e6b49",
+      "bytes": 4501
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p_0d318fbd83e745b8\\c_4648cbc1c8824d46\\endpoint_replay_000002.json": {
+      "sha256": "132053be1d62b6e2d841ed41e820b4032cb828643fd070dff136d789338a2bae",
+      "bytes": 4501
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p_0d318fbd83e745b8\\c_4648cbc1c8824d46\\four_quarter_checkpoint_replay_000000.json": {
+      "sha256": "fc6be56c2ee31b3b192329a9a325fb816d00e7a69d87ceafccbf21dd7ad22dc3",
+      "bytes": 1353155
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p_0d318fbd83e745b8\\c_4648cbc1c8824d46\\worker_ownership.json": {
+      "sha256": "c6821c569a74365da4e25db8ad3db5dcf6b7a638cee02ea9e1eb02e4016118a7",
+      "bytes": 558
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p_0d318fbd83e745b8\\execution_receipt.json": {
+      "sha256": "59accf6ec919878d4f00baa750d3b9ab759dc84f0b8b1c897e63b9701e0f7e7e",
+      "bytes": 613188
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p_0d318fbd83e745b8\\actual_retained_tool_terminal.json": {
+      "sha256": "4b9f542796227df09b986ad3c2df609a3651aee945271d8ff45bcb3bb6258e06",
+      "bytes": 449
+    }
+  },
+  "reference": "Exact original closed32prefix, not a truncated or resumed runtime"
+}

@@ -1,0 +1,306 @@
+"""Fresh16-rank100us/10ms SIMPLE control; default source preflight only.
+
+--prepare executes only ownership, case import, fresh capture/registration and
+100 mesh-only advances; no fluid call. --run-pilot also requires root's separate
+source/profile-bound production authorization and repeats its own preparation.
+All old source files, failed fields and results remain immutable.
+"""
+from pathlib import Path
+from datetime import datetime,timezone
+import argparse,copy,csv,ctypes,hashlib,importlib.util,json,math,os,re,shutil,subprocess,sys,time,uuid
+from ctypes import wintypes
+sys.dont_write_bytecode=True
+ROOT=Path(__file__).resolve().parent
+PROFILE=ROOT/'pilot100_profile.json'
+PROFILE_SHA='3ba8c82ff41f1d232b91b4ee4bbd1c1a40678124e7f060b8253c0093b185b35b'
+ANSYS=Path('C:/Program Files/ANSYS Inc/v261')
+PYFLUENT=ANSYS/'commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore'
+FLAGS=('recon/pressure-generic-gradient-t?','recon/pressure-recon-grad-ggcb?')
+SAVE_PATH=('dynamicMesh','options','in_cylinder','write_in_cylinder_ouput','file_name')
+FATAL=re.compile(r'floating.point.exception|received.a.fatal.signal|Divergence detected|negative cell volume|\bError:',re.I)
+class Memory(ctypes.Structure):
+ _fields_=[('length',ctypes.c_ulong),('load',ctypes.c_ulong)]+[(n,ctypes.c_ulonglong)for n in ('totalPhysical','availablePhysical','totalPage','availablePage','totalVirtual','availableVirtual','extended')]
+def utc():return datetime.now(timezone.utc).isoformat()
+def read(p):return json.loads(Path(p).read_text(encoding='utf-8-sig'))
+def bind(p):
+ p=Path(p).resolve();h=hashlib.sha256()
+ with p.open('rb')as f:
+  for v in iter(lambda:f.read(1048576),b''):h.update(v)
+ return dict(path=str(p),bytes=p.stat().st_size,sha256=h.hexdigest())
+def verify(b):
+ if bind(b['path'])!=b:raise ValueError('Immutable source/input changed: '+b['path'])
+def save(p,v):
+ p=Path(p);q=p.with_suffix(p.suffix+'.pending');q.write_text(json.dumps(v,indent=2,default=str,allow_nan=False)+'\n',encoding='utf-8');os.replace(q,p)
+def load(name,b):
+ verify(b);s=importlib.util.spec_from_file_location(name,b['path']);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
+def resources():
+ m=Memory();m.length=ctypes.sizeof(m);assert ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m))
+ return dict(utc=utc(),availablePhysicalGiB=m.availablePhysical/2**30,availableCommitGiB=m.availablePage/2**30,DfreeGiB=shutil.disk_usage(ROOT).free/2**30)
+def source_preflight():
+ assert bind(PROFILE)['sha256']==PROFILE_SHA
+ p=read(PROFILE)
+ for key in ('referenceProtocol','referenceEndReceipt','referenceAssessment','recordedPositions','recordedTimes'):verify(p[key])
+ for b in p['referenceInitialCaseData']:verify(b)
+ for b in p['unchangedSourceDependencies'].values():verify(b)
+ end=read(p['referenceEndReceipt']['path']);a=read(p['referenceAssessment']['path'])
+ assert end['actualNativeCallsReturned']==40 and a['strictPassedSteps']and len(a['strictPassedSteps'])==26
+ assert p['reference250us40IsStrictPass']is False and p['dtS']==.0001 and p['steps']==100
+ return p
+def host_solvers():
+ command=['powershell.exe','-NoProfile','-Command',"@(Get-CimInstance Win32_Process | Where-Object { $_.Name -match '^(fluent|fl2610|cx2610|fl_mpi2610|fluent_mpi2610)\.exe$' } | Select-Object ProcessId,ParentProcessId,Name,CreationDate,ExecutablePath) | ConvertTo-Json -Compress"]
+ x=subprocess.run(command,capture_output=True,text=True,timeout=25,creationflags=subprocess.CREATE_NO_WINDOW)
+ assert x.returncode==0,(x.stdout,x.stderr)
+ return json.loads(x.stdout)if x.stdout.strip()else []
+def retained_identity(proc):
+ # The retained kernel handle, not a later PID lookup, identifies cleanup ownership.
+ kernel=ctypes.WinDLL('kernel32',use_last_error=True)
+ kernel.GetProcessTimes.argtypes=[wintypes.HANDLE]+[ctypes.POINTER(wintypes.FILETIME)]*4
+ kernel.GetProcessTimes.restype=wintypes.BOOL
+ created,ended,kern,user=[wintypes.FILETIME()for _ in range(4)]
+ assert kernel.GetProcessTimes(wintypes.HANDLE(int(proc._handle)),ctypes.byref(created),ctypes.byref(ended),ctypes.byref(kern),ctypes.byref(user))
+ kernel.QueryFullProcessImageNameW.argtypes=[wintypes.HANDLE,wintypes.DWORD,wintypes.LPWSTR,ctypes.POINTER(wintypes.DWORD)]
+ kernel.QueryFullProcessImageNameW.restype=wintypes.BOOL
+ text=ctypes.create_unicode_buffer(32768);size=wintypes.DWORD(len(text))
+ assert kernel.QueryFullProcessImageNameW(wintypes.HANDLE(int(proc._handle)),0,text,ctypes.byref(size))
+ return dict(pid=proc.pid,rawCreationFILETIME=(created.dwHighDateTime<<32)|created.dwLowDateTime,image=bind(text.value),identityFromActualRetainedKernelHandle=True)
+class Owner:
+ def __init__(self,p,compiler):
+  self.p=p;self.token=uuid.uuid4().hex;self.out=ROOT/'runs'/('p_'+self.token[:12]);self.out.mkdir(parents=True)
+  self.runtime=ROOT/'runtime'/('e_'+self.token[:8]);self.runtime.mkdir(parents=True)
+  for n in ('tmp','cache','server'):(self.runtime/n).mkdir()
+  self.proc=self.session=None;self.streams=[];self.allowedSaveNames={p['referenceSettings']['dynamicMesh']['options']['in_cylinder']['write_in_cylinder_ouput']['file_name']}
+  self.state=dict(schema='fresh-bounded-SIMPLE100us-Fluent-owner-v1',token=self.token,startedUtc=utc(),output=str(self.out),runtime=str(self.runtime),processorCount=16,sessionReady=False,ownershipReleased=False,solverLaunched=False,observations=[],requiredClosedPredecessors=dict(actual16Compiler=compiler))
+ def record(self,name,value):
+  f=self.out/(f'{len(self.state["observations"]):04d}_'+name+'.json');save(f,dict(name=name,value=value,utc=utc()));self.state['observations'].append(dict(name=name,**bind(f)));self.persist()
+ def persist(self):save(self.out/'console_stage.json',self.state)
+ def __enter__(self):
+  self.lock=ROOT/'.fresh_fluent16.lock'
+  with self.lock.open('x',encoding='utf-8')as f:f.write(self.token)
+  try:
+   observed=resources();assert observed['availablePhysicalGiB']>=20 and observed['availableCommitGiB']>=18 and observed['DfreeGiB']>=50,observed
+   existing=host_solvers();assert not existing,existing
+   self.state['preLaunchResources']=observed;self.state['actualOtherHostSolversBeforeLaunch']=existing
+   sys.path.insert(0,str(PYFLUENT))
+   import ansys.fluent.core as pf
+   from ansys.fluent.core.launcher.standalone_launcher import StandaloneLauncher
+   from ansys.fluent.core.launcher.launcher_utils import _await_fluent_launch
+   env=dict(os.environ,TEMP=str(self.runtime/'tmp'),TMP=str(self.runtime/'tmp'),TMPDIR=str(self.runtime/'tmp'),XDG_CACHE_HOME=str(self.runtime/'cache'),SERVER_INFO_DIR=str(self.runtime/'server'),AWP_ROOT261=str(ANSYS),PYTHONDONTWRITEBYTECODE='1')
+   os.environ.update({k:env[k]for k in ('TEMP','TMP','TMPDIR','XDG_CACHE_HOME','SERVER_INFO_DIR','AWP_ROOT261')});os.chdir(self.runtime)
+   pf.config.fluent_server_info_dir=str(self.runtime/'server');pf.config.launch_fluent_ip='127.0.0.1'
+   launcher=StandaloneLauncher(mode='solver',product_version=261,dimension=3,precision='double',processor_count=16,ui_mode='no_gui_or_graphics',fluent_path=str(ANSYS/'fluent/ntbin/win64/fluent.exe'),cwd=str(self.runtime),env=env,py=False,start_timeout=90,cleanup_on_exit=False,start_transcript=False,start_watchdog=False)
+   sif=Path(launcher._server_info_file_name).resolve();assert sif.parent==self.runtime/'server'
+   for n in ('fluent.stdout.log','fluent.stderr.log'):self.streams.append((self.out/n).open('wb'))
+   kw=dict(launcher._kwargs);kw.update(stdin=subprocess.PIPE,stdout=self.streams[0],stderr=self.streams[1],creationflags=subprocess.CREATE_NO_WINDOW)
+   self.proc=subprocess.Popen(launcher._launch_cmd,**kw);self.state.update(solverLaunched=True,actualLaunchCommand=launcher._launch_cmd,freshLauncherPid=self.proc.pid,retainedLaunchIdentity=retained_identity(self.proc));self.persist()
+   _await_fluent_launch(str(sif),90,launcher._sifile_last_mtime)
+   self.session=launcher.new_session._create_from_server_info_file(server_info_file_name=str(sif),file_transfer_service=None,cleanup_on_exit=True,start_transcript=False,launcher_args=launcher.argvals,inside_container=False);self.session._process=self.proc
+   cp=self.session.connection_properties;self.state.update(sessionReady=True,actualPort=int(cp.port),actualCortexPid=cp.cortex_pid,actualVersion=str(self.session.get_fluent_version()),postLaunchResources=resources());self.persist()
+   self.session.transcript.start(file_name=str(self.out/'actual_fluent_transcript.log'),write_to_stdout=False)
+   print(json.dumps(dict(event='fresh16_ready',output=str(self.out),runtime=str(self.runtime))),flush=True);return self
+  except BaseException:self.__exit__(*sys.exc_info());raise
+ def __exit__(self,typ,error,tb):
+  if error:self.state['error']=dict(type=typ.__name__,message=str(error))
+  if self.session is not None:
+   try:self.session.exit();self.state['sdkExitReturned']=True
+   except BaseException as e:self.state['sdkExitError']=str(e)
+  if self.proc is not None:
+   while True:
+    try:
+     self.state['actualLauncherExitCode']=self.proc.wait(timeout=50);self.state['actualRetainedPopenWaitReturned']=True;break
+    except subprocess.TimeoutExpired:
+     self.state['actualRetainedExitStillPendingUtc']=utc();self.state['automaticTerminationOnTimeoutPerformed']=False;self.persist()
+     print(json.dumps(dict(event='actual_owned_exit_pending',output=str(self.out),automaticKillPerformed=False)),flush=True)
+   self.state['ownershipReleased']=self.proc.poll()is not None
+  if self.proc is None:
+   self.state.update(ownershipReleased=True,solverNeverLaunched=True)
+  for f in self.streams:f.close()
+  remaining=host_solvers();self.state['actualOtherHostSolversAfterClosure']=remaining;self.state['allFreshHostSolversConfirmedAbsent']=not remaining
+  normal=not remaining and self.state.get('sdkExitReturned')is True and self.state.get('actualLauncherExitCode')==0 and self.state['ownershipReleased']and 'ownedTreeStopExitCode'not in self.state
+  self.state.update(endedUtc=utc(),normalNativeClosurePassed=normal,success=typ is None and normal,postClosureResources=resources());self.persist();save(self.out/'actual_owner_exit.json',self.state)
+  if self.lock.exists()and self.lock.read_text()==self.token and self.state['ownershipReleased']:self.lock.unlink()
+  print(json.dumps(dict(event='fresh16_closed',output=str(self.out),normalNativeClosurePassed=normal)),flush=True)
+  if typ is None and not normal:raise RuntimeError('Actual owned Fluent closure failed; do not publish or admit flow')
+  return False
+
+def hidden(s):return {k:s.scheme.eval("(rpgetvar '"+k+")")for k in FLAGS}
+def canon(v):return json.dumps(v,sort_keys=True,separators=(',',':'),allow_nan=False)
+def settings_match(o,reader,dt):
+ actual=reader.actual_settings(o.session);comparison=copy.deepcopy(actual);expected=copy.deepcopy(o.p['referenceSettings']);expected['timeStepS']=dt
+ for values in (comparison,expected):
+  c=values['dynamicMesh']['options']['in_cylinder'];assert c['enabled']is False and c['write_in_cylinder_ouput']['enabled']is False
+  f=c['write_in_cylinder_ouput'];assert f['file_name']in o.allowedSaveNames,f['file_name'];f['file_name']='EXACT_DISABLED_SAVE_METADATA'
+ assert canon(comparison)==canon(expected),'Actual complete settings differ from reference plus sole timestep/verified-disabled-save metadata'
+ assert hidden(o.session)==o.p['referenceHiddenFlags']
+ return actual
+
+def disabled_save_metadata(case):
+ assert str(case).endswith('.cas.h5')
+ return str(case)[:-7]+'.txt'
+
+def configure_reference(o,reader,configure,zones):
+ s=o.session;case=o.runtime/('configured_'+uuid.uuid4().hex[:8]+'.cas.h5')
+ result=configure.configure(s,o.record,o.runtime,zones,case_name=case.name)
+ assert Path(result['case']).resolve()==case and case.is_file()
+ o.record('actual_saved_configured_case_binding',bind(case));o.allowedSaveNames.add(disabled_save_metadata(case))
+ # Apply only reference numerical settings. Complete actual snapshots below
+ # must equal the genuine reference, except dt and exact disabled file metadata.
+ method=s.settings.solution.methods.p_v_coupling.flow_scheme;assert 'SIMPLE'in method.allowed_values();method.set_state('SIMPLE')
+ s.settings.solution.methods.set_state(o.p['referenceSettings']['methods'])
+ s.settings.solution.controls.set_state(o.p['referenceSettings']['controls'])
+ if hidden(s)!=o.p['referenceHiddenFlags']:
+  assert o.p['referenceHiddenFlags']==dict(zip(FLAGS,(False,True)))
+  s.tui.solve.set.gradient_options.pressure_reconstruction_type('no')
+ s.settings.solution.run_calculation.parameters.time_step_size=.0001
+ s.settings.solution.run_calculation.parameters.max_iter_per_time_step=300
+ observed=settings_match(o,reader,.0001);o.record('actual_reference_settings_with_only100us_step',observed)
+ return observed
+
+def capture_geometry(o,smoke,np,positions,times,at,bindings,members,routes,label):
+ s=o.session;dest=o.out/label;dest.mkdir();coordinates={};observed_members={}
+ # Capture UDF preserves existing files by design. Move only these owned,
+ # unbound runtime copies; registration binds its separate immutable snapshots.
+ expected_paths=[o.runtime/f'baffle_capture_{stem}_rank_{rank}.csv'for rank in range(16)for stem in ('nodes','complete')]
+ assert all(p.is_file()for p in expected_paths)
+ archive=dest/'preexisting_runtime_captures';archive.mkdir();archived=[];old_ids={}
+ for source in expected_paths:
+  before=bind(source);old_ids[source.name]=source.stat().st_ino;target=archive/source.name
+  source.rename(target);assert bind(target)['sha256']==before['sha256']
+  archived.append(dict(sourceBeforeMove=before,preserved=bind(target),sourceFileIdentity=old_ids[source.name],preservedFileIdentity=target.stat().st_ino))
+ save(dest/'runtime_capture_preservation.json',archived)
+ assert not any(p.exists()for p in expected_paths)
+ start_ns=time.time_ns();s.execute_tui('/define/user-defined/execute-on-demand "'+smoke.CAPTURE_SYMBOL+'"')
+ fresh=[]
+ for source in expected_paths:
+  assert source.is_file()and source.stat().st_ino!=old_ids[source.name]
+  assert source.stat().st_mtime_ns>=start_ns-2000000000
+  fresh.append(dict(binding=bind(source),newFileIdentity=source.stat().st_ino,mtimeNs=source.stat().st_mtime_ns,ctimeNs=source.stat().st_ctime_ns,creationTimeMayBeTunneledOnWindowsExFAT=True))
+ save(dest/'fresh_capture_file_identity.json',dict(requestedAtNs=start_ns,filesystemTimestampToleranceS=2,all32NewIdentitiesAndFreshModificationTimesVerified=True,all32PathsAbsentBeforeCapture=True,creationTimesObservedNotUsedForFreshness=True,files=fresh))
+ for rank in range(16):
+  for stem in ('nodes','complete'):
+   p=o.runtime/f'baffle_capture_{stem}_rank_{rank}.csv';shutil.copy2(p,dest/p.name)
+  complete=smoke.rows(dest/f'baffle_capture_complete_rank_{rank}.csv')
+  assert len(complete)==4 and all(int(x['rank'])==rank and int(x['compute_nodes'])==16 and int(x['complete'])==1 for x in complete)
+  for row in smoke.rows(dest/f'baffle_capture_nodes_rank_{rank}.csv'):
+   key=(rank,int(row['side']),int(row['node_id']));value=np.asarray([float(row[k])for k in ('x_m','y_m','z_m')])
+   assert np.all(np.isfinite(value))
+   if key in coordinates:assert np.max(np.abs(coordinates[key]-value))<=1e-12
+   coordinates[key]=value;observed_members.setdefault((rank,key[1],int(row['thread_id'])),set()).add(key[2])
+ assert set(coordinates)==set(bindings)and all(observed_members.get(k,set())==value for k,value in members.items())
+ k=int(np.searchsorted(times,at,side='right'))-1;k=max(0,min(k,len(times)-2));q=(at-times[k])/(times[k+1]-times[k]);maximum=0.
+ for key,row in bindings.items():
+  side,i,j=(int(row[n])for n in ('side','span_cell','chord_cell'));u,v,off=(float(row[n])for n in ('span_weight','chord_weight','normal_offset_m'));assert abs(off)<=1e-10
+  c=np.asarray([(1-q)*positions[k,side,i+di,j+dj]+q*positions[k+1,side,i+di,j+dj]for di,dj in ((0,0),(1,0),(0,1),(1,1))])
+  expected=sum(weight*c[n]for n,weight in enumerate(((1-u)*(1-v),u*(1-v),(1-u)*v,u*v)))
+  normal=np.cross((1-v)*(c[1]-c[0])+v*(c[3]-c[2]),(1-u)*(c[2]-c[0])+u*(c[3]-c[1]));expected+=off*normal/np.linalg.norm(normal)
+  assert np.all(np.isfinite(expected))
+  error=float(np.linalg.norm(coordinates[key]-expected));assert math.isfinite(error)
+  maximum=max(maximum,error)
+ assert maximum<=1e-12,maximum
+ result=dict(timeS=at,completeCurrentRankLocalNodeAndThreadCoverage=True,maximumPositionErrorM=maximum,strict1e12PositionGatePassed=True,sourceTimes=bind(o.p['recordedTimes']['path']),captures=[bind(p)for p in dest.glob('*.csv')]);save(dest/'actual_geometry_comparison.json',result);return result
+
+def prepare(o,p,mods):
+ import numpy as np
+ s=o.session;reader=mods['settingsReader'];physical=mods['physical'];register=mods['registration'];configure=mods['configure'];smoke=mods['smoke']
+ pair=p['referenceInitialCaseData'];case=next(x for x in pair if x['path'].endswith('.cas.h5'))
+ s.settings.file.read(file_type='case-data',file_name=case['path']);assert abs(float(s.scheme.eval("(rpgetvar 'flow-time)")))<1e-14 and reader.completed_time_steps(s)==0
+ loaded=s.settings.setup.user_defined.unload.udf_library_name.allowed_values()
+ for name in ('motion16','capture16'):
+  if name in loaded:s.settings.setup.user_defined.unload(udf_library_name=[name])
+ geometry=physical.prepare(s,o.record,o.runtime,o.out);zones=geometry['actualWingZones']
+ s.settings.setup.dynamic_mesh.enabled=True;s.settings.setup.dynamic_mesh.methods.remeshing.enabled=False;s.settings.setup.dynamic_mesh.methods.layering.enabled=False
+ def routes(label,first=False):return register.register(s,o.record,o.runtime,o.out,o.out/label,compiler_run=p['compilerRun'],compiler_session=p['compilerSession'],capture_already_exists=first)
+ registration=routes('fresh_initial_registration',True);configure_reference(o,reader,configure,zones)
+ # Save our own genuine initialized T0 pair before mesh-only preview.
+ own=o.runtime/'own_initialized100us_T0.cas.h5';s.settings.file.write_case_data(file_name=str(own));o.allowedSaveNames.add(disabled_save_metadata(own))
+ settings_match(o,reader,.0001)
+ mp,manifest,bindings,members,route=smoke.route_model(Path(registration['manifest']).parent)
+ positions=np.load(p['recordedPositions']['path'],mmap_mode='r');times=np.load(p['recordedTimes']['path'],mmap_mode='r')
+ preview=o.out/'preview100';preview.mkdir();stream=(preview/'actual_mesh_preview.log').open('x',encoding='utf-8');callback=s.transcript.register_callback(lambda text:(stream.write(text),stream.flush()),keep_new_lines=True)
+ checks=[];geometry_checks=[]
+ try:
+  for step in range(1,101):
+   start=(o.out/'actual_fluent_transcript.log').stat().st_size
+   s.settings.setup.dynamic_mesh.mesh_motion(dt=.0001,steps=1,display_grid=False,display_frequency=1,save_picture=False,enable_autosave=False,update_mesh_interfaces=False,update_overset_interfaces=False,update_monitors=False)
+   for _ in range(20):
+    with (o.out/'actual_fluent_transcript.log').open('rb')as f:f.seek(start);text=f.read().decode('utf-8',errors='replace')
+    clocks=[float(x)for x in re.findall(r'Updating mesh to time\s*([\d.eE+-]+)',text)];vol=[float(x)for x in re.findall(r'Minimum Volume\s*=\s*([\d.eE+-]+)',text)];quality=[float(x)for x in re.findall(r'Minimum Orthogonal Quality\s*=\s*([\d.eE+-]+)',text)]
+    try:
+     callbacks=smoke.callback_receipt(text,step*.0001,route,members)
+    except ValueError:
+     callbacks=None
+    if clocks and vol and quality and callbacks:break
+    time.sleep(.1)
+   assert len(clocks)==len(vol)==len(quality)==1 and abs(clocks[0]-step*.0001)<1e-12 and vol[0]>0 and quality[0]>=.01 and not FATAL.search(text)
+   callbacks=smoke.callback_receipt(text,step*.0001,route,members);checks.append(dict(step=step,timeS=clocks[0],minimumVolumeM3=vol[0],minimumQuality=quality[0],all64CallbacksObserved=callbacks['all64ActualLocalCallbacksObserved']))
+   if step in p['offKnotCaptureSteps']:geometry_checks.append(capture_geometry(o,smoke,np,positions,times,step*.0001,bindings,members,route,f'preview_geometry_{step:04d}'))
+  proof=dict(schema='actual-owned16-100us10ms-mesh-preview-v1',passed=True,steps=100,dtS=.0001,endS=.01,meshOnly=True,fluidStepsExecuted=0,minimumQualityCriterion=.01,stepReports=checks,geometryChecks=geometry_checks,notFull4800StepPreview=True)
+  save(preview/'actual_preview_receipt.json',proof)
+ finally:s.transcript.unregister_callback(callback);stream.close()
+ # Mesh preview is not elapsed fluid time. Restore only our own true T0.
+ s.settings.file.read(file_type='case-data',file_name=str(own));assert abs(float(s.scheme.eval("(rpgetvar 'flow-time)")))<1e-14 and reader.completed_time_steps(s)==0
+ registration=routes('fresh_post_preview_registration');configure_reference(o,reader,configure,zones)
+ final=o.runtime/'prepared100us_T0.cas.h5';s.settings.file.write_case_data(file_name=str(final));o.allowedSaveNames.add(disabled_save_metadata(final))
+ settings=settings_match(o,reader,.0001)
+ result=dict(schema='actual-fresh100us-SIMPLE10ms-preparation-v1',prepared=True,profile=bind(PROFILE),source=bind(__file__),ownerToken=o.token,output=str(o.out),ranks=16,dtS=.0001,steps=100,physicalEndS=.01,
+  reference250us40Passed=False,referenceStrictPassCount=26,referenceProtocol=p['referenceProtocol'],referenceInitialState=pair,
+  actualPreview=bind(preview/'actual_preview_receipt.json'),actualNewRegistration=bind(registration['manifest']),actualSettings=settings,hiddenFlags=hidden(s),
+  actualInitializedCaseData=[bind(final),bind(final.with_name('prepared100us_T0.dat.h5'))],fluidStepsExecuted=0,all100FluidStepsPending=True,full12CycleAdmission=False,physicalValidationEstablished=False)
+ save(o.out/'actual_preparation_receipt.json',result);return result,geometry['actualWingZones']
+
+def pilot(o,p,mods,prepared,zones):
+ s=o.session;reader=mods['settingsReader'];parser=mods['residualParser'];reports=mods['reports'];loads=mods['loadParser']
+ walls={wing:[x['name']for x in zones if x['side']==side]for side,wing in enumerate(('left','right'))};sides={name:wing for wing,names in walls.items()for name in names}
+ (o.out/'loads').mkdir()
+ observations=[];started=time.monotonic();history=o.out/'pilot_history.jsonl'
+ with history.open('x',encoding='utf-8')as hist:
+  for step in range(1,101):
+   assert resources()['availableCommitGiB']>=12
+   settings_match(o,reader,.0001);assert reader.completed_time_steps(s)==step-1
+   log=o.out/'actual_fluent_transcript.log';offset=log.stat().st_size
+   s.settings.solution.run_calculation.dual_time_iterate(time_step_count=1,max_iter_per_step=300)
+   clock=float(s.scheme.eval("(rpgetvar 'flow-time)"));count=reader.completed_time_steps(s)
+   for attempt in range(21):
+    with log.open('rb')as f:f.seek(offset);text=f.read().decode('utf-8',errors='replace')
+    if len(parser.analyze_text(text,target=1e-5)['completedSteps'])==1:break
+    time.sleep(.1)
+   gate=reader.segment_gate(parser,text,step,step*.0001,clock,count);actual=gate['actualResidualAnalysis']['completedSteps'][0]
+   assert gate['exactStepAndClockPassed']and gate['fatalDiagnosticAbsent']and actual['lastResidualsFinite']and not FATAL.search(text)
+   dest=reports.capture_six_decomposed_reports(s,walls,o.out/'loads',f'step_{step:04d}');signed={}
+   for kind in ('forces','moments'):
+    for axis in ('x','y','z'):
+     sections=loads.parse(dest/(kind+'_'+axis+'.txt'),sides);vec=next(x for x in sections if x['vectorSection']);proj=next(x for x in sections if not x['vectorSection']);value,arithmetic=loads.arithmetic(vec,proj,sides);assert all(x['passed']for x in arithmetic)
+     if axis=='x':signed[kind]=value
+   meshdir=o.out/f'mesh_{step:04d}';meshdir.mkdir();f=(meshdir/'actual_mesh.log').open('x',encoding='utf-8');cb=s.transcript.register_callback(lambda text:(f.write(text),f.flush()),keep_new_lines=True)
+   try:
+    s.settings.mesh.check();s.settings.mesh.quality()
+    for attempt in range(20):
+     text=(meshdir/'actual_mesh.log').read_text()
+     if re.search(r'Minimum Orthogonal Quality\s*=',text)and re.search(r'(?:Minimum Volume\s*=|minimum volume \(m3\):)',text):break
+     time.sleep(.1)
+   finally:s.transcript.unregister_callback(cb);f.close()
+   text=(meshdir/'actual_mesh.log').read_text();vol=[float(x)for x in re.findall(r'(?:Minimum Volume\s*=|minimum volume \(m3\):)\s*([\d.eE+-]+)',text)];quality=[float(x)for x in re.findall(r'Minimum Orthogonal Quality\s*=\s*([\d.eE+-]+)',text)];assert vol and min(vol)>0 and quality and min(quality)>=.01
+   row=dict(step=step,timeS=clock,strictResidualAndMarkerPassed=gate['strictGatePassed'],actualResidual=actual,signedLoads=signed,minimumVolumeM3=min(vol),minimumQuality=min(quality),elapsedS=time.monotonic()-started)
+   hist.write(json.dumps(row,allow_nan=False)+'\n');hist.flush();observations.append(row)
+   if step in p['checkpointSteps']:
+    path=o.out/f'checkpoint_{step:04d}';path.mkdir();s.settings.file.write_case_data(file_name=str(path/'actual_fields.cas.h5'));o.allowedSaveNames.add(str(path/'actual_fields.txt'));settings_match(o,reader,.0001)
+   if step%20==0:print(json.dumps(dict(event='bounded_fluid_progress',step=step,steps=100,timeS=clock)),flush=True)
+ save(o.out/'actual_pilot_end_receipt.json',dict(schema='actual-bounded100us-SIMPLE10ms-result-v1',completedSteps=len(observations),requestedSteps=100,actualEndS=.01,strictPassedSteps=sum(x['strictResidualAndMarkerPassed']for x in observations),allResidualMissesPreserved=True,elapsedS=time.monotonic()-started,history=bind(history),source=bind(__file__),profile=bind(PROFILE),referenceProtocol=p['referenceProtocol'],CFDQualified=False,physicalAccuracyQualified=False,settledPeriodicityQualified=False,full12CycleAdmitted=False))
+
+def main():
+ parser=argparse.ArgumentParser(description=__doc__);g=parser.add_mutually_exclusive_group();g.add_argument('--prepare',action='store_true');g.add_argument('--run-pilot',action='store_true');parser.add_argument('--production-admission-json',type=Path);args=parser.parse_args()
+ p=source_preflight()
+ if not(args.prepare or args.run_pilot):print(json.dumps(dict(sourcePreflightPassed=True,profile=bind(PROFILE),solverLaunched=False,fluidStepsExecuted=0)));return 0
+ if args.run_pilot:
+  assert args.production_admission_json is not None,'Root production admission required'
+  admission=read(args.production_admission_json)
+  assert admission.get('schema')=='authorized-bounded-Fluent-time100-pilot-v1'and admission.get('source')==bind(__file__)and admission.get('profile')==bind(PROFILE)and admission.get('fluidSteps')==100 and admission.get('ranks')==16 and admission.get('rootAuthorizedFluidPilot')is True
+ else:assert args.production_admission_json is None
+ mods={k:load('fresh100_'+k,b)for k,b in p['unchangedSourceDependencies'].items()}
+ guard=mods['compilerGuard'].closed_guard();compiler=guard.compiler16_closed(p['compilerRun'],p['compilerSession'])
+ with Owner(p,compiler)as o:
+  save(o.out/'prospective_profile.json',p);prepared,zones=prepare(o,p,mods)
+  if args.run_pilot:pilot(o,p,mods,prepared,zones)
+  source_preflight()
+  if not args.run_pilot:print(json.dumps(dict(event='actual_preparation_complete_no_fluid',preparation=bind(o.out/'actual_preparation_receipt.json'))),flush=True)
+ return 0
+if __name__=='__main__':raise SystemExit(main())

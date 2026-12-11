@@ -1,0 +1,129 @@
+ATT-Q7 BASELINE SETTINGS REPLAY DIAGNOSTIC V2 -- SOURCE ONLY
+
+This NEW package preserves every used V1/V2/V3/V4/V5/V6 source and result.
+It makes no CFD, mesh, motion, physical-accuracy or historical-closure claim.
+The original old retained command/owner outcome remains unknown. V6 parent
+exited1; its serial prefix p_207be9b13d2e passed normal0 but its16-rank owner
+failed settings_match before refined-mesh work. DIAGv1 root command26364 also
+exited1: its normal0 owner p_86b97a224113 has successfalse. It saved the actual
+13 original PISO-to-SIMPLE differences, then failed before any numeric setter
+because solid.get_state raised the precise inactive-object error. That failure
+is preserved, not relabelled as a successful diagnostic.
+
+CHANGE AND PRIMARY API CONTRACT
+cell_zone_compat.py only reads public metadata and all-zone inventory. It never
+sets, launches, connects by itself, initializes, iterates, moves mesh or changes
+any physical/scientific gate. The actual admitted session is supplied by Owner.
+Its complete collector records all successful values AND every query error:
+solid.get_attrs(['active?']), solid.is_active(), installed protobuf CELL_THREAD
+and FACE_THREAD constants, and session.fields.solution_variable_info.
+get_zones_info() with NO FILTER. It enumerates all public zone_names and public
+info[name], recording name, raw zone_id, raw zone_type, raw thread_type, count,
+and every public partition count/start_index/end_index. No private inventory
+and no session._get_zones_info/field_data projection is used. SDK_SOURCE_CONTRACT
+binds installed primary implementation, exact original case/data/profile, and
+the prior actual raw failure evidence. Public inventory names/IDs must be unique;
+this does not claim access to any backend duplicate names hidden by the SDK.
+
+All raw snapshot data are saved before proof validation. Any collection error,
+missing activity flag, unknown enum/type, duplicate ID/name, bad count or extra
+cell volume fails before setters. Raw active? must be the Boolean False in
+either documented get_attrs envelope; is_active() must also be Boolean False.
+All threads must be the explicit installed CELL/FACE enum constants (not guessed
+integers; booleans cannot masquerade as IDs/counts/enums). The complete returned
+inventory must have exactly one positive CELL_THREAD row: fluid named
+outer_farfield_geometry matching the sole raw cellFluid key, count276583 tied
+to the exact original case. No solid/dead/nonfluid/extra cell row is accepted.
+FACE raw types must be the original baseline wall/pressure-outlet/interior;
+unknown types reject. Public counts equal the sum of nonnegative integer
+partition counts; no unsupported inclusive/exclusive span relation is invented.
+
+The original raw solid getter error remains under rawBefore/rawAfter.queryErrors.
+No cellSolid={} is invented and the raw actual_settings tree is untouched.
+Semantic absence has a separate schema and separate proof file. Only the exact
+recorded inactive getter error can use this compatibility path. Other errors,
+including any other snapshot query error, fail. The collector and pure proof
+helper are reusable only in a future NEW private capture_baseline wrapper after
+separate review; the used original capture_baseline is not modified here.
+
+ZERO-STEP SCIENTIFIC SCOPE
+The driver inherits V1 complete settings/clock/default/context collection and
+the exact historical typed13-path allowlist. It extracts the SAME six AST
+statements from frozen runner.configure_reference. It never calls the full
+configure_reference, geometry/configure, standard_initialize, run_calculation,
+mesh preview, motion or remesh.16ranks;250us baseline-capture dt; fluid/motion/
+initialization/step counts all0. Before numeric replay it records complete raw
+settings+expected+raw differences and complete independent zone observations.
+After replay, finally saves the complete after snapshot before the original
+strict runner.settings_match. It retains the original hidden flags, genuine T0
+clock, idle state, pressure/velocity initialization defaults, absolute frame,
+context equality and raw-after-versus-profile equality as distinct observations.
+The raw tree is never normalized or misreported. Only the original disabled-save
+metadata exception operates on a COPY for the existing strict settings gate.
+The diagnostic cannot establish all-cell field uniformity, refined-mesh success,
+scientific residual completion or fluid accuracy. It does not repeat the passed
+serial prefix. Any later continuation requires a new separately reviewed source
+and fresh independent16-rank full gates, routes/preview/T0 and normal0 closure.
+
+ADMISSION
+admission(a) is validate-only: it never creates an Owner. It requires:
+ schema = authorized-q7-baseline-settings-replay-diagnostic-v2
+ driverSource = exact baseline_settings_diagnostic_v2.py binding
+ settingsDiagnosticV2SourceReadiness = exact new SOURCE_READY.json binding
+ settingsDiagnosticV2IndependentReview = bound source-review-v2 passed receipt
+ priorV1InactiveSolidFailure = exact actual_zero_step_settings_inactive_solid_
+   failure_20261025.json binding
+ readbackCompatibilityContract = exact new SDK_SOURCE_CONTRACT.json binding
+ rootAuthorizedProvenInactiveSolidReadback = true
+All V1 fields/review/readiness, actual V6 failure and successful serial provenance
+are retained. The exact V1 admission code/defaults/closure are invoked with only
+its final dispatch identity routed to this new driver/schema. All unchanged V6,
+V5/V4/V3/V2 guards, exact source/review/Prime/baseline/loss/orphan proof, same-host/
+boot/current ownership/ports/controllers/Native/Docker/resources/freshness gates
+still run. No old lock is moved. Fresh original Owner acquires its exclusive
+lock and performs original live resource/ownership/Native/Docker/engine guards.
+Only root may observe machines, prepare actual admission or execute engines.
+
+Counts/flags inherited unchanged:
+ rootAuthorizedZeroStepSettingsDiagnostic=true; processorCount integer16
+ steps=fluidSteps=meshMotionSteps=initializationCalls=integer0; dtS=.00025
+ applyOnlyRecordedReferenceNumerics=rejectUnrecordedDifferences=
+   doNotRepeatSerialCapture=true
+ rootAuthorizedMeshOnly/rootAuthorizedFluidPilot are nottrue.
+
+Dry default (source verification only; no queries/Owner/engine):
+ <installed python> baseline_settings_diagnostic_v2.py
+Validate-only root caller: verify_ready(); admission(bound_actual_admission).
+Actual separate root operation, only after frozen source AND independent review:
+ <installed python> baseline_settings_diagnostic_v2.py --diagnose --admission FILE
+
+ACTUAL OUTPUT CONTRACT (only if root executes later)
+Owner uses a NEW runs/p_* and runtime/e_*; all old outputs stay immutable.
+ actual_before_and_expected_settings.json: before-v2, rawBefore includes unchanged
+   raw settings/errors plus independent raw cellZoneReadback; no fake cellSolid.
+ actual_before_raw_leaf_differences.json: raw full-tree differences
+ actual_before_cell_zone_absence_proof.json: separate semantic proof
+ actual_before_leaf_differences.json: existing permitted-copy differences
+ actual_after_and_expected_settings.json: after-v2, saved in replay finally
+ actual_after_raw_leaf_differences.json; actual_after_cell_zone_absence_proof.json
+ actual_settings_used_by_original_strict_gate.json: raw exact gate read
+ actual_zero_step_settings_replay_body.json: body-v2, explicit proof/source binds,
+   original strict gate/clock/default evidence; rawSolidStateInvented=false
+ actual_owner_exit.json: original actual normal0/released/allabsent AND successtrue
+ actual_baseline_settings_diagnostic_receipt.json: wrapper-v2, new source/readiness,
+   body/owner/root admission, prior V1/V6 failures and successful serial bindings.
+Final stdout key actualSettingsDiagnostic binds the wrapper. Body creation alone
+is not closure. Only genuine terminal retained command0 plus passed normal Owner0
+and independently read-back bindings may be described as a passed settings-only
+diagnostic. A failure preserves raw observations, exits naturally, and creates no
+success wrapper. No historical outcome is invented.
+
+SOURCE CHECKS
+freeze_ready.py is dry unless --freeze. The freeze operation writes only this
+NEW package's source-check evidence/readiness, once, after blocked-process/kernel/
+network CPU/file-only tests. Tests use labelled temporary fixtures, exercise the
+actual production read/replay/original-strict-gate/normal-closure path, and prove
+bad metadata/inventory/count/activity/extraquery errors stop before any setter.
+The existing V1/V6/V5 suites are also retained. Tests/receipt flags explicitly say
+no actual diagnostic/engine was executed. Independent review must bind final frozen
+bytes; an earlier provenance-only review is not a DiagV2 source review.

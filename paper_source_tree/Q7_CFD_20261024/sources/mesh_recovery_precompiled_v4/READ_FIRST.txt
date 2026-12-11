@@ -1,0 +1,97 @@
+V4 SOURCE-ONLY FALLBACK: NO ENGINE/COMPILER/INTERRUPTION HAS RUN
+
+This is a procedural option, not permission to interrupt the retained92903
+command. Explicit author approval and actual scoped interruption/terminal/
+owner/port/shared-lock closure evidence are required before a fresh engine if
+that command is deliberately interrupted. It may finish naturally. No timeout
+is treated as failure, no PID is killed here, and old outcomes stay unchanged.
+
+Candidate: D:/RIEudf/uda8b2b48/capture, built2026-10-18 from the exact current
+b67434da... C source. Hostac0288d1.../node5e343bb7... are genuine AMD64/PE32+
+Fluent26.1.0 3ddp DLLs, separate scons0 and retained compiler21862 exit0.
+Installed declared headers885 and link libraries11 match historical bindings.
+Only generic DEFINE_ON_DEMAND(hb_capture_baffle_membership_candidate_v1) is
+registered: it reads fresh side/thread assignments and exports actual boundary
+nodes/complete rows at call time. No old geometry, node IDs, routes, motion,
+loads, stiffness, recorded surfaces or deformation library is copied.
+
+IMPORTANT historical scope: the old library was loaded/called in a one-node
+Fluent session, but that historical session was intentionally taskkilled with
+actual engine1 even though its driver returned0. V4 explicitly retains this;
+there is NO claim of historical normal-Fluent0 qualification. Fresh V4 serial
+load/new-mesh capture/registration and both serial+16 normal0 remain mandatory.
+
+No V2/V3 file changes. register_precompiled_capture privately reuses V2's exact
+run.__code__; admission/owner metadata/codec follow the already reviewed V3
+procedural recovery, and ONLY compile_serial_capture becomes a verified copy
+of the two old capture DLLs+source metadata into the new owned runtime/capture.
+The observed namespace remains hb_capture_baffle_membership_candidate_v1::capture.
+The one-node-only callback is NEVER substituted for the separate16-rank capture.
+Every actual new surface, assignment, complete serial union, fractional map,
+64-rank route files,1e-12m position,100preview quality/positive volume, physical
+settings, quiescent trueT0 restoration and normal owner0 gate stays original.
+
+V4 has distinct readiness/preparation/fluid schemas; it never labels reuse as
+a fresh compile or impersonates the original V3 driver. Prime parent1/server
+3221225786 and the bound completed-export audit remain explicit. Fresh0--10ms
+fluid is still diagnostic, using original V2 execute_fluid unchanged; all signed
+pressure/viscous6 loads and1e-5+final marker criteria remain unchanged. No400step
+extension, solver change, grid-independence or physical accuracy claim is added.
+
+Read-only commands (installed ANSYS Python3.10 or bundled PrimaryPython):
+  python -B -m unittest -v test_precompiled
+  python -B register_precompiled_capture.py
+  python -B precompiled_fluid_runner.py
+These do not query current processes/RPCs, load DLLs, launch or compile.
+
+FUTURE ROOT-ONLY COMMANDS AFTER REAL PRIOR CLOSURE AND ADMISSION REVIEW:
+  python -B register_precompiled_capture.py --prepare --admission FRESH_V4.json
+  python -B precompiled_fluid_runner.py --run --admission FRESH_FLUID_V4.json
+Use new output identities; no duplicate current command. Actual Owner retains
+the same exclusive shared lock,20GiBphysical/18GiBcommit/50GiBdisk launch floors,
+12GiBcommit runtime floor, no Native/Fluent overlap and natural retained waits.
+
+Admission fields extend genuine V3 fields; do not relabel old admissions:
+  schema: authorized-q7-precompiled-capture-registration-v4 (or fluid-v4)
+  driverSource: actual newdriver binding; sourceReadiness: immutable V2 readiness
+  recoverySourceReadiness/recoveryIndependentReview: genuine reviewed V3 bindings
+  precompiledSourceReadiness/precompiledIndependentReview: actual new V4 bindings
+  precompiledCaptureReuseAcknowledged:true
+  historicalNormalCaptureRuntimeZeroClaimed:false
+  priorBlockedCommandClosure: actual root-produced terminal-proof binding
+plus original Prime export/audit/baseline/independent V2 review and300s host fields.
+Registration requires rootAuthorizedMeshOnly:true,steps100,dtS0.0001.
+Fluid additionally requires rootAuthorizedFluidPilot:true,maxInnerIterations600,
+precompiledPreparationReceipt: actual V4 wrapper; preparationReceipt: its exact
+actual V2 recipe receipt; preparationOwnerExit: actual successful new16 owner0.
+
+priorBlockedCommandClosure schema root-observed-blocked-q7-command-closure-v4:
+retainedSessionId92903,actualToolResult(actual returned exit_code/session_id:null/
+chunk_id),actualOuterExitCode identical,actualOwnerExit binding,actualPriorLauncherExitCode
+and actualPriorSuccess matching that owner,priorOutcomeRelabelled:false,
+priorPortConfirmedAbsent/priorSharedLockConfirmedAbsent:true with bound actual
+AbsenceEvidence. Owner must actually release and return its retained child wait,
+with allFreshHostSolversConfirmedAbsent:true; successfalse/parent1 are allowed
+and preserved. closureMethod natural-terminal or author-approved-compiler-interruption.
+The latter additionally binds explicitUserApproval (the exact direct-human
+approval schema used by the separately reviewed cancellation helper),
+explicitUserMessageSource and cancellationAuthorization. Its actualInterruption
+must be the genuine actual-exact-child-compiler-interruption-observation-v1:
+verifiedActualIdentities must match all three exact original PID/birth/image
+bindings, including25864/birth134373280729149319/PythonSHA d2c3d6c6...;
+futureAuthorization must link these same approval/message/authorization bytes.
+The pinned cancellation helper/readiness/protocol 02c03bd6/a70c499f/d4f87e4b,
+accepted API, actual child exit1 and no parent/solver termination are required.
+The closed owner must match original token/output/runtime and exact retained
+launcher45680/birth134373280472941265, port54449 and cortex41136. Neither a
+different owner's closure nor a reused PID is accepted. This helper never
+creates approvals, cancellations or closure evidence.
+
+New actual receipt schemas:
+ actual-precompiled-generic-serial-capture-copy-v4
+ actual-precompiled-capture-independent-Fluent-preparation-v4
+ actual-precompiled-capture-bounded-fluid-result-v4
+The final wrapper binds the untouched V2 fluid result and all procedural reuse
+provenance. Existing V3-only plotting consumers must not silently accept it;
+a later narrow actual-data consumer adaptation/review may be needed. No plot
+contract or active/released manuscript is changed by this preparation.

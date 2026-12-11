@@ -1,0 +1,110 @@
+READY-TO-USE OPERATIONAL INSTRUCTIONS - NOT EXECUTED BY PREPARATION
+
+The only current launch blocker is real old-owner closure: old core44824 and
+venv wrapper43956 are still live; old actual exit, new handover, six-reference
+file and new owner do not exist at the read-only check. Keep old guard41840.
+
+AFTER actual old wrapper1 + lineage-bound core kernel1 + all8 old granted child0
+closures, container absence and released leases, run the existing reviewed
+offline finalizer to create the actual handover. It has no ACTIVE dependency.
+The six-reference builder likewise has no ACTIVE dependency: its imported base
+validator uses ACTIVE only in main(), which the library API does not call.
+
+Recommended order avoids an unprotected5min AC-idle gap during reference hashes:
+actual old closure -> finalizer handover -> start NEW coordinator WAITING REFS ->
+verify fresh wrapper/core -> switch ACTIVE -> prepare/start new guard -> build6refs.
+
+Frozen coordinator source519-523 creates fresh campaign_owner/coordinator_owner
+and packet-local lock;557-561 writes progress and waits30seconds while refs are
+missing. Grants remain empty and no original global lease is acquired. Strict
+reference verification is563; original lease acquire is590. It is a real live
+waiting owner, not a Native solver or a failed admission. No source edit needed.
+
+ONE-SHOT CURRENT-USER HIDDEN TASK REGISTRATION (run only after root gates above):
+
+function Start-NanOwnedOneShot {
+    param([string]$NamePrefix, [string]$Runner, [string]$WorkingDirectory,
+          [switch]$PreserveNativeTaskPriority)
+    $runnerFull = [IO.Path]::GetFullPath($Runner)
+    if (-not (Test-Path -LiteralPath $runnerFull -PathType Leaf)) { throw 'Runner missing' }
+    $svc = New-Object -ComObject 'Schedule.Service'
+    $svc.Connect()
+    $folder = $svc.GetFolder('\')
+    foreach ($existing in $folder.GetTasks(1)) {
+        foreach ($oldAction in $existing.Definition.Actions) {
+            if ($oldAction.Type -eq 0 -and ([string]$oldAction.Arguments).IndexOf($runnerFull, [StringComparison]::OrdinalIgnoreCase) -ge 0) {
+                throw ('A task already references this exact runner: ' + $existing.Name)
+            }
+        }
+    }
+    $currentUser = [Security.Principal.WindowsIdentity]::GetCurrent().Name
+    $def = $svc.NewTask(0)
+    $def.RegistrationInfo.Description = 'Owned one-shot Nan continuation; demand start only; no recurring trigger.'
+    $def.Principal.UserId = $currentUser
+    $def.Principal.LogonType = 3
+    $def.Principal.RunLevel = 0
+    $def.Settings.Enabled = $true
+    $def.Settings.Hidden = $true
+    $def.Settings.AllowDemandStart = $true
+    $def.Settings.ExecutionTimeLimit = 'PT0S'
+    $def.Settings.MultipleInstances = 2
+    $def.Settings.DisallowStartIfOnBatteries = $false
+    $def.Settings.StopIfGoingOnBatteries = $false
+    $def.Settings.RunOnlyIfIdle = $false
+    $def.Settings.IdleSettings.StopOnIdleEnd = $false
+    if ($PreserveNativeTaskPriority) { $def.Settings.Priority = 6 }
+    # Priority6 matches the existing Native task; no running process is changed.
+    $action = $def.Actions.Create(0)
+    $action.Path = Join-Path $env:WINDIR 'System32\WindowsPowerShell\v1.0\powershell.exe'
+    $action.Arguments = '-NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -File "' + $runnerFull + '"'
+    $action.WorkingDirectory = [IO.Path]::GetFullPath($WorkingDirectory)
+    # No Triggers.Create call: this task has zero triggers. TASK_CREATE=2,
+    # TASK_LOGON_INTERACTIVE_TOKEN=3, LUA=0, IgnoreNew=2; no password/elevation.
+    $name = $NamePrefix + [Guid]::NewGuid().ToString('N')
+    $registered = $folder.RegisterTaskDefinition($name, $def, 2, $currentUser, $null, 3, $null)
+    $instance = $registered.Run($null)
+    [pscustomobject]@{Name=$name; State=$registered.State; Instance=$instance.InstanceGuid; Runner=$runnerFull}
+}
+
+$newRoot = 'D:\A_paper_revision_RIE\Nan_Parallel_Expansion_20261022'
+Start-NanOwnedOneShot -NamePrefix 'NanFiveFamilies3_' -Runner "$newRoot\handover\run_scheduled.ps1" -WorkingDirectory $newRoot -PreserveNativeTaskPriority
+
+Before the reference file is created, wait for NEW/coordinator_owner.json and
+NEW/progress.json phase waiting_actual_prior_owner_drain_and_closed_references.
+Verify actual fresh live identity/creation/image through kernel APIs; do not
+substitute a task Running flag for process proof. The registered owner's PID
+is the real core, while scheduled_supervisor.stdout.log retainedChildPid is its
+venv wrapper. Capture their actual parent edge, raw creation FILETIMEs and
+canonical executable hashes. Existing old lineage JSON is historical only;
+no generic standalone capture script was found. Reuse the already audited
+guard Windows(pid).identity()/is_live() query-only API for both fresh processes,
+and actual Win32_Process ParentProcessId for the edge while both handles live.
+Require real ParentProcessId == fresh retainedChildPid, and core identity exactly
+matches NEW/coordinator_owner.json. Root owns the immutable new lineage receipt.
+
+Only after fresh identity verification, switch ACTIVE_NAN_SIMULATION_WORKING_ROOT
+to the exact newRoot (root-authorized operation), leaving old evidence intact.
+Do not prepare guard2 against the old ACTIVE pointer: it would bind old44824.
+
+NEW GUARD PREPARE/START (same PowerShell session retains the function above):
+
+$guardRoot = 'D:\A_paper_revision_RIE\Nan_Postprocess_20261022\operational_check\system_awake_guard_expansion_20261022'
+$guardPython = 'C:\Users\Jiabao.AN20\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe'
+& $guardPython -B "$guardRoot\system_awake_guard.py" --prepare
+if ($LASTEXITCODE -ne 0) { throw 'Fresh guard binding failed; do not register guard task' }
+Start-NanOwnedOneShot -NamePrefix 'NanSystemAwake3_' -Runner "$guardRoot\run_guard.ps1" -WorkingDirectory $guardRoot
+
+Require actual new api_acquisition.json with nonzero actualApiReturn, requested
+flags0x80000001, correct NEW target PID/creation/canonical image/hash, and actual
+live guard kernel identity/thread. No DISPLAY_REQUIRED/global power change.
+The source is byte-exact to the reviewed old guard; it waits50s, resets the same
+thread to0x80000000 and exits on its exact new target's exit/mismatch. Old guard
+resets only its old request; never terminate or repurpose it. Record its actual
+terminal reset when available, rather than claiming it before the receipt.
+
+Now run the exact reference-builder block in POST_CLOSURE_COMMANDS.txt. Creation
+of the verified six-reference file lets the already-running coordinator reverify
+it, acquire the original leases, then run three actual simultaneous prefix probes.
+No design enters until all three actual parent0/native0/source-equivalence/cache
+and concurrent-container gates pass. Root owns actual task/guard evidence and
+later final28 qualification. Runtime seal714df1... and review492969... unchanged.

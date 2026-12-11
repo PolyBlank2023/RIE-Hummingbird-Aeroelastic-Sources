@@ -1,0 +1,294 @@
+"""Derived descriptive analysis of a closed fresh v3 three-cycle proof screen.
+
+Prepared outside v3 runtime binding. No solver launch, live history read,
+full-family refinement claim or newly invented stability threshold.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+from datetime import datetime, timezone
+import json
+import math
+from pathlib import Path
+import sys
+
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import analyze_closed_family as shared
+
+TARGET = HERE.parent.parent / 'v3'
+PROOF_SCHEMA = 'same-time-coupling-native-experiment-v3-canonical-clock'
+CASE_SCHEMA = 'native-same-time-coupled-experiment-v3-canonical-clock-1'
+LABEL = 'coupled320_three_cycles'
+EXPECTED_LABELS = {'transaction_identity_641', 'coupled320_prefix7', LABEL}
+AXES, GROUPS = shared.AXES, shared.GROUPS
+read, require, sha, write, binding = shared.read, shared.require, shared.sha, shared.write, shared.binding
+
+
+def validate_proof_metadata(receipt, terminal):
+    require(receipt.get('schema') == PROOF_SCHEMA and receipt.get('stage') == 'proof'
+            and receipt.get('status') == 'completed' and receipt.get('actualDriverExitCode') == 0
+            and receipt.get('ownershipReleased') is True and bool(receipt.get('endedUtc'))
+            and receipt.get('failure') is None and receipt.get('nativeLaunched') is True,
+            'Fresh v3 proof driver did not complete and release ownership.')
+    require(terminal.get('exit_code') == 0 and terminal.get('session_id') is None,
+            'Actual retained proof command has not been observed exiting zero.')
+    require(receipt.get('prospectivePolicySha256') == shared.POLICY_SHA,
+            'Proof used another numerical coupling policy.')
+
+
+def _owned_closed(directory, manifest):
+    own_path = shared._verify_small_output(directory, manifest, 'worker_ownership.json')
+    own = read(own_path)
+    require(manifest.get('workerOwnership') == own and own.get('nativeClosed') is True
+            and own.get('actualDockerClientExitCode') == 0
+            and own.get('ownedContainerFinalCheck', {}).get('confirmedAbsent') is True
+            and own.get('containerName', '').startswith('v5-coupling-guard-'),
+            'Fresh native structural worker closure/absence is unconfirmed.')
+    return own
+
+
+def require_closed_proof(campaign):
+    campaign = Path(campaign).resolve(strict=True)
+    require(campaign.is_relative_to(TARGET / 'runs'), 'Identify a fresh v3 proof campaign explicitly.')
+    receipt = read(campaign / 'execution_receipt.json')
+    terminal = read(campaign / 'actual_retained_tool_terminal.json')
+    validate_proof_metadata(receipt, terminal)
+    shared.verify_sources(receipt['sourceBindings'])
+    entries = receipt.get('cases', [])
+    require(len(entries) == 3 and {x.get('label') for x in entries} == EXPECTED_LABELS,
+            'Proof must contain the transaction identity, prefix and three-cycle screen.')
+    selected = None
+    for entry in entries:
+        result = entry['result']
+        require(result.get('status') == 'completed', 'A native proof prerequisite did not complete.')
+        directory = Path(result['output']).resolve(strict=True)
+        require(directory.parent == campaign and directory.name == entry['caseIdentity'],
+                'Fresh proof result identity/path escaped this campaign.')
+        manifest = read(directory / 'run_manifest.json')
+        require(manifest.get('status') == 'completed' and manifest.get('failure') is None,
+                'Actual prerequisite manifest did not complete cleanly.')
+        if entry['label'] != 'transaction_identity_641':
+            _owned_closed(directory, manifest)
+        if entry['label'] == LABEL:
+            selected = directory, manifest, entry
+    require(selected is not None, 'Three-cycle native screen is absent.')
+    return campaign, receipt, selected
+
+
+def load_three_cycle_case(directory, manifest, entry, receipt):
+    require(manifest.get('schema') == CASE_SCHEMA and manifest.get('explicitLimitedPrefix') is False,
+            'Three-cycle analysis requires the full configured v3 screen, not a prefix or v2 recording.')
+    require(manifest.get('numericalCouplingPolicySha256') == shared.POLICY_SHA,
+            'Actual screen policy differs from its prospective numerical policy.')
+    shared.verify_sources(manifest['sourceBindings'])
+    for path, value in receipt['sourceBindings'].items():
+        require(manifest['sourceBindings'].get(path) == value, 'Screen/retained-driver source binding differs: ' + path)
+    names = ('case.json', 'resolved_config.json', 'metrics.json', 'history.csv', 'initialize_request.json')
+    files = {name: shared._verify_small_output(directory, manifest, name) for name in names}
+    cfg, raw, metrics, initialize = [read(files[name]) for name in
+                                   ('resolved_config.json', 'case.json', 'metrics.json', 'initialize_request.json')]
+    require(cfg == manifest['resolvedConfig'] == shared._resolved_from_case(raw),
+            'Three-cycle source case/resolved configuration differs.')
+    require(cfg['steps_per_cycle'] == 320 and cfg['cycle_count'] == 3
+            and cfg['num_intervals'] == 960 and cfg['num_frames'] == 961
+            and cfg['structural_substeps'] == 4 and cfg['geometry_branch'] == 'live_effective_beam_z',
+            'This screen must contain exactly320 intervals/cycle, threecycles andfourquarters.')
+    require(metrics == manifest['metrics'] and metrics.get('acceptedPhysicalIntervals') == 960
+            and metrics.get('acceptedRecordedFrames') == 961 and metrics.get('explicitLimitedPrefix') is False
+            and metrics.get('completeRequestedExecutedHorizon') is True
+            and manifest['requestedFullResearchIntervals'] == manifest['requestedExecutedIntervals'] == 960,
+            'Three-cycle actual accepted horizon is incomplete or inconsistent.')
+    require(entry['result']['acceptedPhysicalIntervals'] == 960 and entry['result']['acceptedRecordedFrames'] == 961,
+            'Retained driver result differs from the actual completed screen.')
+    dt, frequency = cfg['resolved_native_dt_s'], cfg['frequency_hz']
+    require(math.isclose(dt*frequency*320, 1., rel_tol=0, abs_tol=1e-12)
+            and math.isclose(cfg['resolved_structural_dt_s'], dt/4, rel_tol=0, abs_tol=1e-15),
+            'Actual native/structural screen clocks are inconsistent.')
+    for side in ('left', 'right'):
+        require(initialize[side]['dtS'] == dt/4 and initialize[side]['numSteps'] == 3840
+                and initialize[side]['elements'] == cfg['beam_elements']
+                and initialize[side]['stiffnessScale'] == cfg['stiffness_scale']
+                and initialize[side]['thicknessM'] == cfg['effective_beam_thickness_m'],
+                'Native screen beam initialization differs from declared parameters.')
+    require(metrics['successfulFourQuarterReplayProbeIndices'] == [0, 320], 'Native four-quarter replay probes are incomplete.')
+    for index in (0, 320):
+        proof_path = shared._verify_small_output(directory, manifest, 'four_quarter_checkpoint_replay_%06d.json' % index)
+        proof = read(proof_path)
+        require(proof.get('completed') is True and len(proof.get('quarterComparisons', [])) == 4
+                and all(q['allReturnedNumericalArraysAndClocksExactlyEqual'] for q in proof['quarterComparisons'])
+                and proof['acceptedStartRestoreComparison']['allReturnedNumericalArraysAndClocksExactlyEqual'] is True,
+                'Actual native checkpoint replay did not match all returned quarters/start.')
+    tx = metrics['aerodynamicTransactionDiagnostics']
+    require(tx.get('state') == 'accepted' and tx.get('acceptedStep') == 960
+            and tx.get('acceptedPointCaptureCount') == tx.get('acceptedGammaShiftCount') == 961,
+            'Native aerodynamic capture/commit ledger is inconsistent.')
+    counts = metrics['acceptedEndpointCouplingIterations']
+    require(len(counts) == 960 and all(type(n) is int and 2 <= n <= 40 for n in counts)
+            and metrics['maximumAcceptedEndpointCouplingIterations'] == max(counts),
+            'Accepted coupling iteration ledger is incomplete.')
+    with files['history.csv'].open(encoding='utf-8-sig', newline='') as stream:
+        reader = csv.DictReader(stream); header = reader.fieldnames; rows = list(reader)
+    required = ['step', 'time_s', 'phase_rad', *AXES, 'coupling_iterations', 'linear_backward_error']
+    required += [side+'_'+name for side in ('left', 'right') for name in (*AXES, 'max_beam_z_m', 'max_acceleration_mps2')]
+    require(header and set(required) <= set(header) and len(header) == len(set(header)) and len(rows) == 961,
+            'Actual three-cycle CSV schema/frame count is incomplete.')
+    arrays = np.asarray([[float(row[k]) for k in header] for row in rows])
+    require(np.isfinite(arrays).all(), 'Actual native history contains nonfinite numeric values.')
+    columns = {name: arrays[:, i] for i, name in enumerate(header)}
+    times = columns['time_s']
+    require(np.array_equal(columns['step'], np.arange(961)) and np.all(np.diff(times) > 0)
+            and np.max(np.abs(times-np.arange(961)*dt)) <= 1e-10
+            and np.max(np.abs(columns['phase_rad']-times*2*np.pi*frequency)) <= 1e-9
+            and math.isclose(times[-1], 3/frequency, rel_tol=0, abs_tol=1e-10)
+            and math.isclose(times[-1], metrics['acceptedDurationS'], rel_tol=0, abs_tol=1e-10),
+            'Actual native steps/time/phase do not cover the complete configured three cycles.')
+    require(columns['coupling_iterations'][0] == 0 and np.array_equal(columns['coupling_iterations'][1:], counts)
+            and np.all((columns['linear_backward_error'] >= 0) & (columns['linear_backward_error'] <= 1e-10)),
+            'History coupling/native linear-solve ledger differs from accepted metrics.')
+    wrenches = {'total': np.column_stack([columns[k] for k in AXES])}
+    wrenches.update({side: np.column_stack([columns[side+'_'+k] for k in AXES]) for side in ('left', 'right')})
+    difference = np.max(np.abs(wrenches['total']-wrenches['left']-wrenches['right']), axis=0)
+    require(np.all(difference <= 1e-11+1e-10*np.max(np.abs(wrenches['total']), axis=0)),
+            'Actual native six signed totals differ from independent wing sum.')
+    for side in ('left', 'right'):
+        require(np.all(columns[side+'_max_beam_z_m'] >= 0) and np.all(columns[side+'_max_acceleration_mps2'] >= 0),
+                'Native absolute structural diagnostic column contains negative values.')
+    return {'directory': str(directory), 'manifest': manifest, 'metrics': metrics, 'config': cfg,
+            'header': header, 'arrays': arrays, 'columns': columns, 'times': times, 'wrenches': wrenches,
+            'inputBindings': {name: binding(path) for name, path in files.items()},
+            'manifestBinding': binding(directory/'run_manifest.json'),
+            'signedWingSumMaximumError': dict(zip(AXES, difference.tolist()))}
+
+
+def three_cycle_statistics(case, stats):
+    frequency, times = case['config']['frequency_hz'], case['times']
+    cycles = []
+    for cycle in (1, 2, 3):
+        start, end = (cycle-1)/frequency, cycle/frequency
+        knots = np.r_[start, times[(times > start) & (times < end)], end]
+        groups = {}
+        for group in GROUPS:
+            groups[group] = {}
+            for j, name in enumerate(AXES):
+                values = np.interp(knots, times, case['wrenches'][group][:, j])
+                groups[group][name] = {'signedMean': stats.exact_linear_mean(values, knots),
+                                     'signedWaveformRms': stats.exact_linear_rms(values, knots)}
+        cycles.append({'cycle': cycle, 'startS': start, 'endS': end, 'coldStartCycle': cycle == 1, 'groups': groups})
+    return cycles
+
+
+def write_screen_spectra(case, output):
+    rate = 1/case['config']['resolved_native_dt_s']
+    n = 320
+    ledger = {group: {name: [] for name in AXES} for group in GROUPS}
+    with (output/'full_resolved_signed_fft.csv').open('x', newline='', encoding='utf-8') as stream:
+        writer = csv.writer(stream)
+        writer.writerow(['group', 'component', 'unit', 'cycle', 'native_samples', 'frequency_hz', 'normalized_fft_real', 'normalized_fft_imag', 'one_sided_power', 'nyquist_hz'])
+        for group in GROUPS:
+            for j, name in enumerate(AXES):
+                for cycle in (1, 2, 3):
+                    f, c, p = shared.resolved_spectrum(case['wrenches'][group][(cycle-1)*n:cycle*n, j], rate)
+                    unit = 'N' if j < 3 else 'N m'
+                    writer.writerows([group, name, unit, cycle, n, float(fi), float(ci.real), float(ci.imag), float(pi), rate/2]
+                                     for fi, ci, pi in zip(f, c, p))
+                    ledger[group][name].append({'cycle': cycle, 'unit': unit, **shared.spectral_bands(f, p, rate/2)})
+    write(output/'native_three_cycle_band_ledger.json', ledger)
+    return ledger
+
+
+def _plots(case, bands, output):
+    import matplotlib
+    matplotlib.use('Agg')
+    import matplotlib.pyplot as plt
+    fig, axes = plt.subplots(2, 3, figsize=(12, 6.5), constrained_layout=True)
+    for j, name in enumerate(AXES):
+        ax = axes.flat[j]
+        for group, color in [('total', '#243649'), ('left', '#2364AA'), ('right', '#D66B32')]:
+            ax.plot(case['times'], case['wrenches'][group][:, j], lw=.7, color=color, label=group)
+        ax.set(title=name, xlabel='Actual native time (s)', ylabel='N' if j < 3 else 'N m')
+        ax.grid(alpha=.2)
+        if j == 0: ax.legend(fontsize=8)
+    fig.suptitle('Actual closed v3 three-cycle screen — six signed native loads')
+    fig.savefig(output/'signed_native_loads.png', dpi=180); fig.savefig(output/'signed_native_loads.pdf'); plt.close(fig)
+    fig, axes = plt.subplots(2, 3, figsize=(12, 6.5), constrained_layout=True)
+    for j, name in enumerate(AXES):
+        ax = axes.flat[j]
+        for cycle, color in [(1, '#A3B1BD'), (2, '#2364AA'), (3, '#D66B32')]:
+            f, c, p = shared.resolved_spectrum(case['wrenches']['total'][(cycle-1)*320:cycle*320, j], 1/case['config']['resolved_native_dt_s'])
+            amplitude = np.sqrt(p); selected = amplitude > 0
+            ax.semilogy(f[selected], amplitude[selected], color=color, lw=.8, label='cycle '+str(cycle))
+        ax.set(title=name, xlabel='Resolved native frequency (Hz)', ylabel='Bin RMS (N)' if j < 3 else 'Bin RMS (N m)')
+        ax.grid(alpha=.2)
+        if j == 0: ax.legend(fontsize=8)
+    fig.suptitle('Descriptive native full resolved spectra — no stability acceptance threshold')
+    fig.savefig(output/'native_cycle_spectra.png', dpi=180); fig.savefig(output/'native_cycle_spectra.pdf'); plt.close(fig)
+    fig, axes = plt.subplots(1, 3, figsize=(12, 3.5), constrained_layout=True)
+    for side, color in [('left', '#2364AA'), ('right', '#D66B32')]:
+        axes[0].plot(case['times'], 1000*case['columns'][side+'_max_beam_z_m'], color=color, label=side)
+        axes[1].plot(case['times'], case['columns'][side+'_max_acceleration_mps2'], color=color, label=side)
+    axes[0].set(xlabel='Time (s)', ylabel='Maximum absolute beam Z (mm)')
+    axes[1].set(xlabel='Time (s)', ylabel='Maximum absolute acceleration (m/s²)')
+    axes[2].plot(case['times'][1:], case['columns']['coupling_iterations'][1:], lw=.8, color='#168A80')
+    axes[2].set(xlabel='Time (s)', ylabel='Accepted endpoint coupling trials')
+    for ax in axes: ax.grid(alpha=.2)
+    axes[0].legend(fontsize=8)
+    fig.suptitle('Actual structural and numerical observations — three cycles only')
+    fig.savefig(output/'structural_and_iteration_observations.png', dpi=180); fig.savefig(output/'structural_and_iteration_observations.pdf'); plt.close(fig)
+
+
+def analyze_three_cycle_screen(campaign):
+    campaign, receipt, selected = require_closed_proof(campaign)
+    case = load_three_cycle_case(*selected, receipt)
+    stats = shared.statistics()
+    closure = shared.verify_frozen_closure()
+    cycles = three_cycle_statistics(case, stats)
+    output = campaign/'analysis_three_cycle_screen'
+    require(not output.exists(), 'Derived screening analysis is append-only.')
+    output.mkdir(exist_ok=False)
+    np.savez_compressed(output/'all_native_history_arrays.npz', header=np.asarray(case['header']), all_columns=case['arrays'],
+                        times=case['times'], total_wrench=case['wrenches']['total'],
+                        left_wrench=case['wrenches']['left'], right_wrench=case['wrenches']['right'])
+    bands = write_screen_spectra(case, output)
+    observations = {side: {'maximumAbsoluteBeamZM': float(np.max(case['columns'][side+'_max_beam_z_m'])),
+                           'maximumAbsoluteAccelerationMps2': float(np.max(case['columns'][side+'_max_acceleration_mps2']))}
+                    for side in ('left', 'right')}
+    counts = case['metrics']['acceptedEndpointCouplingIterations']
+    unique, frequency = np.unique(counts, return_counts=True)
+    _plots(case, bands, output)
+    report = {'schema': 'closed-v3-three-cycle-descriptive-screen-analysis-1',
+        'createdUtc': datetime.now(timezone.utc).isoformat(), 'campaign': str(campaign),
+        'analysisSource': binding(__file__), 'sharedAnalysisFormulaSource': binding(shared.__file__),
+        'frozenScalarStatisticsSource': binding(shared.STATS_PATH),
+        'actualRetainedTerminal': binding(campaign/'actual_retained_tool_terminal.json'),
+        'closedProofExecutionReceipt': binding(campaign/'execution_receipt.json'),
+        'sourceClosureVerifiedAtAssessment': closure, 'inputBindings': case['inputBindings'],
+        'caseManifest': case['manifestBinding'], 'nativeFrames': 961, 'completeCycles': 3,
+        'nativeDurationS': float(case['times'][-1]), 'configuredThreeCycleScreenCompleted': True,
+        'fullTwelveCycleResearchCompleted': False, 'twelveCycleTemporalRefinementEstablished': False,
+        'cycles': cycles, 'structuralObservations': observations,
+        'iterationObservations': {'minimum': min(counts), 'maximum': max(counts), 'mean': float(np.mean(counts)),
+                                  'countsByTrialCount': {str(int(v)): int(n) for v, n in zip(unique, frequency)}},
+        'nyquistHz': .5/case['config']['resolved_native_dt_s'],
+        'signedIndependentWingSumMaximumError': case['signedWingSumMaximumError'],
+        'spectralGrowthIsDescriptiveOnly': True, 'newStabilityThresholdAdded': False,
+        'nativeFSIStabilityEstablished': False, 'positiveNativeStructuralConvergenceEstablished': False,
+        'fullCoupledSecondOrderEstablished': False, 'physicalPI_CFRPWingQualified': False,
+        'rawFrameArchivesRead': 0,
+        'definitions': {'loads': 'Actual six signed WORLD native loads about fixed reference CG, with independent wing components.',
+            'means': 'Exact frozen piecewise-linear signed cycle means. Cycle1 is cold start; three cycles are not a steady final12-cycle window.',
+            'fft': 'Native320 samples per complete cycle, repeated endpoint excluded. Unchanged shared signed complex rFFT/one-sided Parseval power and disjoint500Hz bands; Nyquist included once.',
+            'completion': 'Completed configured three-cycle recording and observed native guards; no invented stability pass threshold or full-family refinement claim.'},
+        'derivedOutputs': {p.relative_to(output).as_posix(): {'sha256': sha(p), 'bytes': p.stat().st_size} for p in output.iterdir() if p.is_file()}}
+    write(output/'three_cycle_screen_assessment.json', report)
+    return {'output': str(output), 'configuredThreeCycleScreenCompleted': True,
+            'fullTwelveCycleResearchCompleted': False, 'nativeFSIStabilityEstablished': False,
+            'structuralObservations': observations, 'iterationObservations': report['iterationObservations']}
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__); parser.add_argument('campaign', type=Path)
+    print(json.dumps(analyze_three_cycle_screen(parser.parse_args().campaign), indent=2))

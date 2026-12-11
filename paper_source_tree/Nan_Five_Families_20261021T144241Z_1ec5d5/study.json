@@ -1,0 +1,1306 @@
+{
+  "schema": "nan2017-five-family-current-native-geometry-trend-study-v1",
+  "createdUtc": "2026-10-21T14:45:54.611568+00:00",
+  "sourcePDF": {
+    "path": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\reference\\Nan2017_primary.pdf",
+    "bytes": 2684428,
+    "sha256": "2069aeb027def9dd518e4479347d05279b18de53ecb114ec7cc99eaaf17296f5"
+  },
+  "baselineConfig": {
+    "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\03_cases\\configs\\bdf2_time_320_12cycles_bounded.json",
+    "bytes": 1532,
+    "sha256": "4e943bd5b630fdad7bed715849619026735488bb48a0de9bb01fb8988b42ac81"
+  },
+  "originalTemplate": {
+    "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\03_cases\\native_inputs\\S6_C1_baseline\\case.dat",
+    "bytes": 12924,
+    "sha256": "1c3061a5e8af5b5b2870df45a302514a014d46e6c81a798452703f09fb56700a"
+  },
+  "sourcePaperTable": 2,
+  "sourceConstantFrequencyFigures": {
+    "1": "9a",
+    "2": "10a",
+    "3": "11a",
+    "4": "12a",
+    "5": "13a"
+  },
+  "frequencyHz": 20.0,
+  "stepsPerCycle": 640,
+  "cycles": 3,
+  "structuralSubsteps": 4,
+  "wakePeriods": 2,
+  "spanPanels": 20,
+  "chordPanels": 8,
+  "wallBudgetPerCaseS": 21600.0,
+  "caseMatrix": [
+    {
+      "name": "control_native_f5_r070_f25_beta16",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\control_native_f5_r070_f25_beta16\\case.dat",
+      "sha256": "1c3061a5e8af5b5b2870df45a302514a014d46e6c81a798452703f09fb56700a",
+      "frequencyHz": 25.0,
+      "control": true,
+      "role": "Unchanged current-engine source-equivalence control; not a Nan experimental design",
+      "familyMemberships": [],
+      "wingNames": [],
+      "geometry": {
+        "lengthMm": 70,
+        "rootChordMm": 19.4,
+        "tipChordMm": 10.8,
+        "modelCamberDeg": 16,
+        "actualNominalAreaMm2": 1057
+      }
+    },
+    {
+      "name": "nan_w46_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w46_beta18_f20\\case.dat",
+      "sha256": "5c8891f0590051a31a4f13b3bd044dd74ec123d326624de3f3b76dbc4c00b83b",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 70,
+        "rootChordMm": 25,
+        "tipChordMm": 25,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1750.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 5.6,
+        "actualTaperRatio": 1.0
+      },
+      "familyMemberships": [
+        {
+          "family": 1,
+          "wingName": 46,
+          "lengthMm": 70,
+          "rootChordMm": 25,
+          "tipChordMm": 25,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "assemblyCamberDeg",
+          "sourceAxisValue": 18
+        },
+        {
+          "family": 2,
+          "wingName": 46,
+          "lengthMm": 70,
+          "rootChordMm": 25,
+          "tipChordMm": 25,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 5.6
+        },
+        {
+          "family": 3,
+          "wingName": 46,
+          "lengthMm": 70,
+          "rootChordMm": 25,
+          "tipChordMm": 25,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "taperRatio",
+          "sourceAxisValue": 1.0
+        },
+        {
+          "family": 4,
+          "wingName": 46,
+          "lengthMm": 70,
+          "rootChordMm": 25,
+          "tipChordMm": 25,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 5.6
+        }
+      ],
+      "wingNames": [
+        46
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w63_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w63_beta18_f20\\case.dat",
+      "sha256": "294d47191b4ee620a17aa3256fa358c8093156b45771cdafe48f479e1235acfe",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 70,
+        "rootChordMm": 19.4,
+        "tipChordMm": 10.8,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1057.0,
+        "reportedAreaMm2": [
+          1059
+        ],
+        "actualPairAspectRatio": 9.271523178807948,
+        "actualTaperRatio": 0.5567010309278352
+      },
+      "familyMemberships": [
+        {
+          "family": 5,
+          "wingName": 63,
+          "lengthMm": 70,
+          "rootChordMm": 19.4,
+          "tipChordMm": 10.8,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1059,
+          "sourceAxis": "reportedSingleWingAreaMm2",
+          "sourceAxisValue": 1059
+        }
+      ],
+      "wingNames": [
+        63
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w46_beta5_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w46_beta5_f20\\case.dat",
+      "sha256": "a29a2dba036b1931219dc9e22adbd765e2040a317ecf5c9a377a4de78c954314",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 70,
+        "rootChordMm": 25,
+        "tipChordMm": 25,
+        "modelCamberDeg": 5,
+        "sourceAssemblyCamberDeg": 5,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1750.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 5.6,
+        "actualTaperRatio": 1.0
+      },
+      "familyMemberships": [
+        {
+          "family": 1,
+          "wingName": 46,
+          "lengthMm": 70,
+          "rootChordMm": 25,
+          "tipChordMm": 25,
+          "assemblyCamberDeg": 5,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "assemblyCamberDeg",
+          "sourceAxisValue": 5
+        }
+      ],
+      "wingNames": [
+        46
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w46_beta22_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w46_beta22_f20\\case.dat",
+      "sha256": "eecfc4cd582c96f4cb9516ca38b9b5b5d2082903ebae54e0afa47acd1ca4226d",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 70,
+        "rootChordMm": 25,
+        "tipChordMm": 25,
+        "modelCamberDeg": 22,
+        "sourceAssemblyCamberDeg": 22,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1750.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 5.6,
+        "actualTaperRatio": 1.0
+      },
+      "familyMemberships": [
+        {
+          "family": 1,
+          "wingName": 46,
+          "lengthMm": 70,
+          "rootChordMm": 25,
+          "tipChordMm": 25,
+          "assemblyCamberDeg": 22,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "assemblyCamberDeg",
+          "sourceAxisValue": 22
+        }
+      ],
+      "wingNames": [
+        46
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w52_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w52_beta18_f20\\case.dat",
+      "sha256": "89d5da65f2601b91fa2b3b798e2174c56f168ce624c2013acaab2dabf6e75186",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 100,
+        "rootChordMm": 17.5,
+        "tipChordMm": 17.5,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1750.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 11.428571428571429,
+        "actualTaperRatio": 1.0
+      },
+      "familyMemberships": [
+        {
+          "family": 2,
+          "wingName": 52,
+          "lengthMm": 100,
+          "rootChordMm": 17.5,
+          "tipChordMm": 17.5,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 11.4
+        }
+      ],
+      "wingNames": [
+        52
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w62_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w62_beta18_f20\\case.dat",
+      "sha256": "51109251081e1d5b3507ff620535ea7c26af9cfea6aa1ccdfc69c70f08fcadc4",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 70,
+        "rootChordMm": 40,
+        "tipChordMm": 10,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1750.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 5.6,
+        "actualTaperRatio": 0.25
+      },
+      "familyMemberships": [
+        {
+          "family": 3,
+          "wingName": 62,
+          "lengthMm": 70,
+          "rootChordMm": 40,
+          "tipChordMm": 10,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "taperRatio",
+          "sourceAxisValue": 0.25
+        }
+      ],
+      "wingNames": [
+        62
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w56_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w56_beta18_f20\\case.dat",
+      "sha256": "ccc911ff00175e31b49c9e5bd49baff1994b0986f35d8af2614054b3c14246c1",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 90,
+        "rootChordMm": 25,
+        "tipChordMm": 13.8,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1746.0,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 9.278350515463917,
+        "actualTaperRatio": 0.552
+      },
+      "familyMemberships": [
+        {
+          "family": 4,
+          "wingName": 56,
+          "lengthMm": 90,
+          "rootChordMm": 25,
+          "tipChordMm": 13.8,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 9.3
+        },
+        {
+          "family": 5,
+          "wingName": 67,
+          "lengthMm": 90,
+          "rootChordMm": 25,
+          "tipChordMm": 13.8,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedSingleWingAreaMm2",
+          "sourceAxisValue": 1750
+        }
+      ],
+      "wingNames": [
+        56,
+        67
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w69_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w69_beta18_f20\\case.dat",
+      "sha256": "5351ccd83e9e970f6ebf047abd9f8f1ae6fc6103e9766838c443d9766b012a43",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 100,
+        "rootChordMm": 27.8,
+        "tipChordMm": 15.4,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 2160.0,
+        "reportedAreaMm2": [
+          2161
+        ],
+        "actualPairAspectRatio": 9.259259259259261,
+        "actualTaperRatio": 0.5539568345323741
+      },
+      "familyMemberships": [
+        {
+          "family": 5,
+          "wingName": 69,
+          "lengthMm": 100,
+          "rootChordMm": 27.8,
+          "tipChordMm": 15.4,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 2161,
+          "sourceAxis": "reportedSingleWingAreaMm2",
+          "sourceAxisValue": 2161
+        }
+      ],
+      "wingNames": [
+        69
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w46_beta10_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w46_beta10_f20\\case.dat",
+      "sha256": "55276cfbc5b5d2194e56a8289ebe7896bda0d2c236da39e945e6a4aa8a45b5c5",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 70,
+        "rootChordMm": 25,
+        "tipChordMm": 25,
+        "modelCamberDeg": 10,
+        "sourceAssemblyCamberDeg": 10,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1750.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 5.6,
+        "actualTaperRatio": 1.0
+      },
+      "familyMemberships": [
+        {
+          "family": 1,
+          "wingName": 46,
+          "lengthMm": 70,
+          "rootChordMm": 25,
+          "tipChordMm": 25,
+          "assemblyCamberDeg": 10,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "assemblyCamberDeg",
+          "sourceAxisValue": 10
+        }
+      ],
+      "wingNames": [
+        46
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w46_beta15_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w46_beta15_f20\\case.dat",
+      "sha256": "4fbf66cdc87fbc64bf653ddf79cfdf2ec3c9c30c101b8ca1218f52c8859c7324",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 70,
+        "rootChordMm": 25,
+        "tipChordMm": 25,
+        "modelCamberDeg": 15,
+        "sourceAssemblyCamberDeg": 15,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1750.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 5.6,
+        "actualTaperRatio": 1.0
+      },
+      "familyMemberships": [
+        {
+          "family": 1,
+          "wingName": 46,
+          "lengthMm": 70,
+          "rootChordMm": 25,
+          "tipChordMm": 25,
+          "assemblyCamberDeg": 15,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "assemblyCamberDeg",
+          "sourceAxisValue": 15
+        }
+      ],
+      "wingNames": [
+        46
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w46_beta20_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w46_beta20_f20\\case.dat",
+      "sha256": "38d2b041d0820d9c02a295f6aec5f2bc3c76497cd5c3bba35424be6ec83afd62",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 70,
+        "rootChordMm": 25,
+        "tipChordMm": 25,
+        "modelCamberDeg": 20,
+        "sourceAssemblyCamberDeg": 20,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1750.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 5.6,
+        "actualTaperRatio": 1.0
+      },
+      "familyMemberships": [
+        {
+          "family": 1,
+          "wingName": 46,
+          "lengthMm": 70,
+          "rootChordMm": 25,
+          "tipChordMm": 25,
+          "assemblyCamberDeg": 20,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "assemblyCamberDeg",
+          "sourceAxisValue": 20
+        }
+      ],
+      "wingNames": [
+        46
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w47_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w47_beta18_f20\\case.dat",
+      "sha256": "bd9f96ebc3698621276d9b78d7174b2504f6c314ca0546d6e1c47f07764371d0",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 75,
+        "rootChordMm": 23.3,
+        "tipChordMm": 23.3,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1747.5000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 6.437768240343347,
+        "actualTaperRatio": 1.0
+      },
+      "familyMemberships": [
+        {
+          "family": 2,
+          "wingName": 47,
+          "lengthMm": 75,
+          "rootChordMm": 23.3,
+          "tipChordMm": 23.3,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 6.4
+        }
+      ],
+      "wingNames": [
+        47
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w48_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w48_beta18_f20\\case.dat",
+      "sha256": "b1fff19a8a40c365139b60d33e749c00200fd972d977f19bcca1a0d4128c4899",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 80,
+        "rootChordMm": 22,
+        "tipChordMm": 22,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1759.9999999999998,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 7.272727272727273,
+        "actualTaperRatio": 1.0
+      },
+      "familyMemberships": [
+        {
+          "family": 2,
+          "wingName": 48,
+          "lengthMm": 80,
+          "rootChordMm": 22,
+          "tipChordMm": 22,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 7.3
+        }
+      ],
+      "wingNames": [
+        48
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w49_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w49_beta18_f20\\case.dat",
+      "sha256": "106968a9230affe00e1fd2a86e7162962d4c21057a94a721c40e50d1be98bf86",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 85,
+        "rootChordMm": 20.6,
+        "tipChordMm": 20.6,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1751.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 8.25242718446602,
+        "actualTaperRatio": 1.0
+      },
+      "familyMemberships": [
+        {
+          "family": 2,
+          "wingName": 49,
+          "lengthMm": 85,
+          "rootChordMm": 20.6,
+          "tipChordMm": 20.6,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 8.3
+        }
+      ],
+      "wingNames": [
+        49
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w50_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w50_beta18_f20\\case.dat",
+      "sha256": "11a543d6327453bb8ebf2de48aa854f94ece33227440ad936300a3177643d7ce",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 90,
+        "rootChordMm": 19.4,
+        "tipChordMm": 19.4,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1745.9999999999998,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 9.278350515463918,
+        "actualTaperRatio": 1.0
+      },
+      "familyMemberships": [
+        {
+          "family": 2,
+          "wingName": 50,
+          "lengthMm": 90,
+          "rootChordMm": 19.4,
+          "tipChordMm": 19.4,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 9.3
+        }
+      ],
+      "wingNames": [
+        50
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w51_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w51_beta18_f20\\case.dat",
+      "sha256": "94800ed0cff7ead93f5506fd34e8a98b775ca89580b475e4c16304a86c350dd5",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 95,
+        "rootChordMm": 18.4,
+        "tipChordMm": 18.4,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1748.0,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 10.326086956521738,
+        "actualTaperRatio": 1.0
+      },
+      "familyMemberships": [
+        {
+          "family": 2,
+          "wingName": 51,
+          "lengthMm": 95,
+          "rootChordMm": 18.4,
+          "tipChordMm": 18.4,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 10.3
+        }
+      ],
+      "wingNames": [
+        51
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w53_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w53_beta18_f20\\case.dat",
+      "sha256": "70f432df407c56ab48481a11f847ebc6842b827db549bf03387d955ca71e881c",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 75,
+        "rootChordMm": 25,
+        "tipChordMm": 21.7,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1751.2500000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 6.423982869379014,
+        "actualTaperRatio": 0.868
+      },
+      "familyMemberships": [
+        {
+          "family": 4,
+          "wingName": 53,
+          "lengthMm": 75,
+          "rootChordMm": 25,
+          "tipChordMm": 21.7,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 6.4
+        }
+      ],
+      "wingNames": [
+        53
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w54_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w54_beta18_f20\\case.dat",
+      "sha256": "a4f903ba2ca9cb62a1b3ffe9ae26b26c99001180daa6835ff4feab3901aebdde",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 80,
+        "rootChordMm": 25,
+        "tipChordMm": 18.8,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1752.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 7.305936073059359,
+        "actualTaperRatio": 0.752
+      },
+      "familyMemberships": [
+        {
+          "family": 4,
+          "wingName": 54,
+          "lengthMm": 80,
+          "rootChordMm": 25,
+          "tipChordMm": 18.8,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 7.3
+        }
+      ],
+      "wingNames": [
+        54
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w55_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w55_beta18_f20\\case.dat",
+      "sha256": "8cc85f17630e72b15bb077088fd4843a7e027b4a6b3184ec9c997a81ea6b9305",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 85,
+        "rootChordMm": 25,
+        "tipChordMm": 16.2,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1751.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 8.25242718446602,
+        "actualTaperRatio": 0.6479999999999999
+      },
+      "familyMemberships": [
+        {
+          "family": 4,
+          "wingName": 55,
+          "lengthMm": 85,
+          "rootChordMm": 25,
+          "tipChordMm": 16.2,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 8.3
+        }
+      ],
+      "wingNames": [
+        55
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w57_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w57_beta18_f20\\case.dat",
+      "sha256": "c7493873a2262354540301097a4c38449770b3afa3993603c9e086fbec0469d5",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 95,
+        "rootChordMm": 25,
+        "tipChordMm": 11.8,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1748.0,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 10.326086956521738,
+        "actualTaperRatio": 0.47200000000000003
+      },
+      "familyMemberships": [
+        {
+          "family": 4,
+          "wingName": 57,
+          "lengthMm": 95,
+          "rootChordMm": 25,
+          "tipChordMm": 11.8,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 10.3
+        }
+      ],
+      "wingNames": [
+        57
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w58_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w58_beta18_f20\\case.dat",
+      "sha256": "e9f6bc1d29e5ca8387901a8d65ef888cc077d11a3b9f08dc110b00942cbbfdb2",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 100,
+        "rootChordMm": 25,
+        "tipChordMm": 10,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1750.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 11.428571428571429,
+        "actualTaperRatio": 0.39999999999999997
+      },
+      "familyMemberships": [
+        {
+          "family": 4,
+          "wingName": 58,
+          "lengthMm": 100,
+          "rootChordMm": 25,
+          "tipChordMm": 10,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "reportedPairAspectRatio",
+          "sourceAxisValue": 11.4
+        }
+      ],
+      "wingNames": [
+        58
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w59_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w59_beta18_f20\\case.dat",
+      "sha256": "13d5bbfbbc19f45e5e78ed95cded44f9b81c62777adfa2e4b03f6ccfc41e0409",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 70,
+        "rootChordMm": 30,
+        "tipChordMm": 20,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1750.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 5.6,
+        "actualTaperRatio": 0.6666666666666667
+      },
+      "familyMemberships": [
+        {
+          "family": 3,
+          "wingName": 59,
+          "lengthMm": 70,
+          "rootChordMm": 30,
+          "tipChordMm": 20,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "taperRatio",
+          "sourceAxisValue": 0.6666666666666666
+        }
+      ],
+      "wingNames": [
+        59
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w60_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w60_beta18_f20\\case.dat",
+      "sha256": "e610b577a35e838992304fa8e55c1e84de353d03949fc0a16206013bf2a5dfb7",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 70,
+        "rootChordMm": 32.5,
+        "tipChordMm": 17.5,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1750.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 5.6,
+        "actualTaperRatio": 0.5384615384615385
+      },
+      "familyMemberships": [
+        {
+          "family": 3,
+          "wingName": 60,
+          "lengthMm": 70,
+          "rootChordMm": 32.5,
+          "tipChordMm": 17.5,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "taperRatio",
+          "sourceAxisValue": 0.5384615384615384
+        }
+      ],
+      "wingNames": [
+        60
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w61_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w61_beta18_f20\\case.dat",
+      "sha256": "b197e8b05820b088fe1537c8764257df451e99e65ad0ef1d7385b90104ae2296",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 70,
+        "rootChordMm": 35,
+        "tipChordMm": 15,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1750.0000000000002,
+        "reportedAreaMm2": [
+          1750
+        ],
+        "actualPairAspectRatio": 5.6,
+        "actualTaperRatio": 0.4285714285714285
+      },
+      "familyMemberships": [
+        {
+          "family": 3,
+          "wingName": 61,
+          "lengthMm": 70,
+          "rootChordMm": 35,
+          "tipChordMm": 15,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1750,
+          "sourceAxis": "taperRatio",
+          "sourceAxisValue": 0.42857142857142855
+        }
+      ],
+      "wingNames": [
+        61
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w64_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w64_beta18_f20\\case.dat",
+      "sha256": "1f7283d6589156e712bd557214732fe41d32891ac493638cf1012e03a1ac87c2",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 75,
+        "rootChordMm": 20.2,
+        "tipChordMm": 11.6,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1192.4999999999998,
+        "reportedAreaMm2": [
+          1215
+        ],
+        "actualPairAspectRatio": 9.433962264150946,
+        "actualTaperRatio": 0.5742574257425742
+      },
+      "familyMemberships": [
+        {
+          "family": 5,
+          "wingName": 64,
+          "lengthMm": 75,
+          "rootChordMm": 20.2,
+          "tipChordMm": 11.6,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1215,
+          "sourceAxis": "reportedSingleWingAreaMm2",
+          "sourceAxisValue": 1215
+        }
+      ],
+      "wingNames": [
+        64
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w65_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w65_beta18_f20\\case.dat",
+      "sha256": "ad41db916b9aba6f6b010713b549bd35169990ae6094fc9827084487f3e9c0d8",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 80,
+        "rootChordMm": 22.2,
+        "tipChordMm": 12.4,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1384.0,
+        "reportedAreaMm2": [
+          1383
+        ],
+        "actualPairAspectRatio": 9.248554913294798,
+        "actualTaperRatio": 0.5585585585585585
+      },
+      "familyMemberships": [
+        {
+          "family": 5,
+          "wingName": 65,
+          "lengthMm": 80,
+          "rootChordMm": 22.2,
+          "tipChordMm": 12.4,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1383,
+          "sourceAxis": "reportedSingleWingAreaMm2",
+          "sourceAxisValue": 1383
+        }
+      ],
+      "wingNames": [
+        65
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w66_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w66_beta18_f20\\case.dat",
+      "sha256": "ce1a02fddc897f7a7351cc3ead891079dd02b5021de8f98366f28ce334452f59",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 85,
+        "rootChordMm": 23.6,
+        "tipChordMm": 13.1,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1559.7500000000002,
+        "reportedAreaMm2": [
+          1561
+        ],
+        "actualPairAspectRatio": 9.264305177111718,
+        "actualTaperRatio": 0.5550847457627117
+      },
+      "familyMemberships": [
+        {
+          "family": 5,
+          "wingName": 66,
+          "lengthMm": 85,
+          "rootChordMm": 23.6,
+          "tipChordMm": 13.1,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1561,
+          "sourceAxis": "reportedSingleWingAreaMm2",
+          "sourceAxisValue": 1561
+        }
+      ],
+      "wingNames": [
+        66
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    },
+    {
+      "name": "nan_w68_beta18_f20",
+      "caseDat": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\cases\\nan_w68_beta18_f20\\case.dat",
+      "sha256": "84a398cb42ac38aa810381b6dffa969be02eccc2e986fc20018dcdb6751d5cce",
+      "frequencyHz": 20.0,
+      "control": false,
+      "geometry": {
+        "lengthMm": 95,
+        "rootChordMm": 26.4,
+        "tipChordMm": 14.7,
+        "modelCamberDeg": 18,
+        "sourceAssemblyCamberDeg": 18,
+        "camberMappingIdentified": false,
+        "actualNominalAreaMm2": 1952.25,
+        "reportedAreaMm2": [
+          1950
+        ],
+        "actualPairAspectRatio": 9.245742092457421,
+        "actualTaperRatio": 0.5568181818181818
+      },
+      "familyMemberships": [
+        {
+          "family": 5,
+          "wingName": 68,
+          "lengthMm": 95,
+          "rootChordMm": 26.4,
+          "tipChordMm": 14.7,
+          "assemblyCamberDeg": 18,
+          "reportedSingleWingAreaMm2": 1950,
+          "sourceAxis": "reportedSingleWingAreaMm2",
+          "sourceAxisValue": 1950
+        }
+      ],
+      "wingNames": [
+        68
+      ],
+      "modelLimitations": [
+        "Source assembly angle is mapped numerically to the existing prescribed bulge parameter; physical equivalence is unverified",
+        "Uniform effective beam; saved rod layout is metadata, not an identified Nan film/frame constitutive model",
+        "Published rounded chords and stated areas retained separately; no area or force correction"
+      ]
+    }
+  ],
+  "sourceFamilyMembershipCount": 32,
+  "distinctExperimentalGeometryCount": 28,
+  "freshSourceEquivalenceControlCount": 1,
+  "resources": {
+    "minimumAvailablePhysicalGiB": 8.0,
+    "minimumCommitHeadroomGiB": 6.0,
+    "minimumDfreeFloorGiB": 50.0,
+    "liveAbortReserveGiB": 16.0,
+    "forecastExpectedPerCaseGiB": 5.585,
+    "forecastPerCaseGiB": 48.909,
+    "reserveGiB": 16.0,
+    "transientCacheAllowanceGiB": 2.0,
+    "oneNativeCaseAtATime": true,
+    "requireCurrentFluentCampaignActuallyClosed": true
+  },
+  "fullFrequencySweepAdmitted": false,
+  "modelTunedToNanForces": false,
+  "nativeLaunched": false,
+  "R1_06FullyResolved": false,
+  "scientificScope": "Conditional external trend benchmark using the current unchanged effective-beam aeroelastic algorithm and published geometry; not matched physical validation, own-robot confidence intervals, or raw independent replication",
+  "knownSourceInconsistencies": [
+    {
+      "wing": 64,
+      "publishedLengthMm": 75,
+      "publishedRootChordMm": 20.2,
+      "publishedTipChordMm": 11.6,
+      "publishedAreaMm2": 1215,
+      "nominalTrapezoidAreaMm2": 1192.5,
+      "action": "Retain printed values separately; do not silently alter chord or area to force consistency"
+    }
+  ]
+}

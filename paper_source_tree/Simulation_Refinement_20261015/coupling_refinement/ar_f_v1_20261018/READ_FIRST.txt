@@ -1,0 +1,83 @@
+FIXED-AREA AR x FREQUENCY STUDY — SOURCE READY, NO NATIVE RESULT
+
+This separate versioned branch uses actual updated PteraSoftware + SHARPy
+elastic-rate same-time coupling, not a simplified aerodynamic/structural proxy.
+No active camberstudy, frozen donor, source project, result or manuscript wasedited.
+
+Nine declared cases
+R=60/70/80mm; f=20/25/30Hz; one-wingarea S=.001057m2; full-wingAR=2R^2/S
+(6.81173,9.27152,12.10974). Chords=.0194*.07/R and .0108*.07/R preserve
+areaandtaper.55degflap,24degfeather,16degcamber,.03mgap,.35membraneflexibility,
+beamstiffnessscale4.285714,effectivethickness1mm and materialassumptions unchanged.
+Actualrodnormalizedlayout/diameters preserved asmetadata; rodsnotconsumedby
+uniformnativebeam. No actualhardwareoptimum or PI/carbon constitutive claim.
+
+Exactproductionentrypoints
+run_study.py -> coupled_backend_ar.py -> ar_configuration.ARFrequencyConfig
+and ar_interface.ARFrequencyRigInterface -> unchanged original
+elastic_velocity_v1/elastic_aero.py and v3 FixedRigInterface/nativeSHARPyworker.
+The newconfiguration class calls the frozen resolver on an otherwise identical
+request, temporarily substituting its originalV4path for the historicalcontainment
+rule. Then restores the validatedhash-bound newstudyDATpath. Every physical/numerical
+input except newcasegeometry/frequency remains strictbaseline; silent unrelatedchanges
+are rejected. The actual interface parsesnewDAT, calculatesarea/meanChord, initializes
+nativeSHARPy with actualspan/chord, and gives actualfrequency toanalyticmotion,J/Jdot,
+Ptera clocks andfourstructuralquarters. Native mass/inertia/stiffness consequently
+change according to the same empiricalsectionlaw asspan/chordchange; they arenot held
+artificiallyconstant. No nativeforces are replaced,reprojected,scaledorfiltered.
+
+Readiness
+15 actual non-native tests passed,exit0,8.503s. Baseline70mm/25HzDAT bytesexact.
+Worldgeometry,elasticmesh/rates,J/Jdot,nativeinitialization and signedloadtransfer
+are bitwiseequal at8quartertimesx2elasticstates,bothwings. Actualunmodified
+BeamState.__init__ arithmetic/APIwiring wasexecuted withSHARPyclassesmocked andshows
+changedspan/chord reachnodes,mass,inertia,stiffness,dt. This doesnot claimactualnative
+massmatrix assembly or nativeintegration. Frequencyrealframevelocity~f,
+acceleration-minusgravity~f2 andJdot~f areverified. Actualnativeadvancement loops are
+AST-identical exceptanextraoperationalstoragecheck immediatelybeforeendpointcommit.
+See test_terminal_receipt.json,source_readiness.json and independent review if present.
+
+Control andsequence
+Firstfresh70mm/25Hz640x3cycles mustactualexit0,closeownedworkerandpassall1921recorded
+physicalfield/endpoints/7681quartertelemetry comparison toclosed source-equivalent
+elasticrate3cycleg_11513e3f9b054440/c_1925fc0c77fe4237. Tolerancesinherit1e-12absolute
+and1e-10relative fromsourceEquivalence; this0.12sderivativecontrol doesnotestablish
+original0.4sminimumdurationoraclequalification. Onlythenother8freshcases execute.
+Stoponrealnativefailure,nonfinite/iterationfailure,sourcechange orcontrolfailure.
+Threecyclesremain boundedstartup designresponses,notqualifiedsettledrankings/CI.
+Noautomatic12cycleextension.
+
+Commands(allD:,oneownedsequentialretainedcommand;donotlaunchduringcurrentcamberstudy)
+Dryplan:
+ & 'D:\RIE_runtime_20261014_235156\native_venv\Scripts\python.exe' -B 'D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\ar_f_v1_20261018\run_study.py'
+Firstcontrolonly:
+ & 'D:\RIE_runtime_20261014_235156\native_venv\Scripts\python.exe' -B 'D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\ar_f_v1_20261018\run_study.py' --only-control --launch
+Fullincrementalsequence:omit --only-control,keep --launch.
+To selectonefreshremainingcase afteractualcontrol: --case r060_f20 --completed-campaign <actualcampaignpath> --launch
+To continuenewremainingcasesafterresource-stop: --completed-campaign <actualcampaignpath> --launch
+Repeat --completed-campaign foradditional closedregistries. Registryrequiresactualretained
+terminal0 with no livehandle,releasedownership,sourceboundclosedcase/outputhashes andcontrol
+assessment. It referencescompleteddata withoutre-running/re-publishing it; it neverresumes
+oldPIDs,containers,partialstatesorIDs. Do not passrunning,foreignorfailedcaseascompletion.
+
+Prospective incrementalstorage policy
+Beforeeveryfreshcase:8GiBphysical,6GiBcommit,50GiB Dfree,emptyrunningnativeDockerinventory
+andexclusiveglobal/candidate/long/studylocks. Boundhostwall6h/case. Originalactual3cycle
+runtime3.274h;4.585GiBcompressedraw. Planexpected5.585GiB/case including1GiBoverhead.
+Worst-iterationforecast is48.909GiB/case:1.25*(3.749672GiBtrial*40/4.000521actualmeaniters
++.835703GiBaccepted)+1GiB. Full9worstforecast+16GiBreserve+2GiBcache=458.185GiB;
+thisisreportednotabatchpreallocationbarrier. Expected9case+reserves=68.268GiB.
+Admissionretains50GiBfloor individually; whenitfailsbeforeanewcase,driverclosescleanly,
+records stopped_resource andremainingcases,andcanbecontinuedlaterbyclosedregistry.
+Live16GiBreserve ischecked beforeeverytrialevent/physicalinterval/acceptedrecord and
+immediatelybeforeaerodynamiccommit. Observedreservefailure abortspendingtransaction,
+preservesfailure/partialevidence andclosesownedworker; no failedintervaliscommitted.
+Nooutputthinning,evidencedeletionorloweredscientificthresholds. Forecastdoesnotguarantee
+compressedsize; reserveguardprotectsactualspace. Existingcamber50GiBpolicyunchanged.
+
+Analysisandlimits
+Controlcomparisonusesidenticalactualclock. Changedfrequencies usematchingrecordedphase
+indices with eachactualclockretained. Fullphysicalfieldmax/RMSdifferences,signedper-cycle
+lift,quartertipZ/V/Aamplitudesandcouplingresidual-vs-timeareexported. Differencesare
+conditionalnativeeffective-beamresponses. ThereisnoexperimentalCI,statisticalreplication,
+validatedsurrogate,Soboluncertainty,hardwareoptimalARorphysicalstabilityclaim.

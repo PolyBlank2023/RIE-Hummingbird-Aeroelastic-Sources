@@ -1,0 +1,7 @@
+{
+  "chunk_id": "4b60eb",
+  "wall_time_seconds": 3.0332709,
+  "exit_code": 0,
+  "original_token_count": 74,
+  "output": "{\"identity\": \"elasticvel1_20261016T201643Z_0d318fbd83e745b8af2f9585fcaf8d6c\", \"status\": \"completed\", \"actualDriverExitCode\": 0, \"ownershipReleased\": true, \"output\": \"D:\\\\A_paper_revision_RIE\\\\Simulation_Refinement_20261015\\\\coupling_refinement\\\\elastic_velocity_v1\\\\runs\\\\p_0d318fbd83e745b8\"}\r\n"
+}

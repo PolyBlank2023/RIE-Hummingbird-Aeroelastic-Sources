@@ -1,0 +1,143 @@
+{
+  "schema": "new-ar-batch-frozen-original-bindings-v1",
+  "originals": {
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\ar_support.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\ar_support.py",
+      "sha256": "e0af2248e93ae277a1dffd48b61d30bb74dc159260f728022f9677b397679028",
+      "bytes": 5665
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\ar_configuration.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\ar_configuration.py",
+      "sha256": "4ae6381c90284162ebbc2d642d6249f3823952a3bb920c0d410e5c2ad6a82331",
+      "bytes": 2483
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\ar_interface.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\ar_interface.py",
+      "sha256": "c308566de2014eb6c97431f8c5432906ba93213178721bfc68c8ed764db35c2a",
+      "bytes": 930
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\coupled_backend_ar.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\coupled_backend_ar.py",
+      "sha256": "905226888f9b69766c72f15cb4d1ae14d411a76ac537d6ffdc2629edcfbbdf91",
+      "bytes": 29331
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\analyze_study.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\analyze_study.py",
+      "sha256": "7251f5b555417334b35578dc818be71aa78e69121564ff5396a352fcd8b2a26d",
+      "bytes": 9261
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\run_study.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\run_study.py",
+      "sha256": "76639686472fdb1be8dbe539ea0b2c90b15064b389909a17a7b6f73906d84292",
+      "bytes": 10279
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\test_ar_frequency.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\test_ar_frequency.py",
+      "sha256": "2dda0988115549c6ef26eed45db1fe6fc4fbfd425f4dfd9c930e7b3e5f75a4b9",
+      "bytes": 13161
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\study.json": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\study.json",
+      "sha256": "46b67c22825bb58163603a8a6aa5f94e989672bbd48de40b1112ad71864cb49c",
+      "bytes": 5709
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\source_readiness.json": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\source_readiness.json",
+      "sha256": "e33d08324a5d6fbcb47c380e9d63f6bd20b624c5f55e5811491a952d2f888df1",
+      "bytes": 578644
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\owner_support.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\owner_support.py",
+      "sha256": "d511ebc3345cf5e69e485ca67d000aa9316c86745a98aab2937de6dd07d3f777",
+      "bytes": 10792
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\run_pair.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\run_pair.py",
+      "sha256": "bbdbeeb52f8209e9cf058ff564933f6f02e12481247cb9c768b80882e3ca58ee",
+      "bytes": 13106
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\analyze_pair.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\analyze_pair.py",
+      "sha256": "6b0da7697219021b0937f5146e857c1f209937c5791ab64569e84a5b70a6e070",
+      "bytes": 6885
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\source_checks.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\source_checks.py",
+      "sha256": "1dd0217f28b0773df5c2ad3228449fe1c2a8deada68c2f8bd942f818fe8e4bc4",
+      "bytes": 10547
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\prepare_readiness.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\prepare_readiness.py",
+      "sha256": "0f451c24ffcac57083a656ba7d76d0998a06df75cd2cc5fc50593f46e45de3f8",
+      "bytes": 3764
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\README.md": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\README.md",
+      "sha256": "7f4ee9ed567c1440b14d3e5a2b319398883acd2322a5dd98b0e56c58f10326da",
+      "bytes": 5707
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\source_readiness.json": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\source_readiness.json",
+      "sha256": "519a71e9e43f5a315a1cb77668a9ce5d3f6b10c9f2cbea68ec6add0e141ca3f2",
+      "bytes": 4334
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\static_bindings.json": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\static_bindings.json",
+      "sha256": "5c419ceb0818c4cc02d349d6df5ff2ca51a73c8ecf4bcaa42806d922b8607408",
+      "bytes": 5474
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\source_checks.json": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\source_checks.json",
+      "sha256": "64aef0cde74642bb67c12885d2fb428643ed91510c68b8e654fb09f66b6ad432",
+      "bytes": 242
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r070_f25\\case.dat": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r070_f25\\case.dat",
+      "sha256": "1c3061a5e8af5b5b2870df45a302514a014d46e6c81a798452703f09fb56700a",
+      "bytes": 12924
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r060_f20\\case.dat": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r060_f20\\case.dat",
+      "sha256": "d650898a0591e0bf4948cd9278d216fff054d82efa044b10909077fa5207df41",
+      "bytes": 13006
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r060_f25\\case.dat": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r060_f25\\case.dat",
+      "sha256": "e8a84a9e68a7fc653530c1720f61344c5344366b53e070af6cefe41295a73d4a",
+      "bytes": 13006
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r060_f30\\case.dat": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r060_f30\\case.dat",
+      "sha256": "1cf0dfbe00c94a6cffabbaa63e4af44d2884b28d92093b976e8635efb4222d1c",
+      "bytes": 13021
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r070_f20\\case.dat": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r070_f20\\case.dat",
+      "sha256": "eb583feb946ca1434432147539f701786af9437edd9e182a16b04b6e35d8af59",
+      "bytes": 12917
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r070_f30\\case.dat": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r070_f30\\case.dat",
+      "sha256": "b90099d8a3d051d394618430f94ac6d6335777c413d904927aecfa1915c579b1",
+      "bytes": 12932
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r080_f20\\case.dat": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r080_f20\\case.dat",
+      "sha256": "e31f1be5072d950cd7b8602b6b83764207c1e3e77be95db8c40fd505722f7c73",
+      "bytes": 11592
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r080_f25\\case.dat": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r080_f25\\case.dat",
+      "sha256": "8dd7a7bfaa08fa29718f814702e58562ce2d70fe91d02d944688d58c242e2c80",
+      "bytes": 11592
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r080_f30\\case.dat": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r080_f30\\case.dat",
+      "sha256": "edb4d816dd75679f24f58eab6b4aee3330b78a94f5196fb02077ab5ecbd75a29",
+      "bytes": 11607
+    }
+  },
+  "protectedSourcesEdited": false,
+  "numericalBackendCopiedOrModified": false,
+  "newImplementationScope": "Orchestration, actual-evidence gates and resource/ownership only"
+}

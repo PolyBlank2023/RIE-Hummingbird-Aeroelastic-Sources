@@ -1,0 +1,21 @@
+{
+  "schema": "actual-final-temporal-source-statistics-io-tests-v1",
+  "command": [
+    "D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "test_temporal320"
+  ],
+  "workingDirectory": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_dt_v1_20261018",
+  "actualExitCode": 0,
+  "elapsedWallS": 25.118133099982515,
+  "unittestReportedTests": 15,
+  "observedResult": "OK",
+  "nativeEnginesLaunched": false,
+  "scope": "actualsource/config/geometry/statistics/manufacturedandI/Oguard checks only; no320native integration",
+  "stdoutPath": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_dt_v1_20261018\\test_run.stdout.log",
+  "stderrPath": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_dt_v1_20261018\\test_run.stderr.log",
+  "unittestReportedSeconds": 24.564
+}

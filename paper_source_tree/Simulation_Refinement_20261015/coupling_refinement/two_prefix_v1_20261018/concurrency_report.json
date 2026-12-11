@@ -1,0 +1,37 @@
+{
+  "schema": "two-prefix-source-feasibility-v1",
+  "actualPerformanceObservation": {
+    "path": "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\temporal12_cpu_sample_20261018T104231Z.json",
+    "sha256": "da59f7cdcd157ce980f17ed346aac968e7122666286428fd038db0e3f2a31838",
+    "driverEquivalentBusyCores": 2.3263550306132625,
+    "logicalCpus": 24,
+    "sampleWallS": 5.0172372,
+    "sampleExcludesDockerCpu": true
+  },
+  "hardNumericalCrossProcessConflictFound": false,
+  "hardOrchestrationConflicts": [
+    "ordinary CLI global exclusive locks cannot be acquired twice",
+    "ordinary native inventory rejects any sibling SHARPy owner",
+    "process-global Ptera solve lock/BLAS guard/env/stdout/fd-capture prohibits same-process threaded solves"
+  ],
+  "boundedNewProof": "one parent holding all original leases; two fresh process slots, private cache/output, no-engine barrier; unchanged EV64032prefix backend",
+  "parallelProductionARLauncherImplemented": false,
+  "actualPairExecuted": false,
+  "maximumKernelWorkers": 18,
+  "sharpyPrivateContexts": 2,
+  "nativePhysicsChanged": false,
+  "ordinaryOriginalSourcesEdited": false,
+  "limitations": [
+    "32intervalprefix has limited wake and no full-three-cycle/AR/mature-wake throughput equivalence",
+    "full AR control3cycle remains prerequisite",
+    "no actual distinct container/mount/node/solver observation exists for this new source-only pair yet",
+    "unexpected native closure or launcher-without-handle retains all ownership locks"
+  ],
+  "rootPeerCorrections": [
+    "Closure-reader exception now still attempts retained process cleanup; unproven engine closure retains global leases",
+    "Cortex is included in actual host inventory and engine rejection",
+    "OriginalEV has walltime-only budget, so newparent observes liveD16GiB afterwrites during wait; nohardpreallocationclaim",
+    "Post-parent-exit positivebackend-call windowoverlap required; includesstartup/JIT/closure and doesnotprove simultaneousSHarPysolve",
+    "All hostengine names reject regardlessPID/PPID; onlyPythondriver lineage exempt; allreadinesspayloadfiles directruntime-bound"
+  ]
+}

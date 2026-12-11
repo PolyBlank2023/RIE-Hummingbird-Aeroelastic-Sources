@@ -1,0 +1,57 @@
+{
+  "schema": "experimental-bdf2-v3-port-source-freeze-1",
+  "nativeExecutionPerformed": false,
+  "originalSourceFreezeSha256": "dfb50e6d5536b60ed0f921f9b70b9da5b2b71df86365eea4a89007c89eb3883b",
+  "sourceRows": [
+    {
+      "name": "__init__.py",
+      "sha256": "03959255de8298638a6e1efe81429595ac0d0df6533db4a05da35bf5d16c7806",
+      "bytes": 85
+    },
+    {
+      "name": "backend.py",
+      "sha256": "d001ebaf5c3791dc12a90551be1aaba1c0b3d61d953ebfc184af7d89f77a86f6",
+      "bytes": 24861
+    },
+    {
+      "name": "compare_runs.py",
+      "sha256": "0737fe980e616548371465c9ef10bf8e0927f0ac32c2f9d73dbcbbf98b0b3ab8",
+      "bytes": 5016
+    },
+    {
+      "name": "configuration.py",
+      "sha256": "5ba93af3d7056f97814a2e416c4d5031e05abab62d13295fae0347a2a73cf30d",
+      "bytes": 8011
+    },
+    {
+      "name": "fixed_kinematics.py",
+      "sha256": "b082f32b549b61fd3ed3e156227b96cdeeeafbeb4163fe40f84ab8c49bbbb627",
+      "bytes": 4225
+    },
+    {
+      "name": "README.md",
+      "sha256": "620f8956637d89e742d6091dc9d976341fc11170011d012caed29b648924652f",
+      "bytes": 2059
+    },
+    {
+      "name": "reference_donor_smoke.json",
+      "sha256": "9136ed801e2327643ac58efbc28fd15bb51fb30b836f3f7fe981117e282d983f",
+      "bytes": 1535
+    },
+    {
+      "name": "reference_port_smoke.json",
+      "sha256": "011c34f1e6dff5bb1c06d3b07113997adebaf90e6104c65bbd3ceaf349546d18",
+      "bytes": 1540
+    },
+    {
+      "name": "runtime_paths.py",
+      "sha256": "91cc33f2900be300a33aebab45f8502c11fbf55cf9f9a0e0e6b6721a02159354",
+      "bytes": 6354
+    },
+    {
+      "name": "runtime_provenance.py",
+      "sha256": "e1b1ed065fa15cae7cc3b7a216ed56da0f9309845c883e5618fec246dccbec05",
+      "bytes": 3270
+    }
+  ]
+}

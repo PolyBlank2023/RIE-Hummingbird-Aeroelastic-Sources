@@ -1,0 +1,21 @@
+{
+  "containerName": "v5-coupling-guard-75eee76fccf0",
+  "dockerClientPid": 42220,
+  "createdByThisFreshBackend": true,
+  "status": "after_owned_context_close",
+  "actualDockerClientExitCode": 0,
+  "nativeClosed": true,
+  "ownedContainerFinalCheck": {
+    "command": [
+      "docker",
+      "inspect",
+      "--format",
+      "{{json .State}}",
+      "v5-coupling-guard-75eee76fccf0"
+    ],
+    "exitCode": 1,
+    "stdout": "\n",
+    "stderr": "error: no such object: v5-coupling-guard-75eee76fccf0\n",
+    "confirmedAbsent": true
+  }
+}

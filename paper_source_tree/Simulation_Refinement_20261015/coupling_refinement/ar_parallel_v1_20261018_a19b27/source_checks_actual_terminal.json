@@ -1,0 +1,13 @@
+{
+  "schema": "actual-source-mock-terminal-v1",
+  "actualToolChunk": "17e87e",
+  "actualExitCode": 0,
+  "checksRun": 21,
+  "checksPassed": 21,
+  "admissionNegativeVariantsInSubtests": 11,
+  "previous19CheckPacketPreserved": "provenance_before_admission_integrity_correction",
+  "nativeLaunched": false,
+  "numbaImported": false,
+  "actualGlobalLocksAcquired": false,
+  "scope": "Only new-branch source/mock tests; all process/lock/control records used as fixtures are explicitly synthetic"
+}

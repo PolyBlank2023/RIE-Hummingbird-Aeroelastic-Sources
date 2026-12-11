@@ -1,0 +1,23 @@
+Future CFD time-control analysis
+
+Root-owned retained Fluent pilot is in progress; this handoff does not claim completion.
+
+Run only after actual Fluent closure and retained parent exit receipts exist.
+The analyzer refuses pending, prefix, failed or mismatched histories before reading new raw data.
+No Native or Fluent launch is performed. Do not modify the frozen runner/profile.
+
+PowerShell command:
+& 'C:\Users\Jiabao.AN20\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' '-B' 'D:\A_paper_revision_RIE\Computational_Completion_20261024T030356Z_8e8107\fluent\postprocess_time_control\analyze_closed_time_control.py' '--analyze' '--new-run' 'D:\A_paper_revision_RIE\Computational_Completion_20261024T030356Z_8e8107\fluent\runs\p_35069f5ccf9f' '--sequence' 'D:\A_paper_revision_RIE\Computational_Completion_20261024T030356Z_8e8107\runs\sequence_20261024T033350Z_d9f661a3'
+
+Expected outputs: source-bound analysis receipt,54quantity signed mean/waveform CSV,
+21sample common-clock CSV, both full signed histories, residual/mesh summaries,
+two PNG/SVG figures and proposed concise text. No PDF or manuscript is written.
+
+Preserve actual historical closure: oldcontrol40nativecalls returned,26strictpassed;
+oldlong-livedconsole was intentionally force-closed later withprocessExit1.
+Newpilot must close normally withactualPopen0 androotretainedchild0.
+
+A completed startup comparison is not temporal/grid independence, settled
+periodicity, a12cycle qualification, confidence interval or physical validation.
+If actualpilot failed/incomplete, retain failure and request a separate bounded
+failure analysis; do not weaken this all100 comparison admission.

@@ -1,0 +1,122 @@
+ZERO-STEP BASELINE SETTINGS READBACK/REPLAY DIAGNOSTIC; SOURCE ONLY
+
+The actual V6 command60267 returned1 (f3094d). Serial p_207be9b13d2e genuinely
+closed successfully normal0. The16 owner p_7235e2cbf38a closed naturally0 and
+released ownership,but successfalse because the full settings gate failed at
+refined_physical.capture_baseline before any refined16 mesh qualification.
+No V6 preparation wrapper or fluid result exists. These outcomes stay intact.
+
+Offline provenance establishes a concrete input/expected-policy mismatch:
+the exact initial case/data pair5224a7a2/4e9558c5 was saved by the original PISO
+preparation; the frozen profile's referenceSettings is the later actual SIMPLE
+protocol snapshot. Historical comparable method/control trees differ at13
+paths (four method/nine control,including inactive empty p_v_controls removal).
+The failed current session's actual settings dictionary was not saved,so these
+historical differences are not labelled an exhaustive failed-live readback.
+HISTORICAL_ALLOWLIST.json and OFFLINE_PROVENANCE_MAP.json bind that evidence.
+No change is attributed to an external editor; old sources/receipts remain.
+
+This diagnostic has ONE fresh original Owner16,with all V6/V5/older admission,
+source/review/loss proof/current clearance,no engines/Native/Docker/controllers,
+exclusive shared lock and original20physical/18commit/50disk launch floors.
+It reads only the exact original initialized case+data. It does not repeat
+serial capture,read the refined mesh,initialize,preview,remesh or solve fluid.
+The retained successful serial owner is bound only as actual prefix provenance.
+
+Before any live-setting check or setter,save FULL raw before/expected settings,
+hidden flags,clock/step/idle state,initialization defaults/frame and original
+fluid/operating/reference context,plus raw leaf differences. Query errors are
+preserved and then rejected. On a copy only,the existing disabled-save-filename
+exception is applied. Every remaining before difference must exactly match a
+typed historical allowlist row (path,presence,before/after value). Any extra
+physics,numerical value,shape change or unknown metadata path rejects BEFORE
+settings writes. Before hidden flags must be the recorded False/True reference
+or recorded True/True original-pressure predecessor; unknown modes reject.
+
+Replay uses only SIX exact existing AST statements selected and shape-checked
+from sources/runner.py::configure_reference (145-161): method assignment,
+SIMPLE allowed-values assertion,explicit set_state('SIMPLE'),the recorded
+reference methods snapshot,the recorded reference controls snapshot,and the
+original conditional pressure-reconstruction flag statement. These are the
+same frozen targets observed in genuine closed baseline600 observation0018,
+not freshly invented defaults. Whole configure_reference is NOT called: its
+geometry configuration,case write,100us change and inner-cap write are excluded.
+Keep250us here for unchanged capture_baseline's original-reference check.
+
+Historical supporting functions are simple_transition_support.switch_simple
+(4eb372ad) and the eight declared scalar AMG numeric setters (d8b15adc). The
+whole historical AMG enable function is NOT called: it expects a different
+selected-LSQ hidden-mode context. The replay instead uses the exact recorded
+baseline600 statements after the bounded full-before check.
+
+Save full raw AFTER/expected and raw differences in finally BEFORE invoking
+the unchanged runner.settings_match(o,reader,.00025). A recording reader also
+saves the exact unmodified settings tree actually supplied to that gate before
+it can assert. Require the saved-after/gate trees stable and original hidden
+flags exact. No dictionary normalization is substituted for the gate.
+Record rawAfterExactlyEqualsProfileReference separately: future
+physical.configure has direct raw template equality and may expose an allowed
+metadata issue. Never report normalized equality as raw equality or fix it here.
+
+Original permitted quiescent checks remain: immutable initialized case/data,
+actual zero clock/steps,idle solver,sole fluid/no solid,zero pressure/three
+velocity initialization defaults and absolute frame. Non-numeric context must
+remain unchanged. This does not invent a check of every cell-field value;
+allCellFieldUniformityClaimed staysfalse. Normal closure0 plus gate success
+means ONLY this zero-step diagnostic passed,not mesh/fluid/accuracy qualification.
+
+CPU/file-only defaults (installed ANSYS Python3.10):
+ python -B baseline_settings_diagnostic.py
+ python -B -m unittest -v test_diagnostic
+ python -B freeze_ready.py --freeze
+Tests execute the production driver with a fixture session/owner through raw
+capture,replay,unchanged original strict gate and mocked natural closure. They
+also verify unexpected before/after/clock/hidden cases preserve evidence and
+reject without incorrect writes. All process/kernel/network APIs are blocked.
+Fixture receipts exist only in temporary test folders and are tagged TEST_ONLY.
+
+ROOT-ONLY FUTURE COMMAND after separate actual fresh admission/review:
+ python -B baseline_settings_diagnostic.py --diagnose --admission NEW_DIAG.json
+The public admission(a) function is validation-only: it retains V6 common
+guards and can run root's read-only current checks,but creates no Owner/engine.
+
+ADMISSION SCHEMA:authorized-q7-baseline-settings-replay-diagnostic-v1
+driverSource:actual new baseline_settings_diagnostic.py binding
+Keep ALL V6 and older source/readiness/review/loss/current-clearance fields,
+including priorV5NamespaceFailure and namespaceRepairIsProceduralOnly /
+priorV5FailureIsNotNumerical. Refresh actual host/boot/clock/resource/controller
+clearance; include this new driver name in root controller coverage.
+Do not rerun an already completed exact orphan-lock preservation operation.
+
+Add:
+ settingsDiagnosticSourceReadiness:actual new SOURCE_READY.json binding
+ settingsDiagnosticIndependentReview:q7-baseline-settings-replay-diagnostic-source-review-v1
+   passed:true,sourceReadiness actual new readiness,engineLaunched:false
+ priorV6SettingsFailure:Q/analysis/actual_V6_settings_gate_failure_20261025.json
+ retainedSuccessfulSerialOwner:Q/runs/p_207be9b13d2e/actual_owner_exit.json
+ rootAuthorizedZeroStepSettingsDiagnostic:true,processorCount:16,dtS:.00025,
+ steps:0,fluidSteps:0,meshMotionSteps:0,initializationCalls:0 (integer zero),
+ applyOnlyRecordedReferenceNumerics:true,rejectUnrecordedDifferences:true,
+ doNotRepeatSerialCapture:true.
+rootAuthorizedMeshOnly and rootAuthorizedFluidPilot MUST NOT be true. Keep
+boundedDiagnosticDespiteResidualMisses:true and older scientific-scope flags
+false. No future full-mesh/fluid authorization is hidden in this diagnostic.
+
+Actual future output in the fresh Owner16 folder:
+ actual_before_and_expected_settings.json
+ actual_before_raw_leaf_differences.json
+ actual_before_leaf_differences.json (normalized-copy comparison only)
+ actual_after_and_expected_settings.json
+ actual_after_raw_leaf_differences.json
+ actual_settings_used_by_original_strict_gate.json
+ actual_zero_step_settings_replay_body.json (only after gate)
+ actual_owner_exit.json (original natural retained closure)
+ actual_baseline_settings_diagnostic_receipt.json (only after successful normal0)
+Final wrapper schema:actual-baseline-settings-readback-replay-diagnostic-v1.
+Its final stdout key is actualSettingsDiagnostic. Root must separately retain
+the actual new parent tool terminal result. A partial file or normal engine0
+with successfalse never becomes diagnostic pass or V6/full-mesh success.
+
+No old V2-V6 source,receipt,lock,admission or paper is changed by this package.
+Any later full continuation from the successful serial prefix needs separate
+source/admission/review/equivalence proof and all original16 mesh/T0/science gates.

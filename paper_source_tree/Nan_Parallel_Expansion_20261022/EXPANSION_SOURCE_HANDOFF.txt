@@ -1,0 +1,48 @@
+THREE-WORKER SOURCE PREPARATION COMPLETE; NO NEW NATIVE LAUNCH
+2026-10-22T11:49:01.880302+00:00
+
+Full source seal: D:\A_paper_revision_RIE\Nan_Parallel_Expansion_20261022\evidence\PARALLEL_SOURCE_READY.json
+SHA256 714df1bb7d1cbd4f68bd31d630f5bd8be030d41056c42ea94cdc2b16815fd966;1837 bindings, original1795 count retained.
+All prior Recovery1822 bindings remain byte/hash identical. Actual69 source/mock
+checks (44 scheduler/probe +25 reference helper) and dry plan returned0 under
+Native Python. No scientific/native concurrency pass is claimed by source tests.
+
+Independent final review PASSED:
+D:\A_paper_revision_RIE\Nan_Postprocess_20261022\operational_check\final_expansion_readback_20261022T114759Z_3a305470\independent_review_receipt.json
+SHA256 4929695126c2b2e74553a124a0ecf979073d1828aeb6b60540d91a987d682059
+
+Old owner/current pair must finish naturally. Root applied and released the
+separately reviewed progress-only fence; this packet did not apply it or stop
+any solver. Its old actual aggregate exit1 remains1. Actual wrapper43956 and
+real coordinator44824 are distinct; final handover binds exact lineage plus
+real kernel1 and retained wrapper1, never impossible PID equality.
+
+Required future immutable evidence, not produced by this preparation:
+D:\A_paper_revision_RIE\Nan_Parallel_Expansion_20261022\evidence\prior_campaign_drained_handover.json
+D:\A_paper_revision_RIE\Nan_Parallel_Expansion_20261022\evidence\verified_prior_design_references.json
+Prepare the second only with handover/closed_reference_set.py API
+prepare_closed_references(handover_path, expected_names, output_path).
+Exactly six predeclared actual full closed designs are references. No old ID,
+output, grant or old aggregate receipt is rewritten or reused as a new run.
+The new queue has only the remaining22 designs. Final success0 requires all28
+unique full qualified designs including six references and22 fresh actual exits.
+
+Root's retained hidden one-shot launcher is handover/run_scheduled.ps1 invoking
+handover/launch_retained.py. Fresh coordinator command after review is:
+D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe -B "D:\A_paper_revision_RIE\Nan_Parallel_Expansion_20261022\coordinator\parallel_study.py" --config "D:\A_paper_revision_RIE\Nan_Parallel_Expansion_20261022\coordinator_config.json" --launch
+No global lease acquire occurs until actual prior closure/six-reference proof.
+No design admission occurs before three actually concurrent closed equivalent
+prefix probes with distinct owned containers/caches and actual parent exits0.
+Cap3 only; original floors, pair reservation, incremental budget, numerical
+model and threadcounts unchanged. Three-way diagnostic barrier300s; own waiting
+probes receive cooperative abort at270s if admission/barrier cannot complete.
+
+Supported future admission stop for THIS fresh coordinator only:
+D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe -B "D:\A_paper_revision_RIE\Nan_Parallel_Expansion_20261022\handover\request_drain.py" --campaign-owner "<actual-new-campaign>/campaign_owner.json"
+It is identity-bound, stops future admissions, keeps pending names and retains
+natural child exits; actual exit3 means operationally drained/incomplete.
+No process termination or live file/source editing is needed for this packet.
+
+No new campaign/worker/Native container/global lease or active pointer was
+created by this agent. No manuscript, plots, original results or model changed.
+Separate final whole-study offline validator remains Fluent agent/root's work.

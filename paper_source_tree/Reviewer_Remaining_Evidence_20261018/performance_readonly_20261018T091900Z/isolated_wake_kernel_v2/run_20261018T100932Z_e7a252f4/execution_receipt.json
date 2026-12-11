@@ -1,0 +1,649 @@
+{
+  "success": true,
+  "scope": "one recorded mature-wake kernel only",
+  "fullSolverSpeedClaimAllowed": false,
+  "parentAdmission": {
+    "path": "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\benchmark_admission_v2_20261018T1009.json",
+    "sha256": "f125ab607f1dd23dfa65ed1acc1aaebb47098d9a93883d3c33ced26227c466ee",
+    "checkedUtc": "2026-10-18T10:09:31.473366+00:00",
+    "computerName": "5CG6241R4N",
+    "ownerToken": "5291530d835f48909ec2ad92d08cec6d",
+    "freshCheckDescription": "Actual retained91747 terminal0/ownershipreleased; failed v1 benchmark actualexit1 and all owned child exited with benchmark lockreleased. Fresh actual host inventory contains only Streamlit UI and Workbench framework/licensing, no native driver/Fluent/Prime/mesher. Fresh Docker ps empty exit0. User UI/framework unchanged. v2 rechecks actual terminal/locks/Docker and live8GiBphysical6GiBcommit2GiBD before owned kernel children."
+  },
+  "nativeClosure": {
+    "campaignReceiptSha256": "3e79db1c76be0da9c1572210c59157d9ab52230a4a587caf03c078677af799ed",
+    "actualTerminalSha256": "1f792887f3e1d031abd35c54315da93483c9dfaf5a721451dd37f5f4ec52a2c7",
+    "freshDockerNativeOwners": [],
+    "checkedLocks": [
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\camber_p_v1_20261018\\.native_study.lock",
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_dt_v1_20261018\\.native_temporal.lock",
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\.native_candidate.lock",
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_long_v1\\.native_long.lock"
+    ]
+  },
+  "resources": {
+    "checkedUtc": "2026-10-18T10:09:32.858984+00:00",
+    "availablePhysicalBytes": 40129359872,
+    "systemCommitHeadroomBytes": 27551977472,
+    "dFreeBytes": 64344424448,
+    "requiredPhysicalBytes": 8589934592,
+    "requiredCommitHeadroomBytes": 6442450944,
+    "requiredDFreeBytes": 2147483648,
+    "diskGuardScope": "Small synthetic probe only; no current full-volume admission"
+  },
+  "workers": [
+    {
+      "pool": 4,
+      "wholeWorkerDeadlineS": 180,
+      "workerExited": true,
+      "freshShortRuntime": "D:\\RIEpf\\k13118a6d\\p4",
+      "runtimeDirectories": {
+        "TEMP": "D:\\RIEpf\\k13118a6d\\p4\\temp",
+        "TMP": "D:\\RIEpf\\k13118a6d\\p4\\temp",
+        "NUMBA_CACHE_DIR": "D:\\RIEpf\\k13118a6d\\p4\\cache",
+        "MPLCONFIGDIR": "D:\\RIEpf\\k13118a6d\\p4\\mpl"
+      },
+      "freshOwnedPid": 39124,
+      "exitCode": 0,
+      "receipt": {
+        "pool": 4,
+        "success": true,
+        "kernelOnly": true,
+        "fullSolverSpeedClaimAllowed": false,
+        "output": "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool4",
+        "firstCallIncludingJitS": 1.5855875000124797,
+        "firstCallCPUSeconds": 1.765625,
+        "input": {
+          "frameStep": 7200,
+          "timeS": 0.45,
+          "points": 320,
+          "wakeRings": 51200,
+          "wakeRowsEachWing": 1280,
+          "nuM2ps": 1.506e-05,
+          "actualGammaNonzero": 51200,
+          "nativeCoreSource": "preceding sourceNativeStep7199 committedNextWakeInitialCorePerRingM -> native current repeated four legs",
+          "directCurrentCoreArrayAlsoPresent": false,
+          "arraySha256": {
+            "points": "f8bfb71ac25f375307c6383535ca8502d0aeee97d6b61b2c2893bb7495127abc",
+            "corners": "533949b4abd61d4778ced802a89e06e1e993110cb0b1ff98fe07841cddfc9fd2",
+            "gamma": "68fc2d1477092c74939c15214334d320d2cefc8217f0431b133af7292be97dd2",
+            "ages": "a39a8b106bbd95a16d22a96938a5820ef762a8188a0ab4f91f545fe44adf1fde",
+            "r_c0s": "ef9b89ce89aceef1bb5f7b5ba605c28096e467b749fada34c245f2d90fc3c40c",
+            "Fr": "a2ffc0ec417a6ccf5d8270aa06fc490a9a8c3e44a8eac7745f5a248349023f32",
+            "Fl": "c7edc17bcb53903b64a7c85b506309e13a28f1f54111fd085c1f75667d79b20f",
+            "Bl": "56d80864a0c4892a7edc15b1e5aff8cd1f12f9693db8761d4bc1721d4c5b0838",
+            "Br": "6d61d4c0789ec8eee497570d1239d3f2b55a88ae0aae7878b65df177c236db14"
+          },
+          "arrayLayout": {
+            "points": {
+              "shape": [
+                320,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "corners": {
+              "shape": [
+                51200,
+                4,
+                3
+              ],
+              "stridesBytes": [
+                96,
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "gamma": {
+              "shape": [
+                51200
+              ],
+              "stridesBytes": [
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "ages": {
+              "shape": [
+                51200
+              ],
+              "stridesBytes": [
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "r_c0s": {
+              "shape": [
+                51200,
+                4
+              ],
+              "stridesBytes": [
+                32,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "Fr": {
+              "shape": [
+                51200,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "Fl": {
+              "shape": [
+                51200,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "Bl": {
+              "shape": [
+                51200,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "Br": {
+              "shape": [
+                51200,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            }
+          },
+          "queryMapping": "Frozen external bridge panel order left/right, chord/span; _panel.Cpp three-quarter-chord midpoint in reflected WORLD inertial coordinates"
+        },
+        "timings": [
+          {
+            "wallS": 0.10270130005665123,
+            "CPUSeconds": 0.296875
+          },
+          {
+            "wallS": 0.10106090002227575,
+            "CPUSeconds": 0.3125
+          },
+          {
+            "wallS": 0.10061439999844879,
+            "CPUSeconds": 0.28125
+          }
+        ],
+        "warmMedianWallS": 0.10106090002227575,
+        "actualPoolWidth": 4,
+        "kernelThreadCeiling": 3,
+        "actualThreadingLayer": "omp",
+        "memory": {
+          "workingSetBytes": 303206400,
+          "peakWorkingSetBytes": 308113408,
+          "privateBytes": 223354880
+        },
+        "selectedPreImportEnvironment": {
+          "NUMBA_NUM_THREADS": "4",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      }
+    },
+    {
+      "pool": 8,
+      "wholeWorkerDeadlineS": 180,
+      "workerExited": true,
+      "freshShortRuntime": "D:\\RIEpf\\k13118a6d\\p8",
+      "runtimeDirectories": {
+        "TEMP": "D:\\RIEpf\\k13118a6d\\p8\\temp",
+        "TMP": "D:\\RIEpf\\k13118a6d\\p8\\temp",
+        "NUMBA_CACHE_DIR": "D:\\RIEpf\\k13118a6d\\p8\\cache",
+        "MPLCONFIGDIR": "D:\\RIEpf\\k13118a6d\\p8\\mpl"
+      },
+      "freshOwnedPid": 45036,
+      "exitCode": 0,
+      "receipt": {
+        "pool": 8,
+        "success": true,
+        "kernelOnly": true,
+        "fullSolverSpeedClaimAllowed": false,
+        "output": "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool8",
+        "firstCallIncludingJitS": 1.5655325000407174,
+        "firstCallCPUSeconds": 1.734375,
+        "input": {
+          "frameStep": 7200,
+          "timeS": 0.45,
+          "points": 320,
+          "wakeRings": 51200,
+          "wakeRowsEachWing": 1280,
+          "nuM2ps": 1.506e-05,
+          "actualGammaNonzero": 51200,
+          "nativeCoreSource": "preceding sourceNativeStep7199 committedNextWakeInitialCorePerRingM -> native current repeated four legs",
+          "directCurrentCoreArrayAlsoPresent": false,
+          "arraySha256": {
+            "points": "f8bfb71ac25f375307c6383535ca8502d0aeee97d6b61b2c2893bb7495127abc",
+            "corners": "533949b4abd61d4778ced802a89e06e1e993110cb0b1ff98fe07841cddfc9fd2",
+            "gamma": "68fc2d1477092c74939c15214334d320d2cefc8217f0431b133af7292be97dd2",
+            "ages": "a39a8b106bbd95a16d22a96938a5820ef762a8188a0ab4f91f545fe44adf1fde",
+            "r_c0s": "ef9b89ce89aceef1bb5f7b5ba605c28096e467b749fada34c245f2d90fc3c40c",
+            "Fr": "a2ffc0ec417a6ccf5d8270aa06fc490a9a8c3e44a8eac7745f5a248349023f32",
+            "Fl": "c7edc17bcb53903b64a7c85b506309e13a28f1f54111fd085c1f75667d79b20f",
+            "Bl": "56d80864a0c4892a7edc15b1e5aff8cd1f12f9693db8761d4bc1721d4c5b0838",
+            "Br": "6d61d4c0789ec8eee497570d1239d3f2b55a88ae0aae7878b65df177c236db14"
+          },
+          "arrayLayout": {
+            "points": {
+              "shape": [
+                320,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "corners": {
+              "shape": [
+                51200,
+                4,
+                3
+              ],
+              "stridesBytes": [
+                96,
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "gamma": {
+              "shape": [
+                51200
+              ],
+              "stridesBytes": [
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "ages": {
+              "shape": [
+                51200
+              ],
+              "stridesBytes": [
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "r_c0s": {
+              "shape": [
+                51200,
+                4
+              ],
+              "stridesBytes": [
+                32,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "Fr": {
+              "shape": [
+                51200,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "Fl": {
+              "shape": [
+                51200,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "Bl": {
+              "shape": [
+                51200,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "Br": {
+              "shape": [
+                51200,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            }
+          },
+          "queryMapping": "Frozen external bridge panel order left/right, chord/span; _panel.Cpp three-quarter-chord midpoint in reflected WORLD inertial coordinates"
+        },
+        "timings": [
+          {
+            "wallS": 0.05216729990206659,
+            "CPUSeconds": 0.28125
+          },
+          {
+            "wallS": 0.05418749991804361,
+            "CPUSeconds": 0.375
+          },
+          {
+            "wallS": 0.05150950001552701,
+            "CPUSeconds": 0.28125
+          }
+        ],
+        "warmMedianWallS": 0.05216729990206659,
+        "actualPoolWidth": 8,
+        "kernelThreadCeiling": 6,
+        "actualThreadingLayer": "omp",
+        "memory": {
+          "workingSetBytes": 303063040,
+          "peakWorkingSetBytes": 307970048,
+          "privateBytes": 223240192
+        },
+        "selectedPreImportEnvironment": {
+          "NUMBA_NUM_THREADS": "8",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      }
+    },
+    {
+      "pool": 12,
+      "wholeWorkerDeadlineS": 180,
+      "workerExited": true,
+      "freshShortRuntime": "D:\\RIEpf\\k13118a6d\\p12",
+      "runtimeDirectories": {
+        "TEMP": "D:\\RIEpf\\k13118a6d\\p12\\temp",
+        "TMP": "D:\\RIEpf\\k13118a6d\\p12\\temp",
+        "NUMBA_CACHE_DIR": "D:\\RIEpf\\k13118a6d\\p12\\cache",
+        "MPLCONFIGDIR": "D:\\RIEpf\\k13118a6d\\p12\\mpl"
+      },
+      "freshOwnedPid": 5336,
+      "exitCode": 0,
+      "receipt": {
+        "pool": 12,
+        "success": true,
+        "kernelOnly": true,
+        "fullSolverSpeedClaimAllowed": false,
+        "output": "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool12",
+        "firstCallIncludingJitS": 1.5523745999671519,
+        "firstCallCPUSeconds": 1.8125,
+        "input": {
+          "frameStep": 7200,
+          "timeS": 0.45,
+          "points": 320,
+          "wakeRings": 51200,
+          "wakeRowsEachWing": 1280,
+          "nuM2ps": 1.506e-05,
+          "actualGammaNonzero": 51200,
+          "nativeCoreSource": "preceding sourceNativeStep7199 committedNextWakeInitialCorePerRingM -> native current repeated four legs",
+          "directCurrentCoreArrayAlsoPresent": false,
+          "arraySha256": {
+            "points": "f8bfb71ac25f375307c6383535ca8502d0aeee97d6b61b2c2893bb7495127abc",
+            "corners": "533949b4abd61d4778ced802a89e06e1e993110cb0b1ff98fe07841cddfc9fd2",
+            "gamma": "68fc2d1477092c74939c15214334d320d2cefc8217f0431b133af7292be97dd2",
+            "ages": "a39a8b106bbd95a16d22a96938a5820ef762a8188a0ab4f91f545fe44adf1fde",
+            "r_c0s": "ef9b89ce89aceef1bb5f7b5ba605c28096e467b749fada34c245f2d90fc3c40c",
+            "Fr": "a2ffc0ec417a6ccf5d8270aa06fc490a9a8c3e44a8eac7745f5a248349023f32",
+            "Fl": "c7edc17bcb53903b64a7c85b506309e13a28f1f54111fd085c1f75667d79b20f",
+            "Bl": "56d80864a0c4892a7edc15b1e5aff8cd1f12f9693db8761d4bc1721d4c5b0838",
+            "Br": "6d61d4c0789ec8eee497570d1239d3f2b55a88ae0aae7878b65df177c236db14"
+          },
+          "arrayLayout": {
+            "points": {
+              "shape": [
+                320,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "corners": {
+              "shape": [
+                51200,
+                4,
+                3
+              ],
+              "stridesBytes": [
+                96,
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "gamma": {
+              "shape": [
+                51200
+              ],
+              "stridesBytes": [
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "ages": {
+              "shape": [
+                51200
+              ],
+              "stridesBytes": [
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "r_c0s": {
+              "shape": [
+                51200,
+                4
+              ],
+              "stridesBytes": [
+                32,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "Fr": {
+              "shape": [
+                51200,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "Fl": {
+              "shape": [
+                51200,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "Bl": {
+              "shape": [
+                51200,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            },
+            "Br": {
+              "shape": [
+                51200,
+                3
+              ],
+              "stridesBytes": [
+                24,
+                8
+              ],
+              "dtype": "float64",
+              "CContiguous": true,
+              "writeable": true
+            }
+          },
+          "queryMapping": "Frozen external bridge panel order left/right, chord/span; _panel.Cpp three-quarter-chord midpoint in reflected WORLD inertial coordinates"
+        },
+        "timings": [
+          {
+            "wallS": 0.04171319992747158,
+            "CPUSeconds": 0.421875
+          },
+          {
+            "wallS": 0.042195199988782406,
+            "CPUSeconds": 0.28125
+          },
+          {
+            "wallS": 0.042241399991326034,
+            "CPUSeconds": 0.421875
+          }
+        ],
+        "warmMedianWallS": 0.042195199988782406,
+        "actualPoolWidth": 12,
+        "kernelThreadCeiling": 9,
+        "actualThreadingLayer": "omp",
+        "memory": {
+          "workingSetBytes": 304041984,
+          "peakWorkingSetBytes": 308948992,
+          "privateBytes": 224256000
+        },
+        "selectedPreImportEnvironment": {
+          "NUMBA_NUM_THREADS": "12",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      }
+    }
+  ],
+  "output": "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4",
+  "freshShortRuntimeRoot": "D:\\RIEpf\\k13118a6d",
+  "cachePathBudget": {
+    "maximumAnticipatedTemporaryPathCharacters": 187,
+    "paths": [
+      "D:\\RIEpf\\k13118a6d\\p12\\cache\\pterasoftware_ffffffffffffffffffffffffffffffffffffffff\\_aerodynamics_functions._collapsed_velocities_from_line_vortices-770.py313.nbi.tmp.ffffffffffffffff",
+      "D:\\RIEpf\\k13118a6d\\p12\\cache\\pterasoftware_ffffffffffffffffffffffffffffffffffffffff\\_aerodynamics_functions._collapsed_velocities_from_line_vortices-770.py313.123.nbc.tmp.ffffffffffffffff"
+    ],
+    "requiredBelowCharacters": 240,
+    "scope": "Observed v1 failing Numba line-kernel temporary basename, plus conservative compiled specialization suffix; all runtime directories on D"
+  },
+  "comparisons": [
+    {
+      "pool": 4,
+      "allOutputsEquivalent": true,
+      "maxAbsoluteDifference": 0.0,
+      "maxToleranceRatio": 0.0
+    },
+    {
+      "pool": 8,
+      "allOutputsEquivalent": true,
+      "maxAbsoluteDifference": 0.0,
+      "maxToleranceRatio": 0.0
+    },
+    {
+      "pool": 12,
+      "allOutputsEquivalent": true,
+      "maxAbsoluteDifference": 0.0,
+      "maxToleranceRatio": 0.0
+    }
+  ],
+  "warmKernelSpeedRatios": {
+    "4": 1.0,
+    "8": 1.937246133344008,
+    "12": 2.395080484252777
+  },
+  "ownedBenchmarkLockReleased": true
+}

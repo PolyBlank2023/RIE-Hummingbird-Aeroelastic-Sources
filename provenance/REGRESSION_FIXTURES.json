@@ -1,0 +1,64 @@
+{
+  "schema": "rie-small-source-guard-fixture-exceptions-1",
+  "files": [
+    {
+      "path": "paper_source_tree/Reviewer_Remaining_Evidence_20261018/performance_readonly_20261018T091900Z/isolated_wake_kernel_v2/run_20261018T100932Z_e7a252f4/pool12/singularity_counts.npy",
+      "bytes": 152,
+      "sha256": "f7cf4ad3a954133b57f3e54a44235710094ba0eeeba50f52174f1ed5c9e75c3f",
+      "originalSourcePath": "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool12\\singularity_counts.npy",
+      "requiredScientificBinding": true,
+      "purpose": "Exact numerical regression/source-guard reference; explicitly retained small-fixture exception."
+    },
+    {
+      "path": "paper_source_tree/Reviewer_Remaining_Evidence_20261018/performance_readonly_20261018T091900Z/isolated_wake_kernel_v2/run_20261018T100932Z_e7a252f4/pool12/velocity.npy",
+      "bytes": 7808,
+      "sha256": "ccc00ef3ad5ee04c2a1bd6212034ede568202ecbfb5a31777bf2d9a1661beffc",
+      "originalSourcePath": "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool12\\velocity.npy",
+      "requiredScientificBinding": true,
+      "purpose": "Exact numerical regression/source-guard reference; explicitly retained small-fixture exception."
+    },
+    {
+      "path": "paper_source_tree/Reviewer_Remaining_Evidence_20261018/performance_readonly_20261018T091900Z/isolated_wake_kernel_v2/run_20261018T100932Z_e7a252f4/pool4/singularity_counts.npy",
+      "bytes": 152,
+      "sha256": "f7cf4ad3a954133b57f3e54a44235710094ba0eeeba50f52174f1ed5c9e75c3f",
+      "originalSourcePath": "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool4\\singularity_counts.npy",
+      "requiredScientificBinding": true,
+      "purpose": "Exact numerical regression/source-guard reference; explicitly retained small-fixture exception."
+    },
+    {
+      "path": "paper_source_tree/Reviewer_Remaining_Evidence_20261018/performance_readonly_20261018T091900Z/isolated_wake_kernel_v2/run_20261018T100932Z_e7a252f4/pool4/velocity.npy",
+      "bytes": 7808,
+      "sha256": "ccc00ef3ad5ee04c2a1bd6212034ede568202ecbfb5a31777bf2d9a1661beffc",
+      "originalSourcePath": "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool4\\velocity.npy",
+      "requiredScientificBinding": true,
+      "purpose": "Exact numerical regression/source-guard reference; explicitly retained small-fixture exception."
+    },
+    {
+      "path": "paper_source_tree/Reviewer_Remaining_Evidence_20261018/performance_readonly_20261018T091900Z/isolated_wake_kernel_v2/run_20261018T100932Z_e7a252f4/pool8/singularity_counts.npy",
+      "bytes": 152,
+      "sha256": "f7cf4ad3a954133b57f3e54a44235710094ba0eeeba50f52174f1ed5c9e75c3f",
+      "originalSourcePath": "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool8\\singularity_counts.npy",
+      "requiredScientificBinding": true,
+      "purpose": "Exact numerical regression/source-guard reference; explicitly retained small-fixture exception."
+    },
+    {
+      "path": "paper_source_tree/Reviewer_Remaining_Evidence_20261018/performance_readonly_20261018T091900Z/isolated_wake_kernel_v2/run_20261018T100932Z_e7a252f4/pool8/velocity.npy",
+      "bytes": 7808,
+      "sha256": "ccc00ef3ad5ee04c2a1bd6212034ede568202ecbfb5a31777bf2d9a1661beffc",
+      "originalSourcePath": "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool8\\velocity.npy",
+      "requiredScientificBinding": true,
+      "purpose": "Exact numerical regression/source-guard reference; explicitly retained small-fixture exception."
+    },
+    {
+      "path": "paper_source_tree/Simulation_Refinement_20261015/coupling_refinement/elastic_velocity_v1/runs/p_0d318fbd83e745b8/c_4648cbc1c8824d46/raw_outputs/accepted_frames.jsonl.gz",
+      "bytes": 9805694,
+      "sha256": "8f02326884fce75cdf1459be45d890a1fc62c9ecc74130af75c52359b727066f",
+      "originalSourcePath": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p_0d318fbd83e745b8\\c_4648cbc1c8824d46\\raw_outputs\\accepted_frames.jsonl.gz",
+      "requiredScientificBinding": true,
+      "purpose": "Exact numerical regression/source-guard reference; explicitly retained small-fixture exception."
+    }
+  ],
+  "numericArraysHaveNoObjectDtype": true,
+  "credentialPatternHits": 0,
+  "notBulkCampaignRawData": true
+}

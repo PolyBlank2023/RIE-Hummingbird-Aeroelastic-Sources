@@ -1,0 +1,11 @@
+{
+  "schema": "ar-fullbatch-source-mock-checks-v1",
+  "run": 21,
+  "passed": 21,
+  "sourceMockChecksPassed": true,
+  "nativeLaunched": false,
+  "numbaImported": false,
+  "actualGlobalLocksAcquired": false,
+  "fixtures": "Explicitly SYNTHETIC only",
+  "failures": []
+}

@@ -1,0 +1,78 @@
+Nan parallel worker isolation audit — 22 October 2026
+
+Protected numerical source
+The worker imports the original Nan sources/native/run_study.backend_module,
+coupled_backend_families.run, analyze_families.analyze, FamilyConfig and
+FamilyRigInterface. None of those original files, the case matrix/DAT inputs,
+the frozen aerodynamic kernels, coupling policy or SHARPy law is edited.
+All full cases remain 640 intervals/cycle, three cycles, 20x8 panels per wing,
+four actual structural quarters, the original wake and convergence criteria.
+
+Shared mutable state requiring process isolation
+1. Original fresh_environment mutates os.environ. It creates a fresh UUID root
+   D:/RIE_elastic_velocity_v1/e_<id> with private temp, Numba and MPL directories.
+2. Native adapter imports occupy fixed sys.modules names, and numerical object
+   transactions/callbacks retain mutable trial/accepted state. Each case therefore
+   runs in its own OS Python process, rather than a thread pool.
+3. Global native ownership leases belong once to the coordinator. Workers check
+   every original support.LOCKS identity/PID against that live coordinator and
+   reject support.FOREIGN_LOCKS. A worker never removes a global lease.
+4. Each case writes only its newly granted original-Nan runs/p_<id>/c_<id>
+   output. The original backend explicitly enforces that containment and a
+   240-character generated-output path limit. Historical result paths remain
+   unchanged. Worker token claims use exclusive file creation and cannot be reused.
+5. Each guarded SHARPy worker has a fresh v5-coupling-guard-UUID container,
+   --network none, read-only donor/component mounts and only its own output's
+   native_diagnostics mounted writable as /evidence. IPC is a private Docker
+   Popen stdin/stdout pipe; no shared network port or global solver endpoint.
+6. SHARPy beam/checkpoint state lives only in that container. SHARPY image remains
+   pinned at sha256:638f4ef8764a0f5e189f992ad18053b9390f53b093836bb3ad7884372e547c2f.
+   The original execution threads remain one. Host Numba remains four threads;
+   OpenBLAS/MKL/OMP remain one. No numerical thread-count changes are introduced.
+7. Docker's daemon, read-only image layers and disk bandwidth are shared. The
+   scheduler must admit only its exact registered names, budget memory/commit
+   and storage before adding workers, and retain actual child exit handles.
+8. The Windows virtual-environment executable is a launcher wrapper. A worker's
+   actual os.getpid/image may be a child of that Popen launcher. Exact creation
+   identity and lineage must be checked; equality of the two PIDs is invalid.
+
+Verified source/mock behavior
+check_worker_isolation.py exercises exact grants, stopped/unregistered identities,
+source mutation, output escape/reuse, duplicate claims, control-exit requirements,
+probe-role separation, prefix physical-field mismatch detection, exact 3/9-row
+prefix accounting and the scheduling-only barrier. Two real concurrent OS child
+processes call original fresh_environment and demonstrate disjoint cache/temp
+paths and actual exit0. These checks launch no native solver and do not establish
+scientific equivalence. Read the latest retained workers/test_outputs receipt.
+
+Mandatory actual native gates
+1. The fresh full control must finish with all 1,921 accepted frames and 7,681
+   quarter rows and pass unchanged full physical-field source equivalence to the
+   closed original control. Its actual owned Docker worker must exit0 and be
+   absent. The coordinator must separately retain actual Popen exit0.
+2. Two fresh control-input isolation prefixes then start in distinct containers.
+   A probe-only subclass of the original transport adds an __enter__ start
+   barrier. It changes only scheduling: the original initialization, model,
+   requests, solve/advance/checkpoint methods and cleanup remain inherited.
+   Each publishes its own probe_ready.json before native initialization. The
+   coordinator proves both exact containers are simultaneously present and
+   releases one campaign/token-bound barrier. No arbitrary prefix allowlisting.
+3. Both unchanged-backend two-interval prefixes must actually exit0/close and
+   match the first three complete physical frames and first nine quarter rows of
+   the fresh full control at the original 1e-12 absolute/1e-10 relative tolerances.
+   Original field extraction includes signed forces/moments, meshes/native wake,
+   structural arrays, elastic motion and aerodynamic movement/Gamma-rate inputs.
+   Only the same nonphysical structuralGuard capture metadata is excluded.
+4. Prefixes are marked completed_probe/isolationProbe and never count toward the
+   29 full study cases. Any failure prevents design admission and is preserved.
+5. Only after those gates may separate design worker processes overlap. Actual
+   signed outputs and failed attempts remain distinct. Physical accuracy,
+   periodicity, own-robot confidence intervals and membrane qualification are
+   not inferred from worker isolation or three-cycle completion.
+
+Operational risks remaining
+Whole-machine resource observations vary as applications open/close. Do not
+reduce admission floors because physical RAM appears free; Windows commit can
+be the limiting allocation resource. A control-observed resource budget should
+only increase the conservative configured bound. Disk throughput and JSON/gzip
+work can limit speedup. No unmeasured speedup factor is claimed.

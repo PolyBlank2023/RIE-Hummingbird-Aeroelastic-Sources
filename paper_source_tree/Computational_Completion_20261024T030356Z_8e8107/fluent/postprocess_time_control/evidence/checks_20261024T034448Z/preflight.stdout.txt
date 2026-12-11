@@ -1,0 +1,1 @@
+{"sourcePreflightPassed": true, "solverLaunched": false, "newRawHistoryRead": false}

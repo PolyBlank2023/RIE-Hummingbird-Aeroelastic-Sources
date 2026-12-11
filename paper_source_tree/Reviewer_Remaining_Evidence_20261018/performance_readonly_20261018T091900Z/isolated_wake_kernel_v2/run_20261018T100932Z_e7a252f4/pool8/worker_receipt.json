@@ -1,0 +1,178 @@
+{
+  "pool": 8,
+  "success": true,
+  "kernelOnly": true,
+  "fullSolverSpeedClaimAllowed": false,
+  "output": "D:\\A_paper_revision_RIE\\Reviewer_Remaining_Evidence_20261018\\performance_readonly_20261018T091900Z\\isolated_wake_kernel_v2\\run_20261018T100932Z_e7a252f4\\pool8",
+  "firstCallIncludingJitS": 1.5655325000407174,
+  "firstCallCPUSeconds": 1.734375,
+  "input": {
+    "frameStep": 7200,
+    "timeS": 0.45,
+    "points": 320,
+    "wakeRings": 51200,
+    "wakeRowsEachWing": 1280,
+    "nuM2ps": 1.506e-05,
+    "actualGammaNonzero": 51200,
+    "nativeCoreSource": "preceding sourceNativeStep7199 committedNextWakeInitialCorePerRingM -> native current repeated four legs",
+    "directCurrentCoreArrayAlsoPresent": false,
+    "arraySha256": {
+      "points": "f8bfb71ac25f375307c6383535ca8502d0aeee97d6b61b2c2893bb7495127abc",
+      "corners": "533949b4abd61d4778ced802a89e06e1e993110cb0b1ff98fe07841cddfc9fd2",
+      "gamma": "68fc2d1477092c74939c15214334d320d2cefc8217f0431b133af7292be97dd2",
+      "ages": "a39a8b106bbd95a16d22a96938a5820ef762a8188a0ab4f91f545fe44adf1fde",
+      "r_c0s": "ef9b89ce89aceef1bb5f7b5ba605c28096e467b749fada34c245f2d90fc3c40c",
+      "Fr": "a2ffc0ec417a6ccf5d8270aa06fc490a9a8c3e44a8eac7745f5a248349023f32",
+      "Fl": "c7edc17bcb53903b64a7c85b506309e13a28f1f54111fd085c1f75667d79b20f",
+      "Bl": "56d80864a0c4892a7edc15b1e5aff8cd1f12f9693db8761d4bc1721d4c5b0838",
+      "Br": "6d61d4c0789ec8eee497570d1239d3f2b55a88ae0aae7878b65df177c236db14"
+    },
+    "arrayLayout": {
+      "points": {
+        "shape": [
+          320,
+          3
+        ],
+        "stridesBytes": [
+          24,
+          8
+        ],
+        "dtype": "float64",
+        "CContiguous": true,
+        "writeable": true
+      },
+      "corners": {
+        "shape": [
+          51200,
+          4,
+          3
+        ],
+        "stridesBytes": [
+          96,
+          24,
+          8
+        ],
+        "dtype": "float64",
+        "CContiguous": true,
+        "writeable": true
+      },
+      "gamma": {
+        "shape": [
+          51200
+        ],
+        "stridesBytes": [
+          8
+        ],
+        "dtype": "float64",
+        "CContiguous": true,
+        "writeable": true
+      },
+      "ages": {
+        "shape": [
+          51200
+        ],
+        "stridesBytes": [
+          8
+        ],
+        "dtype": "float64",
+        "CContiguous": true,
+        "writeable": true
+      },
+      "r_c0s": {
+        "shape": [
+          51200,
+          4
+        ],
+        "stridesBytes": [
+          32,
+          8
+        ],
+        "dtype": "float64",
+        "CContiguous": true,
+        "writeable": true
+      },
+      "Fr": {
+        "shape": [
+          51200,
+          3
+        ],
+        "stridesBytes": [
+          24,
+          8
+        ],
+        "dtype": "float64",
+        "CContiguous": true,
+        "writeable": true
+      },
+      "Fl": {
+        "shape": [
+          51200,
+          3
+        ],
+        "stridesBytes": [
+          24,
+          8
+        ],
+        "dtype": "float64",
+        "CContiguous": true,
+        "writeable": true
+      },
+      "Bl": {
+        "shape": [
+          51200,
+          3
+        ],
+        "stridesBytes": [
+          24,
+          8
+        ],
+        "dtype": "float64",
+        "CContiguous": true,
+        "writeable": true
+      },
+      "Br": {
+        "shape": [
+          51200,
+          3
+        ],
+        "stridesBytes": [
+          24,
+          8
+        ],
+        "dtype": "float64",
+        "CContiguous": true,
+        "writeable": true
+      }
+    },
+    "queryMapping": "Frozen external bridge panel order left/right, chord/span; _panel.Cpp three-quarter-chord midpoint in reflected WORLD inertial coordinates"
+  },
+  "timings": [
+    {
+      "wallS": 0.05216729990206659,
+      "CPUSeconds": 0.28125
+    },
+    {
+      "wallS": 0.05418749991804361,
+      "CPUSeconds": 0.375
+    },
+    {
+      "wallS": 0.05150950001552701,
+      "CPUSeconds": 0.28125
+    }
+  ],
+  "warmMedianWallS": 0.05216729990206659,
+  "actualPoolWidth": 8,
+  "kernelThreadCeiling": 6,
+  "actualThreadingLayer": "omp",
+  "memory": {
+    "workingSetBytes": 303063040,
+    "peakWorkingSetBytes": 307970048,
+    "privateBytes": 223240192
+  },
+  "selectedPreImportEnvironment": {
+    "NUMBA_NUM_THREADS": "8",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  }
+}

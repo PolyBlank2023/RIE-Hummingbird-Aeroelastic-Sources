@@ -1,0 +1,61 @@
+# Closed operational-family analysis
+
+This derived helper is outside every runtime binding. It was copied from the v3
+analysis and adapted explicitly for these recorded schemas:
+
+- Driver: `host-operational-twelve-cycle-family-v1`.
+- Native case: `native-same-time-coupled-family-host-operations-v1`.
+
+It executes no solver. Native arithmetic/statistical functions remain those of
+the canonical v3 model and the frozen scalar statistics/criteria. The full
+160/320/640 family must actually exit0 and release ownership before analysis.
+
+API: `analyze_closed_family(campaign)`. CLI:
+
+```powershell
+& 'D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe' -B `
+  'D:/A_paper_revision_RIE/Simulation_Refinement_20261015/coupling_refinement/family_ops_v1/analysis/analyze_closed_family.py' `
+  'D:/A_paper_revision_RIE/Simulation_Refinement_20261015/coupling_refinement/family_ops_v1/runs/ACTUAL_CLOSED_FAMILY_ID'
+```
+
+The explicit loader requires root's actual retained tool exit0, completed driver
+receipt/released ownership, every complete twelve-cycle case and confirmed owned
+worker closure. It verifies the exact bound component and V3 proof receipts,
+actual native transaction identity/A-B-A wake-wrap gates and three-cycle proof,
+their case-manifest hashes, and the operational backend's canonical V3 ancestry.
+Case native sources must be present in the admitted driver closure; prerequisite
+receipts/manifests remain a separately verified scope rather than being mislabeled
+as direct numerical case sources. All preserved source/configuration and native
+capture/replay/history checks remain active. No historical receipt is rewritten
+or relabeled.
+
+The native `resolvedConfig.wall_budget_s` must remain3600 for every case. The
+driver's original guard, CLI-derived admitted budget map, queue, case entry and
+native manifest's effective/override guard must agree. Every operational budget
+must be finite and positive. Different effective wall budgets are permitted only
+as recorded elapsed-host-time abort guards; they cannot change physical inputs,
+native arithmetic, frozen criteria or numerical policy. This driver schema does
+not independently record raw CLI text, so the analysis states its verification
+scope as agreement with the exact source-bound CLI-derived admitted map. Root may
+preserve its own raw launch command in a separate prelaunch receipt.
+
+Frozen refinement remains2% signed Fz mean,5% unshifted phase waveform RMS, with
+separate0.0001N floors, final cycles10–12 and160 phase intervals/161 endpoints.
+Physical/numerical source compatibility excludes only declared time fields; the
+original wall guard is not excluded. All native numeric history columns, total
+and independent-wing signed six-load arrays, complete native complex FFTs,
+disjoint500Hz bands, actual Nyquist and descriptive cycle3→12 growth are preserved.
+The old3–3.5kHz half-open and explicit inclusive variants stay separate; unresolved
+ranges are null rather than zero. No raw frame/trial archive is reread.
+
+Outputs are append-only under the actual closed campaign. Numerical screen passes
+do not establish native FSI stability, bounded high-frequency response, full
+coupled temporal order or physical PI/CFRP validity. No new spectral stability
+acceptance threshold is introduced.
+
+Executed source/analytical/schema tests:15 passed, actual tool exit0,
+chunk`800e87`. These include unchanged signed statistics/FFT/frozen thresholds,
+operational-budget consistency, invalid budget rejection and the separation of
+operational guards from physical compatibility. Tests import no native engine and
+create no native recording or scientific result figure. No native family analysis
+was executed during preparation.

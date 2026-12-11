@@ -1,0 +1,101 @@
+{
+  "schema": "native-elastic-rate-only-pending-A-B-A-v1",
+  "nativeStep": 2,
+  "passed": true,
+  "completed": true,
+  "acceptCalledHere": false,
+  "authoritativeClockRewound": false,
+  "perturbationWorldMps": [
+    0.0001,
+    -0.0002,
+    0.0003
+  ],
+  "qualification": "Transaction repeatability only; no accuracy/stability claim.",
+  "acceptedSourcesBeforeSha256": "fedc2fc36eb7795f9965ca6305d5ec24b02c8585cd2af5b1e81b0a476c7a497b",
+  "originalFinalTrialPayloadSha256": "e49492e4431e9305431e87f70d68ef2a15b479da0c3bf369ba376e715786c0d9",
+  "originalEqualsFirstA": true,
+  "A1equalsA2AllNativeWingsLoadsCirculationAndDerivatives": true,
+  "originalEqualsFinalA": true,
+  "BdiffersFromA": true,
+  "perPointActualReturnedVelocity": {
+    "collocation": {
+      "A1equalsA2": true,
+      "BdiffersFromA": true
+    },
+    "right": {
+      "A1equalsA2": true,
+      "BdiffersFromA": true
+    },
+    "front": {
+      "A1equalsA2": true,
+      "BdiffersFromA": true
+    },
+    "left": {
+      "A1equalsA2": true,
+      "BdiffersFromA": true
+    },
+    "back": {
+      "A1equalsA2": true,
+      "BdiffersFromA": true
+    }
+  },
+  "firstAPayloadSha256": "e49492e4431e9305431e87f70d68ef2a15b479da0c3bf369ba376e715786c0d9",
+  "BPayloadSha256": "963c30034eaf0013161b2ee6a8404c4ff17ec7cbf6a74fe7e3776c51c6a25b19",
+  "finalAPayloadSha256": "e49492e4431e9305431e87f70d68ef2a15b479da0c3bf369ba376e715786c0d9",
+  "BInputElasticMotionDigests": {
+    "step": 2,
+    "timestampS": 0.000125,
+    "vertexElasticWorldM": {
+      "left": "879e825103b1293207e2e2ade12810b642ef2e016677dda25c0595eb8f9f60f3",
+      "right": "011da896d4c70b71d73a67dc2bea7dee89cfaf1b9e69dc18c5de7044cf9bec67"
+    },
+    "vertexElasticRateWorldMps": {
+      "left": "2cc41bbed118d7a26ad8bdac7162394b4223225ef08f8fb77bd5ce9f915ed346",
+      "right": "12a59095b8d2b340d3ec6b2a28aeb77d44c47255b60dc7338fc6d419d071a706"
+    },
+    "nativePointElasticM": {
+      "collocation": "6788bd50a7032198246ffefdb5895aae297eea90e1b6177d3bae9871ae7568e9",
+      "right": "5266dad3fb6146a7778547841cdaeff2a408a5e1cdb1c2aa1313b9efd33f604c",
+      "front": "dad0b059e9abd96f2f74397a61ab4161ea77e3ff798a3080906f05ea4cba5f0e",
+      "left": "a3e5e94cb9c4e768dd966f3605ce43e9a6a1fcbe64ec0dc8253bd344eecfbf23",
+      "back": "d205dee014e05e1cf7b9bd6e17225c4f1c147f4d301e7aefca28877354168c3d"
+    },
+    "nativePointElasticRateMps": {
+      "collocation": "6ecf6cc7aa3dfa423e3ff3dd84c24e0d2137ce4b0541009f541ab3f2870836a9",
+      "right": "551329f6d6360a98df04124bf1af4409ea621d5b5008006c442ce52286d6163c",
+      "front": "ad907b46adcfda60fa1bf76fd45b1d1cb042507d8b36809cdf3ac5b19a17218b",
+      "left": "4a5a42a6a06071d213372ee3b2e80a3b1898ab940c4e1cb5b53baa235a9a030a",
+      "back": "3a948601e4da4d83168bf207d60fdd311fd97043b103a068466ddc72c88cab36"
+    }
+  },
+  "AInputElasticMotionDigests": {
+    "step": 2,
+    "timestampS": 0.000125,
+    "vertexElasticWorldM": {
+      "left": "879e825103b1293207e2e2ade12810b642ef2e016677dda25c0595eb8f9f60f3",
+      "right": "011da896d4c70b71d73a67dc2bea7dee89cfaf1b9e69dc18c5de7044cf9bec67"
+    },
+    "vertexElasticRateWorldMps": {
+      "left": "0e59335197677cd1b77f6a2b2787708f29653852345536baec9529fc17266892",
+      "right": "dd82945a3604ce925cc9e9828611108d781c160a0b911ec82cfb1932d6576a3e"
+    },
+    "nativePointElasticM": {
+      "collocation": "6788bd50a7032198246ffefdb5895aae297eea90e1b6177d3bae9871ae7568e9",
+      "right": "5266dad3fb6146a7778547841cdaeff2a408a5e1cdb1c2aa1313b9efd33f604c",
+      "front": "dad0b059e9abd96f2f74397a61ab4161ea77e3ff798a3080906f05ea4cba5f0e",
+      "left": "a3e5e94cb9c4e768dd966f3605ce43e9a6a1fcbe64ec0dc8253bd344eecfbf23",
+      "back": "d205dee014e05e1cf7b9bd6e17225c4f1c147f4d301e7aefca28877354168c3d"
+    },
+    "nativePointElasticRateMps": {
+      "collocation": "70b80ab6535eaf54e04097c165bc1adb27e7fe1d42d719f13259fc27fde7726f",
+      "right": "b1cfbb892bf8ef9cae1cc37f95be98941f04d2b486403621f60de5d1e0a8e630",
+      "front": "aae22a88e0d104a43df4269857014e31cce300b985091d2a95f10f4d59b0d14f",
+      "left": "a34385258b62adae035e222c8e59a0467820c1eab5d361b89346c707497283ee",
+      "back": "b22c0afd907a06148db1faff7d60ff81c1f451d1f396ae4c9aa174f81b56c2cf"
+    }
+  },
+  "acceptedSourcesAfterSha256": "fedc2fc36eb7795f9965ca6305d5ec24b02c8585cd2af5b1e81b0a476c7a497b",
+  "acceptedSourcesUnchanged": true,
+  "acceptedMotionCommitCount": 2,
+  "actualNativeStepAfter": 2
+}

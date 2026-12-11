@@ -1,0 +1,90 @@
+{
+  "schema": "two-prefix-static-prerequisite-bindings-v1",
+  "files": {
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\parallel12_v1_20261018\\parallel_support.py": {
+      "sha256": "1c2c3cba6afd54fc138826238c7d11d5161355fd6c59801f4540fbca5d99d526",
+      "bytes": 7262
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\parallel12_v1_20261018\\analyze_prefix.py": {
+      "sha256": "55c5eceab53edd4bfe6c051409792bc6618bdadde3db89fd3fc67d50e7b04f21",
+      "bytes": 6962
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\parallel12_v1_20261018\\source_readiness.json": {
+      "sha256": "3df8e1bb1e03ac77e7b6b296369f67ee907c805e386b1eb599d95f468b771fe5",
+      "bytes": 2531
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\parallel12_v1_20261018\\static_bindings.json": {
+      "sha256": "7fe2c85a3c265d168743a10f99bd1c693285b158198ed7c9611889c8636baf8c",
+      "bytes": 8588
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\parallel12_v1_20261018\\source_checks.json": {
+      "sha256": "21df199fa390ac6a1e812540ee90b79b6c2cfaf99cf41affe67661dee100b242",
+      "bytes": 987
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p12_05e62693ac43\\execution_receipt.json": {
+      "sha256": "59cc32fffd07183b394ebe7a0259393e9fb72f39051b9d9faff42e8bd9926f0b",
+      "bytes": 622903
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p12_05e62693ac43\\actual_retained_tool_terminal.json": {
+      "sha256": "a28f362d819bb1fffeada0d46793f77dc2840ce59350b9a63cb02a13b7ab9710",
+      "bytes": 344
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p12_05e62693ac43\\parallel_prefix_assessment.json": {
+      "sha256": "474c068c9f13b19bffd8a5078a434263cc59386d9e2d67a6754bcf25b0076c6e",
+      "bytes": 511449
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\runs\\p12_05e62693ac43\\actual_pre_aero_pool.json": {
+      "sha256": "eec9e2fd2412d89c13aba94de769f1dd68ac95d1703bbfe320664d0bf37c59ff",
+      "bytes": 178
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v1\\common.py": {
+      "sha256": "4e99a01e0f29b870cd3b3ebad45e008c56f93baecd788687331c1a38c19e2cd2",
+      "bytes": 4149
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v1\\structure_component\\guarded_session.py": {
+      "sha256": "ae391b5db2ccf2255ede8daadcefa84aaf020b61379cc0ae9ac2a22d9b588029",
+      "bytes": 2398
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v1\\structure_component\\guarded_worker.py": {
+      "sha256": "23d93bb5ada450f976638458c9ccf77d9bc24f5197b2efde001c2b10490f59ee",
+      "bytes": 9251
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\sharpy_bridge.py": {
+      "sha256": "ac832046fa1b3ab7037882634627e45588d934d442973178f087b1a30e8ad049",
+      "bytes": 6129
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\sharpy_worker.py": {
+      "sha256": "6fc59c441ffc1ed9668629eefcb91a88f5e90e1711afd1eb1e2b79b96d6e8bc9",
+      "bytes": 9478
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\AGENTS.md": {
+      "sha256": "978e2a66f2801ce53f58b686115a7e934a65d23b137f7002d0ee05a860921b8a",
+      "bytes": 353
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\.cursor\\rules\\flapping-wing-physics.mdc": {
+      "sha256": "76ed33945aba5000ba800e318256fbe1a6781e792361a06e560aeaeac29f7e00",
+      "bytes": 2971
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\README.md": {
+      "sha256": "d0cf0202f5cf5471f2961cfa46f64a41c13cf5861cb789fdd7666cc56c2b248a",
+      "bytes": 717
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\run_study.py": {
+      "sha256": "76639686472fdb1be8dbe539ea0b2c90b15064b389909a17a7b6f73906d84292",
+      "bytes": 10279
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\ar_support.py": {
+      "sha256": "e0af2248e93ae277a1dffd48b61d30bb74dc159260f728022f9677b397679028",
+      "bytes": 5665
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\study.json": {
+      "sha256": "46b67c22825bb58163603a8a6aa5f94e989672bbd48de40b1112ad71864cb49c",
+      "bytes": 5709
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\coupled_backend_ar.py": {
+      "sha256": "905226888f9b69766c72f15cb4d1ae14d411a76ac537d6ffdc2629edcfbbdf91",
+      "bytes": 29331
+    }
+  },
+  "protectedSourcesEdited": false
+}

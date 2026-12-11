@@ -1,0 +1,62 @@
+INDEPENDENT REVIEW -- CLOSED TWELVE-CYCLE ELASTIC-VELOCITY CANDIDATE
+
+Recording: l_5faaf4fb26764c8d / c_878f71703d0e40c5.
+Complete: 7,680 coupled intervals, 7,681 endpoint frames, 30,721 initial/accepted native-quarter
+states; 12 flapping cycles at 25 Hz = 0.48 s of simulated time. Native and frozen analysis were
+closed with actual exit 0 before this review. There is no uncompleted cycle in this recording.
+
+Reviewed actual plots: actual_quarter_tip_full_spectra.png and final_cycle_fft_left.png,
+final_cycle_fft_right.png, final_cycle_fft_total.png, all in the recording's analysis_long folder.
+Read compact derived NPZ and the source-bound small old-baseline history.csv; no raw recording
+archives were read and no frozen analyzer was rerun. Independent normalized rFFT/N with exact
+one-sided interior-bin power doubling, original phase-zero windows and no filter/window/detrend
+reproduced the frozen scalar spectral metrics for all 42 signed load/tip channels in cycles3/12
+with maximum absolute difference 0. Independent tool execution exited0 (chunk c9da42).
+
+SUSTAINED OBSERVED IMPROVEMENT
+At cycle12, each wing's 4-8kHz RMS compared with the old coupled640 cycle12 is lower by:
+Fx98.75%, Fy99.73%, Fz95.23%, Mx98.16%, My98.60%, Mz97.36%.
+This refers to that specified frequency band, not the whole load waveform. Above500Hz aggregate
+per-wing RMS is also lower than the old final cycle, but reductions span about12.4-71.1% across
+the six channels. Opposite wings cancel totalFy/Mx/Mz near machine-scale residuals; relative
+improvement claims use physically meaningful per-wing loads, not those tiny total ratios.
+
+Within the candidate, cycle12/cycle3 actual64kHz native-quarter tip RMS above500Hz is
+Z0.4985, V0.4922, A0.3489 on both wings. Every disjoint500Hz displacement band decreases.
+The displacement4-8kHz and8-8.5kHz ratios are0.4653 and0.4712, respectively.
+At the actual8300Hz bin, left/right tip displacement changes from about17.038 to7.142nm,
+velocity from0.159811 to0.005293mm/s, acceleration from8.99345 to0.084555m/s^2.
+These are finite-window signed spectral-bin RMS values, not peak physical displacements.
+
+Mean signed pair lift over cycles10-12 is57.685306mN versus old57.685298mN.
+Unshifted signed lift-waveform RMS difference is0.032576mN. The unchanged final mean-lift
+periodicity and descriptive method-difference numerical screens pass. Those screens do not
+establish general FSI stability or temporal convergence of the new velocity contract.
+Maximum actual quarter-sampled absolute tipZ is0.162582mm. Maximum recorded endpoint beam-Z
+envelope is0.162450mm; the scopes differ. Recorded coupling iteration counts are182 intervals
+at3iterations,7,496 at4iterations and2 at5iterations.
+
+RESIDUALS AND LIMITS THAT MUST REMAIN VISIBLE
+The candidate's own3-3.5kHz closed-band per-wing loads decay by about97% fromcycle3 to12,
+but remain2.74-16.13 times the oldfinal-cycle values. Therefore the entire spectrum has not
+improved uniformly. Native-quarter2-2.5kHz velocity and acceleration bands grow1.4883 and
+1.8777 times; velocity in numerous upper16.5-32kHz partitions grows by up to about22.7%,
+including23-25kHz ratio1.1783. These trends are retained, with no invented stability threshold
+and no dismissal as noise. Some individual displacement bins can rise even though all broad
+500Hz displacement bands decline. Full-cycle rectangular spectra can mix transients and
+finite-window leakage, so this evidence alone cannot identify their physical mechanism.
+
+Old coupledbaseline actual quarter histories were not recorded: there is no honest direct
+old-vs-new structural comparison above8kHz. No replay or interpolation substitutes for that
+missing baseline. This candidate still uses an effective beam; measured PI/CFRP membrane
+mechanics, general FSI stability, new-contract time refinement and physical validation remain
+unqualified. Native potential-flow wake does not constitute viscous CFD.
+
+MANUSCRIPT-SAFE VERDICT
+The twelve-cycle controlled test completed and sustained a substantial reduction of the former
+high-frequency coupled load peak while preserving mean lift. Broad displacement/velocity/
+acceleration trends improve over cycles3-12, but residual spectral growth prevents a claim that
+all oscillations are resolved or that general FSI stability is demonstrated.
+
+Machine-readable evidence and exact input hashes: review.json (same directory).
+Native evidence and existing analysis outputs were not modified.

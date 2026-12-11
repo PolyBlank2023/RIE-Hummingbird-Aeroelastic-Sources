@@ -1,0 +1,70 @@
+CONTROLLED INITIAL-CAMBER EXPONENT STUDY — SOURCE READY, NO NATIVE RESULT
+
+Scope
+This new branch retains the actual updated PteraSoftware/SHARPy same-time,
+beam-Z, native-elastic-velocity method. Only the two prescribed initial envelope
+powers change from0.85 to explicit p. The SHARPy beam, J/Jdot/load map, native
+six signed force/moment outputs, gravity/frame inertia, finite-memory UVLM,
+Ptera movement/Gamma BDF2 kernels,20x8panels,640intervals/cycle,fouractual
+structural quarters,2-cyclewake and frozen stopping policy are unchanged.
+This is local deterministic numerical sensitivity, not material calibration,
+physical uncertainty, full-wing PI/carbon rod qualification, or settled rankings.
+
+Frozen originals are never overwritten. camber_membrane.py contains source
+copies of membrane_bulge,neutral_wing_mesh and ReferenceMembraneAdapter.solve;
+only explicit exponent plumbing changes. camber_interface.py subclasses the
+hash-bound original ElasticRigInterface and replaces its reconstruction object.
+It retains exact native beam-Z elasticity/rate/analytic-Jdot/load transfer.
+Native SHARPy continues to use original guarded_session/guarded_worker imports;
+no empirical membrane solve is substituted for its beam solution.
+
+Readiness
+13 actual source/mock/geometry tests passed, exit0,8.210s. See
+ test_terminal_receipt.json,source_readiness.json,dry_plan_actual_terminal.json.
+The0.85 envelope was compared bitwise at10201points. Across bothwings,
+8nativequartertimes,2elasticstates and2fixtureorientations, worldgeometry,
+elasticmesh/rates,J/Jdot,initialization and manufactured signedloadtransfer
+were bitwise identical. The numerical physical-advancement/trial/commit loops
+are AST-identical to the original backend. These are non-native proofs only.
+1747sourcebindings include exact frozen donor/V4/V3/elastic-rate implementation.
+
+Native launch (only root may decide admission)
+Dry plan:
+ & 'D:\RIE_runtime_20261014_235156\native_venv\Scripts\python.exe' -B 'D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\camber_p_v1_20261018\run_study.py'
+One retained command for entire conditional sequence:
+ & 'D:\RIE_runtime_20261014_235156\native_venv\Scripts\python.exe' -B 'D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\camber_p_v1_20261018\run_study.py' --launch
+Add --only-control to run only the fresh0.85control. Never invoke both at once.
+
+Sequence
+1.Fresh0.85,640x3cycles,1920intervals/1921frames/7681accepted-quarterrows.
+2.Require actualcompleted native run,worker exit0 and confirmedcontainerabsence.
+3.Compare every serialized physical numeric field in all1921acceptedframes,
+including completeper-wing forces/moments/panels/wakes,SHARPy states,
+loadtransfer,elasticmesh/rate and actualPtera motion/circulationrate inputs;
+also compare every endpoint/quarterCSV column against identicalclosed3cycle
+source-equivalent case g_11513e3f9b054440/c_1925fc0c77fe4237.
+Only allfield<=1e-12+1e-10*abs(reference) proceeds. Tolerances are inherited
+from sourceEquivalence; this0.12s derivative-control comparison does not claim
+the original0.4s-oracle minimumduration qualification.
+4.Only then fresh0.75 and0.95 sequentially. Stop on any genuine native failure,
+nonfiniteinput/output,controller40iterationexhaustion,closure or control failure.
+5.No automatic12cycleextension. Preserve all failures and complete trial evidence.
+
+Ownership/resources/storage
+Fresh locks include all original global/candidate/long ownership locks. Running
+SHARPy/coupling Docker inventory must be empty before admission and eachcase.
+No archivedPID/container is resumed or terminated. Cache/temp/logs are on D:,
+allocatedfresh under D:/RIE_elastic_velocity_v1 using original shortpathpolicy.
+Require8GiBphysical,6GiBcommit and50GiB Dfree beforeeachcase. Bound hostwall
+6h/case. Original observed3cycle cost3.274h and4.585GiB compressedraw;
+threecases about9.8h/13.8GiB, indicative only. Twelvecycle control observed16.46h
+and19.48GiB; no twelvecyclebatch is admitted here. Output retained unthinned.
+
+Analysis
+Eachclosedcase gets sensitivity_assessment.json and coupling_residuals_vs_time.csv.
+Fullphysicalfield max/RMS differences are descriptive. Cycle-signedmeanlift and
+actualquartertip Z/V/A min/max/RMS are reported separately for all3cycles.
+Threecycles are dependent deterministic startup samples; no confidence interval,
+pvalue,settledperiodicity,physicalstability,calibratedranking or Sobol claim.
+Current baseline12cycle mean/waveform screens passed but2–2.5kHz derivative
+bands grew; native nonlinear convergence lacks a positiveflag. Retain this caveat.

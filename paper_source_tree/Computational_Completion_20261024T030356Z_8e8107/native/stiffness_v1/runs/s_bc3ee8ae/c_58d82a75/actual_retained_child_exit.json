@@ -1,0 +1,26 @@
+{
+  "schema": "actual-retained-effective-stiffness-child-exit-v1",
+  "actualRetainedPopenWaitReturned": true,
+  "actualExitCode": 0,
+  "actualPopenPid": 41460,
+  "campaignToken": "stiff_resume_3abc82ee84d54f2abf2a7094a4d348c9",
+  "workerToken": "9dd3e68faea2401299bca21095e6dddc",
+  "output": "D:\\A_paper_revision_RIE\\Computational_Completion_20261024T030356Z_8e8107\\native\\stiffness_v1\\runs\\s_bc3ee8ae\\c_58d82a75",
+  "command": [
+    "D:\\RIE_runtime_20261014_235156\\native_venv\\Scripts\\python.exe",
+    "-B",
+    "D:\\A_paper_revision_RIE\\Computational_Completion_20261024T030356Z_8e8107\\native\\stiffness_v1\\run_worker.py",
+    "--campaign-owner",
+    "D:\\A_paper_revision_RIE\\Computational_Completion_20261024T030356Z_8e8107\\native\\stiffness_continuation_v1\\runs\\r_d47b4800\\campaign_owner.json",
+    "--worker-token",
+    "9dd3e68faea2401299bca21095e6dddc",
+    "--label",
+    "double",
+    "--phase",
+    "full",
+    "--output",
+    "D:\\A_paper_revision_RIE\\Computational_Completion_20261024T030356Z_8e8107\\native\\stiffness_v1\\runs\\s_bc3ee8ae\\c_58d82a75",
+    "--launch"
+  ],
+  "endedUtc": "2026-10-24T08:27:19.779770+00:00"
+}

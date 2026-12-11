@@ -1,0 +1,41 @@
+ROOT ONLY: fresh admission writer, no engine launch
+
+This new helper does not modify any used V2/V3 source or actual receipt.
+Run it only after the current retained root command has actually returned.
+It always requires the exact coarse-control actual_owner_exit.json at
+coarse_control/runs/p_6dc243ea6870, including retained exit0. It also queries
+current engines, Native/Docker/WSL state and the shared ownership lock, so a
+later SST/gamma run must close too. An absent process alone is not closure.
+An optional --closed-owner path binds a later run's genuine closed owner.
+It keeps the launch floors physical20/commit18/Dfree50GiB and all V3 gates.
+
+ONE COMMAND TO WRITE REGISTRATION ADMISSION (PowerShell):
+& 'C:\Program Files\ANSYS Inc\v261\commonfiles\CPython\3_10\winx64\Release\python\python.exe' -B 'D:\A_paper_revision_RIE\Q7_CFD_20261024\sources\mesh_recovery_admission_v1\write_root_admission.py' --write --phase registration --output 'D:\A_paper_revision_RIE\Q7_CFD_20261024\admissions\recovered_registration_root_01.json'
+
+This command writes only a new admission and prints its binding. Failure
+does not launch anything or delete a lock. Existing output paths are refused;
+choose a new suffix if a previous admission was created and has expired.
+The actual driver accepts only a <=300-second-old checkedUtc. After a delay,
+write a NEW admission rather than updating an old authorization.
+
+Root can then run the reviewed registration driver in its own retained
+command, using the fresh file; this helper never starts that command:
+& 'C:\Program Files\ANSYS Inc\v261\commonfiles\CPython\3_10\winx64\Release\python\python.exe' -B 'D:\A_paper_revision_RIE\Q7_CFD_20261024\sources\mesh_recovery_v3\register_recovered_mesh.py' --prepare --admission 'D:\A_paper_revision_RIE\Q7_CFD_20261024\admissions\recovered_registration_root_01.json'
+
+SUBSEQUENT FLUID ADMISSION, ONLY AFTER ACTUAL REGISTRATION CLOSES:
+& 'C:\Program Files\ANSYS Inc\v261\commonfiles\CPython\3_10\winx64\Release\python\python.exe' -B 'D:\A_paper_revision_RIE\Q7_CFD_20261024\sources\mesh_recovery_admission_v1\write_root_admission.py' --write --phase fluid --preparation '<actual output path>\actual_recovered_mesh_preparation_receipt.json' --output 'D:\A_paper_revision_RIE\Q7_CFD_20261024\admissions\recovered_fluid_root_01.json'
+
+Replace only the placeholder with the genuine new registration receipt.
+The full reviewed fluid consumer is called in admission-only mode: actual
+serial and16-rank closure0, new material map,64routes, complete100-step
+preview, minOrth>=.01, positive volumes, trueT0 case+data and fresh registration
+are required. No fixture or anticipated registration result is supplied.
+
+Root can then run, with its own retained command and actual exit observation:
+& 'C:\Program Files\ANSYS Inc\v261\commonfiles\CPython\3_10\winx64\Release\python\python.exe' -B 'D:\A_paper_revision_RIE\Q7_CFD_20261024\sources\mesh_recovery_v3\recovered_fluid_runner.py' --run --admission 'D:\A_paper_revision_RIE\Q7_CFD_20261024\admissions\recovered_fluid_root_01.json'
+
+Scope: at most100steps of100us with600inner iterations, unchanged residual
+threshold1e-5. Baseline step28 miss and original Prime command1/server3221225786
+remain explicit. No400-step/full-cycle/scientific pass is authorized here.
+The writer observes resources; it does not reserve them. The real reviewed
+owner repeats the admission checks and alone acquires the shared lock.

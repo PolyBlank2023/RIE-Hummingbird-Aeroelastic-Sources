@@ -1,0 +1,83 @@
+V3: completed mesh export recovery; no rerun and no rewritten V2 evidence
+
+The actual new mesh contains501813tets. Prime generation/export and actual
+pre/post raw-array carrier checks completed. The installed Client.exit()
+explicitly calls terminate_process for its launched server. The retained
+server exited3221225786; the wrapper correctly exited1. Those records and
+success:false/normalEngineClosure:false remain unchanged at their original
+paths. V2 source/readiness and refined_fluid_runner.py are also unchanged.
+
+This narrow V3 package allows the existing completed export to undergo
+independent Fluent qualification. It does not declare Prime exit0, make the
+unqualified mesh a fluid result, relax a quality/convergence threshold, or
+admit400steps/fullcycle. Raw pre/post carrier arrays are rechecked against
+the original new-material input. All mesh/SDK/source/exit evidence is bound.
+Current original process identity absence and a successful Windows TCP table
+query proving no port63415 listener are checked. A socket connect timeout or
+would-block code is inconclusive and is not used as absence. Query failures
+are rejected. No process is terminated.
+
+1. Run mesh_export_recovery.py --audit --output <NEW audit JSON>.
+   This is read-only observation plus a new audit file, with no engine launch.
+   The original Prime receipt and parent-exit witness are fixed to
+   runs/refined_prime_ebe0435229ff. The new audit has CFDAllowed:false.
+
+2. After all other engines close, register_recovered_mesh.py --prepare
+   --admission <NEW root admission JSON>. Schema:
+   authorized-q7-recovered-mesh-registration-v3
+   Required fields:
+   driverSource=V3 register_recovered_mesh.py binding;
+   sourceReadiness=unchangedV2 mesh_refine/SOURCE_READY.json binding;
+   independentSourceReview=originalV2 independent review binding;
+   recoverySourceReadiness=V3 SOURCE_READY.json binding;
+   recoveryIndependentReview=newV3 independent review binding;
+   meshExportRecoveryAudit=step1 binding;primeReceipt=genuine original receipt;
+   closedBaselineOwner/closedBaselineEnd=genuine100-step600inner control;
+   boundedDiagnosticDespiteResidualMisses:true;
+   originalPrimeNonzeroExitAcknowledged:true;
+   recoveryForIndependentFluentQualificationOnly:true;
+   rootAuthorizedMeshOnly:true,steps:100,dtS:0.0001;
+   checkedUtc within300s and actualcomputerName.
+   All bindings are path,bytes,sha256. Independent V3 review schema is
+   q7-mesh-export-recovery-source-review-v3,passed:true,engineLaunched:false,
+   sourceReadiness bound to V3 SOURCE_READY.json.
+
+   Exact reviewed V2 serial/newmaterial registration and16rank preview recipe
+   bodies are reused in a private function namespace. Admission and additional
+   owner metadata differ; no original module/SDK/model is patched. Serial and
+   16rank owners must each actually exit0. Positive volumes,minOrth>=.01,
+   exact1e-12newmaterial geometry, all64callbacks, matchedphysics, initialized
+   genuineT0 save/restore and freshpostpreview registration remain mandatory.
+   The new receipt actual_recovered_mesh_preparation_receipt.json links the
+   exact underlying actual_refined_preparation_receipt.json, both actual
+   Fluent closures, the original nonzero Prime outcome and V3 admission.
+
+3. recovered_fluid_runner.py --run --admission <NEW root admission JSON>.
+   Schema authorized-q7-recovered-mesh-fluid-diagnostic-v3. Same shared source,
+   review,baseline,acknowledgement,audit,prime,host/freshness fields asstep2;
+   driverSource is thisV3 fluid runner. rootAuthorizedFluidPilot:true,
+   steps:100,dtS:.0001,maxInnerIterations:600. Add:
+   recoveryPreparationReceipt=actualV3 step2 receipt;
+   preparationReceipt=underlyingactualV2 recipe receipt;
+   preparationOwnerExit=actual16rank step2 exit.
+   The exact original fluid admission has only2 AST deltas: declaredV3 schema
+   and replacing the self-imposed Prime-exit0 predicate with the bound export
+   recovery audit. All actual Fluent/material/motion/T0/closure conditions
+   remain. The V2 signed-load/residual/quality/callback fluid loop is unchanged.
+   The new owner repeats complete preview, restores its genuineT0, and freshly
+   registers all64routes before100fluidsteps. Actual normalFluent exit0 still
+   required. The new V3 end receipt preserves all original nonzeroPrime codes.
+
+Text-decoding compatibility discovered during V3 source tests
+Six V2 readers spell a Python codec utf8-sig, which Python does not recognize.
+The intended codec is utf-8-sig. encoding_compat.py registers only that missing
+alias; it never replaces an existing codec, changes numerical text, or edits
+the used V2 files. A bound read_original_cli.py applies the same explicit
+alias to the two original registration subprocesses. ActualBOM/CSV and child
+reader checks exercise this correction. V3 receipt/source bindings declare it.
+
+This remains a combined surface+local-volume discretization diagnostic.
+It is not an isolated wall-normal study, settled-cycle convergence, material
+identification or physical validation. Baseline step28 residual miss stays
+explicit;1e-5 is unchanged. No additional mesher run is proposed merely to
+obtain a cosmetically zero wrapper/server exit.

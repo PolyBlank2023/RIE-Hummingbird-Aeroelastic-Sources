@@ -1,0 +1,30 @@
+{
+  "schema": "actual-source-mock-geometry-test-terminal-v1",
+  "command": [
+    "D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "test_camber_sensitivity"
+  ],
+  "workingDirectory": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\camber_p_v1_20261018",
+  "actualExitCode": 0,
+  "actualToolChunkId": "12686c",
+  "actualToolWallSeconds": 9.1425976,
+  "unittestReportedSeconds": 8.21,
+  "unittestReportedTests": 13,
+  "observedResult": "OK",
+  "nativeEnginesLaunched": false,
+  "coverage": [
+    "bitwise0.85 initial envelope10201points",
+    "worldmeshes,elasticmesh/rate,J/Jdot,initialization and signedloadtransfer at8quartertimes\u00d72elasticstates\u00d72fixtureorientations",
+    "perturbationsretain boundaries and identicalelasticmap",
+    "AST-exact physicaladvancement loops",
+    "original protectedsource hashes",
+    "actual closed baseline telemetry/schema read withoutwrites",
+    "actual Docker inventory mocks reject liveSHARPy",
+    "hostpath240guard",
+    "nonfinite/rejectedunsupportedinputs"
+  ]
+}

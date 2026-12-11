@@ -1,0 +1,122 @@
+{
+  "schema": "experimental-bdf2-runtime-short-cache-4",
+  "status": "PREPARED_UNLAUNCHED_UNQUALIFIED",
+  "branchId": "bdf2-v4-short-D-cache-runtime",
+  "temporalAlgorithmBranch": "experimental-causal-bdf2-local-aero-derivatives-runtime-v3",
+  "nativeBdf2Runs": 0,
+  "CFDRuns": 0,
+  "runtimeRoot": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision",
+  "algorithmBaseV2Manifest": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v2\\branch_manifest.json",
+  "algorithmBaseV2ManifestSha256": "44ef463282f0983d91f967e0684b9e4984a8d03cac77bc88761c94e0d1f6536b",
+  "algorithmBaseV2SourceSha256": "d3b188b560405e2261f329b1388af660d8b6a21834d05a8bbf7488e96d4e0ae9",
+  "patchedPteraSha256": "aae76507a325b0b2aee7a3aa1c428e8943c8718e33331dfc200a62db4444ed64",
+  "frozenFirstOrderPteraSha256": "42365bc443b6aece174987b0354473297001639ea4b737ea2470a8fd623659db",
+  "changedCopiedDonorFiles": [
+    "experiments/ptera_mujoco/modern_external_bridge.py",
+    "experiments/ptera_mujoco/modern_external_finite_core_prescribed_transport.py",
+    "experiments/ptera_mujoco/native_bounded_transport_runtime_20261003.py",
+    "experiments/ptera_mujoco/upstream/pterasoftware/unsteady_ring_vortex_lattice_method.py"
+  ],
+  "runtimeSourceBindings": {
+    "01_sources/donor_native/snapshot_manifest.json": {
+      "sha256": "94e8bce67e46f6a1a33ae09ed05d955827a714e43450828635e0c0dc830c47e9",
+      "bytes": 1012342
+    },
+    "02_simulator/Hummingbird_Robot_Wing_Simulator_V2_Pure/hummingbird_simulator/revision_native/source_freeze.json": {
+      "sha256": "abe3245be180e0f3362de9d327fc07ba0d4a3489727f36e067bec86e1eb34797",
+      "bytes": 1793
+    },
+    "02_simulator/Hummingbird_Robot_Wing_Simulator_V2_Pure/hummingbird_simulator/revision_native/__init__.py": {
+      "sha256": "03959255de8298638a6e1efe81429595ac0d0df6533db4a05da35bf5d16c7806",
+      "bytes": 85
+    },
+    "02_simulator/Hummingbird_Robot_Wing_Simulator_V2_Pure/hummingbird_simulator/revision_native/configuration.py": {
+      "sha256": "5ba93af3d7056f97814a2e416c4d5031e05abab62d13295fae0347a2a73cf30d",
+      "bytes": 8011
+    },
+    "02_simulator/Hummingbird_Robot_Wing_Simulator_V2_Pure/hummingbird_simulator/revision_native/fixed_kinematics.py": {
+      "sha256": "b082f32b549b61fd3ed3e156227b96cdeeeafbeb4163fe40f84ab8c49bbbb627",
+      "bytes": 4225
+    },
+    "02_simulator/Hummingbird_Robot_Wing_Simulator_V2_Pure/hummingbird_simulator/revision_native/backend.py": {
+      "sha256": "d001ebaf5c3791dc12a90551be1aaba1c0b3d61d953ebfc184af7d89f77a86f6",
+      "bytes": 24861
+    },
+    "02_simulator/Hummingbird_Robot_Wing_Simulator_V2_Pure/hummingbird_simulator/revision_native/compare_runs.py": {
+      "sha256": "0737fe980e616548371465c9ef10bf8e0927f0ac32c2f9d73dbcbbf98b0b3ab8",
+      "bytes": 5016
+    },
+    "02_simulator/Hummingbird_Robot_Wing_Simulator_V2_Pure/hummingbird_simulator/revision_native/runtime_provenance.py": {
+      "sha256": "e1b1ed065fa15cae7cc3b7a216ed56da0f9309845c883e5618fec246dccbec05",
+      "bytes": 3270
+    },
+    "02_simulator/Hummingbird_Robot_Wing_Simulator_V2_Pure/hummingbird_simulator/revision_native/runtime_paths.py": {
+      "sha256": "91cc33f2900be300a33aebab45f8502c11fbf55cf9f9a0e0e6b6721a02159354",
+      "bytes": 6354
+    },
+    "scripts/run_bdf2_case.py": {
+      "sha256": "5c635b59447a767a43d046f8c473f19cd003caefc379c45654095fb018fb6a35",
+      "bytes": 11038
+    },
+    "tests/test_bdf2_runtime_preparation.py": {
+      "sha256": "230b25c62a318e47d220802bafaeca32333ed97d88c1d7c75e1ac8a0326ba2d3",
+      "bytes": 21011
+    },
+    "03_cases/verification_criteria_frozen.json": {
+      "sha256": "94c8aceab41d70e130987e60e82316dba42ae5c33ddec4989774940fddb92360",
+      "bytes": 1891
+    },
+    "03_cases/native_inputs/S6_C1_baseline/case.dat": {
+      "sha256": "1c3061a5e8af5b5b2870df45a302514a014d46e6c81a798452703f09fb56700a",
+      "bytes": 12924
+    }
+  },
+  "frozenBaseBindings": {
+    "D:\\A_paper_revision_RIE\\RINENG_Revision_Model_Results_20261014_235156\\01_sources\\donor_native\\snapshot_manifest.json": {
+      "sha256": "9d8d56d10ef8eb9a1cbcb06c46b070d3637b1a8d56761cf3bc5d27c368a3b081"
+    },
+    "D:\\A_paper_revision_RIE\\RINENG_Revision_Model_Results_20261014_235156\\02_simulator\\Hummingbird_Robot_Wing_Simulator_V2_Pure\\hummingbird_simulator\\revision_native\\backend.py": {
+      "sha256": "65f453857a3c7937963616b83431dd26f56d65cd3c631eecddd9e1258132d811"
+    },
+    "D:\\A_paper_revision_RIE\\RINENG_Revision_Model_Results_20261014_235156\\02_simulator\\Hummingbird_Robot_Wing_Simulator_V2_Pure\\hummingbird_simulator\\revision_native\\configuration.py": {
+      "sha256": "7c6af457f9d7e5bb863a87c6bfe0b02cd1e367bc90f17ff64084b696ce8ed9ee"
+    },
+    "D:\\A_paper_revision_RIE\\RINENG_Revision_Model_Results_20261014_235156\\02_simulator\\Hummingbird_Robot_Wing_Simulator_V2_Pure\\hummingbird_simulator\\revision_native\\fixed_kinematics.py": {
+      "sha256": "b082f32b549b61fd3ed3e156227b96cdeeeafbeb4163fe40f84ab8c49bbbb627"
+    },
+    "D:\\A_paper_revision_RIE\\RINENG_Revision_Model_Results_20261014_235156\\03_cases\\verification_criteria_frozen.json": {
+      "sha256": "94c8aceab41d70e130987e60e82316dba42ae5c33ddec4989774940fddb92360"
+    }
+  },
+  "sourceAuthority": "Private copied Ptera native dimensional assembly; no substitute loads, force correction, fallback or sign edits",
+  "stencils": {
+    "movement": "negative causal BDF2 at collocation plus right/front/left/back leg centers from accepted n/n-1/n-2; zero n0, backward n1",
+    "gamma": "causal BDF2 numerator only in native unsteady term from n2; original difference n0/n1",
+    "wake": "Gamma(n-1) trailing-wake cancellation unchanged; Gamma shift remains after native wake shedding",
+    "coupling": "four real held-load SHARPy quarters unchanged; no full-FSI second-order claim"
+  },
+  "stateRetention": "Two small accepted point sets retained independently of unchanged guarded native histories; telemetry copies of current actual returned derivatives and native local force/moment arrays",
+  "recording": "Actual native step/dt, derivative returns, Gamma numerator, cache clock and all five native force/moment arrays recorded before successor geometry; no callback recomputation",
+  "actualImports": "Fresh backend records every loaded file origin/hash and rejects controlled native modules outside private tree; pinned-image SHARPy initialization records module origin",
+  "qualificationRequired": [
+    "fresh BDF2 startup/cache/force/wake prefix with actual recording",
+    "own eager/bounded full raw identity at matched declared inputs and source family, excluding only declared wall clocks and storage ownership metadata",
+    "own BDF2 time/mesh/beam/wake resolution family under unchanged frozen criteria",
+    "separate growth and boundedness assessment; stable cycle means alone insufficient"
+  ],
+  "notEstablished": [
+    "native BDF2 execution",
+    "native eager/bounded equivalence",
+    "tracking or flight",
+    "full coupled second-order convergence",
+    "physical PI/CFRP shell validation",
+    "fix of growing high-frequency response"
+  ],
+  "originalSourcesModified": false,
+  "realCopiesNoHardlinksOrJunctions": true,
+  "cachePolicy": "source-bound, never-reused short per-run D:/RIE_bdf2_v4_runtime lease",
+  "cacheAdmissionReceiptSha256": "0e7a2d4f421d1d23f774b6ea6ec43ecbf8d48a901cf7b62ceb618057f644b81e",
+  "preservedV3FailureBindingsSha256": "c6f5bfa7a8de3f7af4b9708f9f2caadb57a5fc31fbeffd59c1e1eb484a083427",
+  "v3MathematicalSourceSha256": "aae76507a325b0b2aee7a3aa1c428e8943c8718e33331dfc200a62db4444ed64",
+  "branchFingerprint": "93959c33d23a3e1f3216bc4799cdab01993ecf24af851abeebdd978697b258ac"
+}

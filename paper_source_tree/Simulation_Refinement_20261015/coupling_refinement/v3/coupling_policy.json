@@ -1,0 +1,22 @@
+{
+  "schema": "prospective-same-time-coupling-policy-1",
+  "status": "EXPERIMENTAL_UNEXECUTED_UNQUALIFIED",
+  "intervalLoads": "Four structural quarters, Q_j=(1-j/4)*Q_accepted_start+(j/4)*Q_endpoint_guess in the same work-conjugate material beam-Z coordinates.",
+  "maximumIterationsPerInterval": 40,
+  "generalizedLoadAbsoluteToleranceN": 1e-9,
+  "generalizedLoadRelativeTolerance": 1e-6,
+  "interfaceGeometryAbsoluteToleranceM": 1e-9,
+  "interfaceGeometryRelativeTolerance": 1e-6,
+  "geometryRelativeScale": "full wing coordinates relative to fixed reference CG; absolute differences unchanged; relative criterion invariant to common world translation",
+  "convergenceRequirement": "Both componentwise generalized-load residual and actual mesh change from preceding trial pass. First trial cannot satisfy the mesh-change condition.",
+  "guessRelaxation": "Vector Aitken on generalized Z load residuals only; relaxation affects the next trial guess, never accepted native aerodynamic loads.",
+  "initialRelaxation": 0.2,
+  "minimumRelaxation": 0.01,
+  "maximumRelaxation": 1.0,
+  "onFailure": "End run and preserve unaccepted interval, all native diagnostics, requests and residuals. No state snapping, clipping, reuse of invalidated worker or threshold change.",
+  "structuralObservation": "Finite state and no synchronous native failure diagnostic observed. Current prescribed-step API has no positive convergence boolean.",
+  "existingResearchScreens": "Unchanged frozen 2% mean, 5% waveform, separate 0.0001 N absolute floors. A passed mean/waveform screen does not establish bounded high-frequency response.",
+  "physicsParametersChanged": false,
+  "fullCoupledSecondOrderEstablished": false,
+  "physicalPI_CFRPWingQualified": false
+}

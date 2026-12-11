@@ -1,0 +1,71 @@
+{
+  "schema": "source-only-one-parent-two-prefix-readiness-v1",
+  "sourceMockChecksPassed": true,
+  "sourceMockChecks": 26,
+  "nativeExecuted": false,
+  "kernelImported": false,
+  "sourceBindings": {
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\owner_support.py": {
+      "sha256": "d511ebc3345cf5e69e485ca67d000aa9316c86745a98aab2937de6dd07d3f777",
+      "bytes": 10792
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\run_pair.py": {
+      "sha256": "bbdbeeb52f8209e9cf058ff564933f6f02e12481247cb9c768b80882e3ca58ee",
+      "bytes": 13106
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\analyze_pair.py": {
+      "sha256": "6b0da7697219021b0937f5146e857c1f209937c5791ab64569e84a5b70a6e070",
+      "bytes": 6885
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\source_checks.py": {
+      "sha256": "1dd0217f28b0773df5c2ad3228449fe1c2a8deada68c2f8bd942f818fe8e4bc4",
+      "bytes": 10547
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\prepare_readiness.py": {
+      "sha256": "0f451c24ffcac57083a656ba7d76d0998a06df75cd2cc5fc50593f46e45de3f8",
+      "bytes": 3764
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\README.md": {
+      "sha256": "7f4ee9ed567c1440b14d3e5a2b319398883acd2322a5dd98b0e56c58f10326da",
+      "bytes": 5707
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\source_checks.json": {
+      "sha256": "64aef0cde74642bb67c12885d2fb428643ed91510c68b8e654fb09f66b6ad432",
+      "bytes": 242
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\source_checks_actual_terminal.json": {
+      "sha256": "1cdb11d2a83d306c93f68626c9dbff5dc1d362787bb8859979f44411452889f8",
+      "bytes": 180
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\static_bindings.json": {
+      "sha256": "5c419ceb0818c4cc02d349d6df5ff2ca51a73c8ecf4bcaa42806d922b8607408",
+      "bytes": 5474
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\concurrency_report.json": {
+      "sha256": "8b196acb8b356ff2bcdb2d9a01f92abaedc39b3447a9fdfe4be07f82bac8887e",
+      "bytes": 2185
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\provenance_before_root_peer_correction\\preserved_manifest.json": {
+      "sha256": "eb2e325ab4e46c5059821d8415bfda27099946e776232bafcdc5606df1477a8a",
+      "bytes": 2020
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\two_prefix_v1_20261018\\provenance_before_engine_parent_guard_correction\\preserved_manifest.json": {
+      "sha256": "6db9c30f6d6a0775aa3a15b6686143940f65f4fec4fac514df1752448c8324fd",
+      "bytes": 1138
+    }
+  },
+  "scientificBackendPolicyCriteriaChanged": false,
+  "parentGlobalOwnershipDelegation": "Fresh parent owns original global locks; only two explicitly token/lineage/cache/output-allowlisted fresh child processes pass pre-engine barrier",
+  "parentToolTerminalRequiredBeforeAnalysis": true,
+  "childTerminalProvenance": "Actual retained subprocess.Popen.wait, not unified-tool terminals",
+  "prospectiveParentLiveDGuard": "Observe every wait iteration, nominal0.5s+read; failbelow16GiB; post-write observation, not hardpreallocation/before-every-write",
+  "backendCallOverlapRequired": true,
+  "simultaneousSharpySolveEstablished": false,
+  "rootPeerCorrections": "Closure-reader error cannot skip retained process cleanup; Cortex inventory; actualEV lacks own liveDguard; backend-call overlap scope",
+  "maximumConcurrentNumbaKernelWorkers": 18,
+  "separateSharpyContainers": 2,
+  "fullThreeCycleEquivalenceEstablished": false,
+  "ARProductionAdmissionEstablished": false,
+  "fullStudyThroughputEstablished": false,
+  "automaticFollowingStage": false
+}

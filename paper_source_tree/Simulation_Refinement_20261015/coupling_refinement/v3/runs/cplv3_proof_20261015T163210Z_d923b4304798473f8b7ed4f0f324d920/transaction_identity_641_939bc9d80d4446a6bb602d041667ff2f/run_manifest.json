@@ -1,0 +1,598 @@
+{
+  "schema": "rineng-native-monotonic-endpoint-probe-v2-1",
+  "startedUtc": "2026-10-15T16:32:10.384635+00:00",
+  "status": "completed",
+  "referenceOutput": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v1\\runs\\components_20261015T153353Z_1ccd8baafd604af2b1fb26239843c152\\aero_only_320",
+  "finalEndpointRequested": 641,
+  "requestedAcceptedFrames": 642,
+  "nativeEquivalenceEstablished": false,
+  "nativeFSIStabilityEstablished": false,
+  "physicalValidationEstablished": false,
+  "structuralEngineLaunched": false,
+  "callerOwnsResourceAdmissionAndSerialization": true,
+  "sources": {
+    "transactional_aero.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\transactional_aero\\transactional_aero.py",
+      "sha256": "23ed33b329008299d254d7ce14b0eea10c5e5d06558f983615e4433ad94a04fd"
+    },
+    "run_native_probe.py": {
+      "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\transactional_aero\\run_native_probe.py",
+      "sha256": "871b8c319df3044d1153145c5d22bbf2337f8e888ad9c40666b45545ff4b5632"
+    }
+  },
+  "runtimePaths": {
+    "NUMBA_CACHE_DIR": "D:\\RIE_cpl_v3\\run_bcf110f79dd3\\numba",
+    "TEMP": "D:\\RIE_cpl_v3\\run_bcf110f79dd3\\temp",
+    "TMP": "D:\\RIE_cpl_v3\\run_bcf110f79dd3\\temp"
+  },
+  "referenceBindings": {
+    "manifestSha256": "93de6babd36c72caec6f9b6ecaba0c10a05cb9c7cc021701a363906b340241c2",
+    "archiveSha256": "ad631fd1a2de1eb148de2caf3c5ad2c0b489def5f0947c444f8bafafbb85e729",
+    "archiveBytes": 364065583,
+    "driveMetadataSha256": "ba75d6fa30ca6693e169a66ff443065691b67a509432f0fa4ba0cb47ee633b51",
+    "exactSourceMeshesReplayed": true,
+    "nativeClockAndPhaseReconstructed": false
+  },
+  "resolvedConfig": {
+    "schema": "rineng-experimental-bdf2-native-v4-short-cache",
+    "case_dat": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\03_cases\\native_inputs\\S6_C1_baseline\\case.dat",
+    "frequency_hz": 25.0,
+    "flap_amplitude_deg": 55.0,
+    "twist_amplitude_deg": 24.0,
+    "twist_phase_deg": 90.0,
+    "membrane_flexibility": 0.35,
+    "stiffness_scale": 4.285714285714286,
+    "effective_beam_thickness_m": 0.001,
+    "user_film_material": "polyimide",
+    "user_film_thickness_m": 2.5e-05,
+    "native_dt_s": 0.001,
+    "steps_per_cycle": 320,
+    "duration_s": 0.4,
+    "cycle_count": 12,
+    "span_panels": 20,
+    "chord_panels": 8,
+    "beam_elements": 10,
+    "structural_substeps": 4,
+    "wake_horizon_s": 0.064,
+    "wake_periods": 2,
+    "wake_marker_velocity_world_mps": [
+      0.0,
+      0.0,
+      -2.0
+    ],
+    "physical_ambient_world_mps": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "quaternion_body_to_world": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "rig_origin_to_reference_body_m": [
+      0,
+      0,
+      0
+    ],
+    "position_world_m": [
+      0,
+      0,
+      0.2
+    ],
+    "shared_root_x_mm": 0,
+    "shared_root_y_mm": 0,
+    "rig_mount_height_m": 0.025,
+    "gravity_mps2": 9.80665,
+    "method_branch": "experimental_bdf2_native_pair_all_ring_influences_v3",
+    "geometry_branch": "prescribed_rigid_comparison",
+    "storage_branch": "bounded_adjacent_native",
+    "implementation_branch": "fixed_port",
+    "diagnostics_stride": 20,
+    "wake_output_stride": 1,
+    "wall_budget_s": 3600.0,
+    "resolved_native_dt_s": 0.000125,
+    "resolved_structural_dt_s": 3.125e-05,
+    "resolved_duration_s": 0.48,
+    "num_intervals": 3840,
+    "num_frames": 3841,
+    "max_wake_rows": 640,
+    "resolved_wake_horizon_s": 0.08,
+    "structural_model": "empirical-effective-uniform-beam; retained Z interface",
+    "film_hardware_facts_consumed_by_constitutive_law": false,
+    "saved_rods_consumed_by_constitutive_law": false,
+    "vehicle_fixed": true,
+    "free_body_integration": false,
+    "controller_enabled": false,
+    "potential_flow_with_imposed_marker_transport": true,
+    "temporal_algorithm_branch": "experimental-causal-bdf2-local-aero-derivatives-runtime-v3",
+    "temporal_startup": "native zero movement at n0; backward first-order movement at n1; Gamma first-order at n0/n1",
+    "full_coupled_second_order_qualified": false,
+    "runtime_implementation_branch": "short-D-fresh-per-run-cache-v4"
+  },
+  "nativeSourceBinding": {
+    "donorRoot": "D:/A_paper_revision_RIE/Simulation_Refinement_20261015/experimental_bdf2/v4/runtime_revision/01_sources/donor_native",
+    "snapshotManifestSha256": "94e8bce67e46f6a1a33ae09ed05d955827a714e43450828635e0c0dc830c47e9",
+    "storageAdapterSha256": "d5fe705aa4b857be5a0fd6d7552177eaf4d78757c868b97a31c87bc5c9680deb",
+    "nativeNumericalMethodsInherited": {
+      "_operating_point_at": true,
+      "_populate_next_airplanes_wake_vortex_points": true,
+      "_populate_next_airplanes_wake": true,
+      "_collapse_geometry": true,
+      "_check_bound_cores": true,
+      "_calculate_wing_wing_influences": true,
+      "_calculate_loads": true,
+      "_calculate_induced_velocity": true,
+      "_calculate_wake_grid_induced_velocities": true,
+      "_calculate_vortex_strengths": true,
+      "_get_steady_problem_at": true,
+      "_update_next_step_hook": true,
+      "_finalize_loads": true,
+      "run": true,
+      "_evaluate_step_aerodynamics": true,
+      "initialize_step_geometry": true,
+      "_reinitialize_step_arrays_hook": true,
+      "_initialize_panel_vortices": true,
+      "_collapse_geometry_katz_data": true,
+      "_currentOmegasRad_GP1__E": true,
+      "_convectionOmegasRad_GP1__E": true,
+      "_apply_body_rate": true,
+      "_calculate_freestream_wing_influences": true,
+      "_calculate_wake_wing_influences": true,
+      "calculate_solution_velocity": true,
+      "_calculate_loads_joukowski": true,
+      "_process_panel_loads_hook": true,
+      "_calculate_loads_katz": true,
+      "_calculate_chordwise_vorticity_densities": true,
+      "_calculate_spanwise_vorticity_densities": true,
+      "_calculate_chordwise_induced_velocity": true,
+      "_calculate_wake_induced_velocity": true,
+      "_calculate_local_flow_directions": true,
+      "_calculate_chordwise_vorticity_differences": true,
+      "_populate_next_airplanes_wake_vortices": true,
+      "_bdf2_previous_movement_points": true,
+      "_capture_bdf2_current_points": true,
+      "_bdf2_gamma_difference": true,
+      "_bdf2_diagnostic_step": true,
+      "_record_bdf2_movement_return": true,
+      "_record_bdf2_gamma_return": true,
+      "_capture_bdf2_native_force_parts": true,
+      "experimental_native_force_diagnostics": true,
+      "experimental_temporal_diagnostics": true,
+      "_calculate_current_movement_velocities": true,
+      "_initialize_panel_vortices_at": true
+    },
+    "provenance": {
+      "source": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware",
+      "sha256": {
+        "unsteady_ring_vortex_lattice_method.py": "aae76507a325b0b2aee7a3aa1c428e8943c8718e33331dfc200a62db4444ed64",
+        "_core.py": "4c47c64db97c4f78f6eefd4ee09ebd980b3dd1abdf52397c1afcc522dfc253d2",
+        "_panel.py": "2b24dbf042f6b3336db88db1c0dde804495a954c86c39338c3fd0f9674432731",
+        "_functions.py": "1154ff2a1e5bbd9c83848ab436d8f7f37f0f1b35325e3574372914b259bcedf3"
+      },
+      "v5IntegrationSha256": {
+        "frames.py": "46f924a515cd72c508b4445957273e1afd79226af0c407c3e53073a7c986b914",
+        "scientific_contract.py": "8a59c9d25afb1c35979f96f44920fb61970183634a6d6df8513d2c16300adf03"
+      },
+      "pythonVersion": "3.13.7",
+      "numpyVersion": "2.3.2",
+      "adapterSha256": "66f48d91bf85c00acc95c1d9ce9fa3e816ef59a0cdca8a2599410f4003c63ead",
+      "upstreamCommit": "9a186a1247fa46d8158a0faf6ceebe647a712c6b",
+      "packageVersion": "5.1.0",
+      "integration": "Private BDF2 v3 external-mesh source; native force assembly retained; fixed vehicle, no MuJoCo integration",
+      "upstreamUnmodified": false,
+      "upstreamBaseCommit": "9a186a1247fa46d8158a0faf6ceebe647a712c6b",
+      "temporalAlgorithmBranch": "experimental-causal-bdf2-local-aero-derivatives-runtime-v3",
+      "missionQualified": false,
+      "persistentWithinRun": true,
+      "serializedRestart": false,
+      "ambientVelocity": "explicit inertial vector, including exactly zero",
+      "coefficientPolicy": "positive bookkeeping reference only; no normalized coefficients exported",
+      "recordingAdapter": "Explicit streaming diagnostics variant",
+      "streamingAdapterSha256": "2ab07f7a91cdf38d350cfab2e2592c09365d29a8a82283722c337001e9410de6",
+      "recordingPhysicsPolicy": "New declared finite-core and imposed marker-transport model; native interacting Gamma and signed dimensional loads, no force adjustment.",
+      "objectiveAdapterSha256": "1fd25c68ab0715f8922148c1bb7dec8d9b496471e6f4121136262dd85b55cfdd",
+      "vortexCoreReferencePolicy": "fixed-material-planform-area-over-span-1",
+      "vortexCoreReferenceDescription": "Explicit fixed nominal material reference chord per wing; unchanged upstream r_c0=0.03*c_ref.",
+      "physicsRevision": "Untuned constant inertial marker transport assumption, separate from ambient BC and all frozen free-wake results.",
+      "referenceChordMustComeFrom": "Reference planform area divided by undeformed material span; no world projection, deformed surface area or hover-target fitting.",
+      "allBoundFiniteCoreAdapterSha256": "05a71cac1b7ca3bd5ad8fb71ef321897d6a1f8dee5f63ef2fc68746d3d66d7b7",
+      "boundCorePolicy": "all-bound-legs-fixed-3pct-material-chord-native-fields-1",
+      "boundCoreFraction": 0.03,
+      "allFourBoundLegs": true,
+      "nativeInfluenceAndLoadCoreAllocationChanged": true,
+      "frozenUpstreamBoundCoreAllocationPreserved": false,
+      "boundCoreScope": "All four bound legs in native influence and load fields; no induced field is evaluated for marker transport.",
+      "engineeringRegularizationAssumption": true,
+      "coreFractionTunedToLift": false,
+      "nativeWakeCoreAgeSheddingOrTruncationChanged": false,
+      "externalCirculationOrForceCorrection": false,
+      "nativeInfluenceCache": "No unsteady influence cache: matrix rebuilt every native step after finite-core collapse hook.",
+      "wakeConvectionPolicy": "constant-inertial-marker-transport-finite-material-core-1",
+      "diagnosticOnly": true,
+      "stableHoverClaim": false,
+      "prescribedTransportAdapterSha256": "f907fa2088f70046449ec13924467201c4fe8a924989bf905b0fb56ba18398dd",
+      "selfInducedMarkerConvection": false,
+      "explicitCallerSuppliedConstantInertialMarkerVelocity": true,
+      "untunedTransportSensitivityAssumption": true,
+      "physicalAmbientBoundaryConditionChanged": false,
+      "nativeLoadCalculationChangedByTransportProxy": false,
+      "transportProxyScope": "Only native wake-point convection; physical OperatingPoint and current ambient never replaced.",
+      "constantTransportIntegrator": "Exact constant-vector displacement over dt, using unchanged native point addition.",
+      "calibratedDownwash": false,
+      "weightBalanceAssumption": false,
+      "environmentalWindAssumption": false,
+      "unchangedUpstreamNumericalDerivatives": false,
+      "actualNativeDerivativeAndForcePartRecording": true,
+      "fullCoupledSecondOrderQualified": false,
+      "nativeResponseQualified": false,
+      "nativeStoragePolicy": "three-adjacent-native-states-explicit-bdf2-point-cache-v3",
+      "storageAdapterSha256": "d5fe705aa4b857be5a0fd6d7552177eaf4d78757c868b97a31c87bc5c9680deb",
+      "physicalWakeRowsUnchanged": "explicit caller retained-row count; storage does not change it",
+      "nativeHistorySlots": 3,
+      "historicalArrayAllocationLazy": true,
+      "nativeGeometryHistoryBounded": true,
+      "nativeSmallPerHorizonProgressMetadataRetained": true,
+      "nativeEquivalenceEstablished": false,
+      "longRunResourceAdmission": false,
+      "unchangedFrozenFirstOrderDerivatives": false,
+      "storageScope": "Ownership/allocation relative to declared BDF2 v3 source; explicit two-state point cache; fresh eager/bounded equivalence required."
+    }
+  },
+  "endedUtc": "2026-10-15T16:38:21.200203+00:00",
+  "elapsedWallS": 370.81558799999766,
+  "failure": null,
+  "exactAcceptedReferenceFrames": 642,
+  "repeatedTrialChecks": [
+    {
+      "endpoint": 1,
+      "passed": true,
+      "exactActualNativeOutputDigest": "d855f33886309ca6f8c303ede86e6ddb05331e3aacf2cc3c424978ae307ac8fa",
+      "acceptedSourceDigestBefore": "5533769189bb06121664bcd51c52ba3b8a147ed8909f8b7f24ed70a95905a8dd",
+      "acceptedSourceDigestAfter": "5533769189bb06121664bcd51c52ba3b8a147ed8909f8b7f24ed70a95905a8dd",
+      "nativeResponseChangedForB": true,
+      "perturbation": "right tip trailing-edge world Z +1 micrometre; both roots and left wing unchanged",
+      "nativeWakeCoordinatesGammaCoresAgesCompared": true,
+      "authoritativeNativeClock": 1
+    },
+    {
+      "endpoint": 2,
+      "passed": true,
+      "exactActualNativeOutputDigest": "11595a63c1e0ba17a919f8124cdf784042dd0b4fe83ec16600137c087c1c61fc",
+      "acceptedSourceDigestBefore": "caa4d5363ce590726731208a17cb2d2359b6bef117cce39e63446a6fe34c198c",
+      "acceptedSourceDigestAfter": "caa4d5363ce590726731208a17cb2d2359b6bef117cce39e63446a6fe34c198c",
+      "nativeResponseChangedForB": true,
+      "perturbation": "right tip trailing-edge world Z +1 micrometre; both roots and left wing unchanged",
+      "nativeWakeCoordinatesGammaCoresAgesCompared": true,
+      "authoritativeNativeClock": 2
+    },
+    {
+      "endpoint": 3,
+      "passed": true,
+      "exactActualNativeOutputDigest": "c94c948e6d6f9cbcc21f240bf3f8eab3baae6f3e7c31f9264442126325057f62",
+      "acceptedSourceDigestBefore": "3b820648ba5e077e738fe148b9dd838582c86a373618fa2a91cc0cde07e24c0d",
+      "acceptedSourceDigestAfter": "3b820648ba5e077e738fe148b9dd838582c86a373618fa2a91cc0cde07e24c0d",
+      "nativeResponseChangedForB": true,
+      "perturbation": "right tip trailing-edge world Z +1 micrometre; both roots and left wing unchanged",
+      "nativeWakeCoordinatesGammaCoresAgesCompared": true,
+      "authoritativeNativeClock": 3
+    },
+    {
+      "endpoint": 640,
+      "passed": true,
+      "exactActualNativeOutputDigest": "0db5f3f70ada92ba327e864ac7998b64553f2db6e5124913aee8ab0d5eb3f70c",
+      "acceptedSourceDigestBefore": "38b9d5d66ccffa90ab9a2ffcec0efbd9ab9087e3a3f79edd1bbcf3a7f30b9459",
+      "acceptedSourceDigestAfter": "38b9d5d66ccffa90ab9a2ffcec0efbd9ab9087e3a3f79edd1bbcf3a7f30b9459",
+      "nativeResponseChangedForB": true,
+      "perturbation": "right tip trailing-edge world Z +1 micrometre; both roots and left wing unchanged",
+      "nativeWakeCoordinatesGammaCoresAgesCompared": true,
+      "authoritativeNativeClock": 640
+    },
+    {
+      "endpoint": 641,
+      "passed": true,
+      "exactActualNativeOutputDigest": "ee0523bd26de13ca24cab8ffe1e72061ed11931013027520b61cf00b787fe85b",
+      "acceptedSourceDigestBefore": "68d3ca111b8c4a347097987fca281e4ce600d032c2b3033c9961547e9c87b0d2",
+      "acceptedSourceDigestAfter": "68d3ca111b8c4a347097987fca281e4ce600d032c2b3033c9961547e9c87b0d2",
+      "nativeResponseChangedForB": true,
+      "perturbation": "right tip trailing-edge world Z +1 micrometre; both roots and left wing unchanged",
+      "nativeWakeCoordinatesGammaCoresAgesCompared": true,
+      "authoritativeNativeClock": 641
+    }
+  ],
+  "nativeEquivalenceEstablishedForThisPrefix": true,
+  "transactionDiagnostics": {
+    "schema": "rineng-monotonic-endpoint-aero-transaction-v2-1",
+    "state": "accepted",
+    "acceptedStep": 641,
+    "authoritativeNativeStep": 641,
+    "acceptedPointCaptureCount": 642,
+    "acceptedGammaShiftCount": 642,
+    "pendingTrialCount": 3,
+    "problemHistory": {
+      "visiblePrefixFrames": 642,
+      "acceptedPrefixFrames": 642,
+      "pendingStep": null,
+      "retainedSteps": [
+        639,
+        640,
+        641
+      ],
+      "maximumRetainedSteps": 3,
+      "aborted": false
+    },
+    "meshHistory": {
+      "visiblePrefixFrames": 642,
+      "acceptedPrefixFrames": 642,
+      "pendingStep": null,
+      "retainedSteps": [
+        639,
+        640,
+        641
+      ],
+      "maximumRetainedSteps": 3,
+      "aborted": false
+    },
+    "nativeStorage": {
+      "policy": "three-adjacent-native-states-explicit-bdf2-point-cache-v3",
+      "currentNativeStep": 641,
+      "physicalWakeRowsUnchanged": 640,
+      "problemHistory": {
+        "visiblePrefixFrames": 642,
+        "acceptedPrefixFrames": 642,
+        "pendingStep": null,
+        "retainedSteps": [
+          639,
+          640,
+          641
+        ],
+        "maximumRetainedSteps": 3,
+        "aborted": false
+      },
+      "initializedNativeSteps": [],
+      "arrayHistories": {
+        "_listStackBrbrvp_GP1_CgP1": {
+          "retainedSteps": [
+            640,
+            641
+          ],
+          "maximumRetainedSteps": 2,
+          "totalAllocations": 642,
+          "retainedArrayBytes": 15360
+        },
+        "_listStackFrbrvp_GP1_CgP1": {
+          "retainedSteps": [
+            640,
+            641
+          ],
+          "maximumRetainedSteps": 2,
+          "totalAllocations": 642,
+          "retainedArrayBytes": 15360
+        },
+        "_listStackFlbrvp_GP1_CgP1": {
+          "retainedSteps": [
+            640,
+            641
+          ],
+          "maximumRetainedSteps": 2,
+          "totalAllocations": 642,
+          "retainedArrayBytes": 15360
+        },
+        "_listStackBlbrvp_GP1_CgP1": {
+          "retainedSteps": [
+            640,
+            641
+          ],
+          "maximumRetainedSteps": 2,
+          "totalAllocations": 642,
+          "retainedArrayBytes": 15360
+        },
+        "_list_wake_vortex_strengths": {
+          "retainedSteps": [
+            640,
+            641
+          ],
+          "maximumRetainedSteps": 2,
+          "totalAllocations": 642,
+          "retainedArrayBytes": 409600
+        },
+        "_list_wake_r_c0s": {
+          "retainedSteps": [
+            640,
+            641
+          ],
+          "maximumRetainedSteps": 2,
+          "totalAllocations": 642,
+          "retainedArrayBytes": 409600
+        },
+        "listStackBrwrvp_GP1_CgP1": {
+          "retainedSteps": [
+            640,
+            641
+          ],
+          "maximumRetainedSteps": 2,
+          "totalAllocations": 642,
+          "retainedArrayBytes": 1228800
+        },
+        "listStackFrwrvp_GP1_CgP1": {
+          "retainedSteps": [
+            640,
+            641
+          ],
+          "maximumRetainedSteps": 2,
+          "totalAllocations": 642,
+          "retainedArrayBytes": 1228800
+        },
+        "listStackFlwrvp_GP1_CgP1": {
+          "retainedSteps": [
+            640,
+            641
+          ],
+          "maximumRetainedSteps": 2,
+          "totalAllocations": 642,
+          "retainedArrayBytes": 1228800
+        },
+        "listStackBlwrvp_GP1_CgP1": {
+          "retainedSteps": [
+            640,
+            641
+          ],
+          "maximumRetainedSteps": 2,
+          "totalAllocations": 642,
+          "retainedArrayBytes": 1228800
+        }
+      },
+      "nativeEquivalenceEstablished": false
+    },
+    "sourceBinding": {
+      "donorRoot": "D:/A_paper_revision_RIE/Simulation_Refinement_20261015/experimental_bdf2/v4/runtime_revision/01_sources/donor_native",
+      "snapshotManifestSha256": "94e8bce67e46f6a1a33ae09ed05d955827a714e43450828635e0c0dc830c47e9",
+      "storageAdapterSha256": "d5fe705aa4b857be5a0fd6d7552177eaf4d78757c868b97a31c87bc5c9680deb",
+      "nativeNumericalMethodsInherited": {
+        "_operating_point_at": true,
+        "_populate_next_airplanes_wake_vortex_points": true,
+        "_populate_next_airplanes_wake": true,
+        "_collapse_geometry": true,
+        "_check_bound_cores": true,
+        "_calculate_wing_wing_influences": true,
+        "_calculate_loads": true,
+        "_calculate_induced_velocity": true,
+        "_calculate_wake_grid_induced_velocities": true,
+        "_calculate_vortex_strengths": true,
+        "_get_steady_problem_at": true,
+        "_update_next_step_hook": true,
+        "_finalize_loads": true,
+        "run": true,
+        "_evaluate_step_aerodynamics": true,
+        "initialize_step_geometry": true,
+        "_reinitialize_step_arrays_hook": true,
+        "_initialize_panel_vortices": true,
+        "_collapse_geometry_katz_data": true,
+        "_currentOmegasRad_GP1__E": true,
+        "_convectionOmegasRad_GP1__E": true,
+        "_apply_body_rate": true,
+        "_calculate_freestream_wing_influences": true,
+        "_calculate_wake_wing_influences": true,
+        "calculate_solution_velocity": true,
+        "_calculate_loads_joukowski": true,
+        "_process_panel_loads_hook": true,
+        "_calculate_loads_katz": true,
+        "_calculate_chordwise_vorticity_densities": true,
+        "_calculate_spanwise_vorticity_densities": true,
+        "_calculate_chordwise_induced_velocity": true,
+        "_calculate_wake_induced_velocity": true,
+        "_calculate_local_flow_directions": true,
+        "_calculate_chordwise_vorticity_differences": true,
+        "_populate_next_airplanes_wake_vortices": true,
+        "_bdf2_previous_movement_points": true,
+        "_capture_bdf2_current_points": true,
+        "_bdf2_gamma_difference": true,
+        "_bdf2_diagnostic_step": true,
+        "_record_bdf2_movement_return": true,
+        "_record_bdf2_gamma_return": true,
+        "_capture_bdf2_native_force_parts": true,
+        "experimental_native_force_diagnostics": true,
+        "experimental_temporal_diagnostics": true,
+        "_calculate_current_movement_velocities": true,
+        "_initialize_panel_vortices_at": true
+      },
+      "provenance": {
+        "source": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware",
+        "sha256": {
+          "unsteady_ring_vortex_lattice_method.py": "aae76507a325b0b2aee7a3aa1c428e8943c8718e33331dfc200a62db4444ed64",
+          "_core.py": "4c47c64db97c4f78f6eefd4ee09ebd980b3dd1abdf52397c1afcc522dfc253d2",
+          "_panel.py": "2b24dbf042f6b3336db88db1c0dde804495a954c86c39338c3fd0f9674432731",
+          "_functions.py": "1154ff2a1e5bbd9c83848ab436d8f7f37f0f1b35325e3574372914b259bcedf3"
+        },
+        "v5IntegrationSha256": {
+          "frames.py": "46f924a515cd72c508b4445957273e1afd79226af0c407c3e53073a7c986b914",
+          "scientific_contract.py": "8a59c9d25afb1c35979f96f44920fb61970183634a6d6df8513d2c16300adf03"
+        },
+        "pythonVersion": "3.13.7",
+        "numpyVersion": "2.3.2",
+        "adapterSha256": "66f48d91bf85c00acc95c1d9ce9fa3e816ef59a0cdca8a2599410f4003c63ead",
+        "upstreamCommit": "9a186a1247fa46d8158a0faf6ceebe647a712c6b",
+        "packageVersion": "5.1.0",
+        "integration": "Private BDF2 v3 external-mesh source; native force assembly retained; fixed vehicle, no MuJoCo integration",
+        "upstreamUnmodified": false,
+        "upstreamBaseCommit": "9a186a1247fa46d8158a0faf6ceebe647a712c6b",
+        "temporalAlgorithmBranch": "experimental-causal-bdf2-local-aero-derivatives-runtime-v3",
+        "missionQualified": false,
+        "persistentWithinRun": true,
+        "serializedRestart": false,
+        "ambientVelocity": "explicit inertial vector, including exactly zero",
+        "coefficientPolicy": "positive bookkeeping reference only; no normalized coefficients exported",
+        "recordingAdapter": "Explicit streaming diagnostics variant",
+        "streamingAdapterSha256": "2ab07f7a91cdf38d350cfab2e2592c09365d29a8a82283722c337001e9410de6",
+        "recordingPhysicsPolicy": "New declared finite-core and imposed marker-transport model; native interacting Gamma and signed dimensional loads, no force adjustment.",
+        "objectiveAdapterSha256": "1fd25c68ab0715f8922148c1bb7dec8d9b496471e6f4121136262dd85b55cfdd",
+        "vortexCoreReferencePolicy": "fixed-material-planform-area-over-span-1",
+        "vortexCoreReferenceDescription": "Explicit fixed nominal material reference chord per wing; unchanged upstream r_c0=0.03*c_ref.",
+        "physicsRevision": "Untuned constant inertial marker transport assumption, separate from ambient BC and all frozen free-wake results.",
+        "referenceChordMustComeFrom": "Reference planform area divided by undeformed material span; no world projection, deformed surface area or hover-target fitting.",
+        "allBoundFiniteCoreAdapterSha256": "05a71cac1b7ca3bd5ad8fb71ef321897d6a1f8dee5f63ef2fc68746d3d66d7b7",
+        "boundCorePolicy": "all-bound-legs-fixed-3pct-material-chord-native-fields-1",
+        "boundCoreFraction": 0.03,
+        "allFourBoundLegs": true,
+        "nativeInfluenceAndLoadCoreAllocationChanged": true,
+        "frozenUpstreamBoundCoreAllocationPreserved": false,
+        "boundCoreScope": "All four bound legs in native influence and load fields; no induced field is evaluated for marker transport.",
+        "engineeringRegularizationAssumption": true,
+        "coreFractionTunedToLift": false,
+        "nativeWakeCoreAgeSheddingOrTruncationChanged": false,
+        "externalCirculationOrForceCorrection": false,
+        "nativeInfluenceCache": "No unsteady influence cache: matrix rebuilt every native step after finite-core collapse hook.",
+        "wakeConvectionPolicy": "constant-inertial-marker-transport-finite-material-core-1",
+        "diagnosticOnly": true,
+        "stableHoverClaim": false,
+        "prescribedTransportAdapterSha256": "f907fa2088f70046449ec13924467201c4fe8a924989bf905b0fb56ba18398dd",
+        "selfInducedMarkerConvection": false,
+        "explicitCallerSuppliedConstantInertialMarkerVelocity": true,
+        "untunedTransportSensitivityAssumption": true,
+        "physicalAmbientBoundaryConditionChanged": false,
+        "nativeLoadCalculationChangedByTransportProxy": false,
+        "transportProxyScope": "Only native wake-point convection; physical OperatingPoint and current ambient never replaced.",
+        "constantTransportIntegrator": "Exact constant-vector displacement over dt, using unchanged native point addition.",
+        "calibratedDownwash": false,
+        "weightBalanceAssumption": false,
+        "environmentalWindAssumption": false,
+        "unchangedUpstreamNumericalDerivatives": false,
+        "actualNativeDerivativeAndForcePartRecording": true,
+        "fullCoupledSecondOrderQualified": false,
+        "nativeResponseQualified": false,
+        "nativeStoragePolicy": "three-adjacent-native-states-explicit-bdf2-point-cache-v3",
+        "storageAdapterSha256": "d5fe705aa4b857be5a0fd6d7552177eaf4d78757c868b97a31c87bc5c9680deb",
+        "physicalWakeRowsUnchanged": "explicit caller retained-row count; storage does not change it",
+        "nativeHistorySlots": 3,
+        "historicalArrayAllocationLazy": true,
+        "nativeGeometryHistoryBounded": true,
+        "nativeSmallPerHorizonProgressMetadataRetained": true,
+        "nativeEquivalenceEstablished": false,
+        "longRunResourceAdmission": false,
+        "unchangedFrozenFirstOrderDerivatives": false,
+        "storageScope": "Ownership/allocation relative to declared BDF2 v3 source; explicit two-state point cache; fresh eager/bounded equivalence required."
+      }
+    },
+    "nativeEquivalenceEstablished": false,
+    "nativeFSIStabilityEstablished": false
+  },
+  "outputs": {
+    "accepted_frames.jsonl.gz": {
+      "sha256": "2dd8851c8b26874198f1709992785b3274842f40ab088f8e416795c4272ffc42",
+      "bytes": 620990485
+    },
+    "repeated_trials.jsonl.gz": {
+      "sha256": "c4f5dc4cd327e647ede1514548c6e271eccab4c57fc7b84ba4139db2267d3aa7",
+      "bytes": 12277023
+    },
+    "reference_identity_checks.json": {
+      "sha256": "0188bb7dcba6b1ad9d193e48460778f1cfcd70aa84345a99314b4bb396aa1944",
+      "bytes": 97479
+    },
+    "repeated_trial_checks.json": {
+      "sha256": "0568a24fa393127257069dadb077110d4cfffe9db98a6a329c72cd58e057fde5",
+      "bytes": 3023
+    }
+  }
+}

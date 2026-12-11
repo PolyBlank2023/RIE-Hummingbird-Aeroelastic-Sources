@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\A_paper_revision_RIE\Computational_Completion_20261024T030356Z_8e8107\fluent\run_time100_pilot.py", line 320, in <module>
+    if __name__=='__main__':raise SystemExit(main())
+  File "D:\A_paper_revision_RIE\Computational_Completion_20261024T030356Z_8e8107\fluent\run_time100_pilot.py", line 305, in main
+    assert admission.get('schema')=='authorized-bounded-Fluent-time100-pilot-v1'and admission.get('source')==bind(__file__)and admission.get('profile')==bind(PROFILE)and admission.get('fluidSteps')==100 and admission.get('ranks')==16 and admission.get('rootAuthorizedFluidPilot')is True
+AssertionError

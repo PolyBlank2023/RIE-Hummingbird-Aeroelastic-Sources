@@ -1,0 +1,152 @@
+ATT-Q7 V7 -- SOURCE ONLY, FRESH WHOLE SERIAL +16 MESH QUALIFICATION
+
+All used V2-V6, DIAGv1/v2 sources and actual results stay immutable. Original
+lost retained/owner exits remain unknown; that old attempt is incomplete. Prime
+parent1/server3221225786 remain failed. The earlier capture compiler0 is preserved
+as compiler evidence; its intentionally interrupted runtime1 is never called
+normal0. Baseline600 is the actual100-step99/100 bounded diagnostic, not strict
+scientific completion. Earlier V6 parent1 and16owner successfalse remain failed,
+while its earlier serial p_207be9b13d2e stays a genuine successful normal0 prefix.
+DIAGv1 also stays parent1/ownersuccessfalse before any recorded numeric replay.
+
+ACTUAL DIAGv2 BASIS (not a mesh/fluid result)
+The new source binds actual p_fd741c4d2b7f settings-only wrapper, actual root
+retained terminal0 witness, actual normal16owner0 and independent file-only
+assessment. Its full raw before had exactly13 recorded PISO-to-SIMPLE method/
+control differences. Exact recorded six-statement replay produced full raw after
+EXACTLY equal to the frozen profile and original strict settings read. Actual
+clock/steps/fluid/motion/init were all0. Both inventories contained seven public
+rows, exactly one fluid CELL_THREAD outer_farfield_geometry count276583, explicit
+raw active?false and is_activefalse; raw solid.get_state inactive error retained.
+V7 validates those bound actual files without creating or querying any session.
+DIAGv2 did not qualify the refined mesh, residuals, fluid accuracy or historical
+closure. It supplies procedural evidence for the new baseline adapter only.
+
+EXACT REUSE / PRIVATE CHANGE
+baseline_recovery.py builds the exact reviewed V6 build_recipe.__code__, defaults
+and closure in a copied namespace with a distinct stable V7 module-name constant.
+The resulting recipe has the EXACT complete original V2 run.__code__, defaults
+and closure, including serial then16 sequence and rank16 sys.modules[__name__]
+helper lookup. The private recipe still uses the exact reviewed V4 capture-copy
+function and existing codec compatibility launcher. It compiles no DLL now.
+
+The ONLY additional production recipe-global substitution is physical: a NEW
+private ModuleType copied from original refined_physical with capture_baseline
+overridden. All its other function objects (configure, settings_match, name_map,
+remap, closed_baseline, etc.) remain the original references. Their own globals
+remain original. No original physical/runtime/helper module is mutated. The
+original refined_runtime functions are unchanged, including initialization,
+trueT0 save/restore, full new16 registration, quality and100-preview checks.
+
+The NEW capture_baseline override:
+  - verifies exact original case/data hashes, reads them once, captures full raw
+    settings/errors/clock/defaults/frame/operating/reference/cellFluid and public
+    complete independent zone/activity evidence using exact DIAGv2 collector;
+  - saves all raw observations and raw differences BEFORE validation or setter;
+  - requires exact preserved inactive getter error and independently proven
+    no-solid semantics (never invents raw cellSolid={} or alters actual tree);
+  - applies original typed historical13-path allowlist and original hidden-mode
+    gate before the SAME six AST statements from runner.configure_reference;
+  - never calls full configure_reference/geometry/init/fluid/motion inside this
+    baseline override; maintains250us original baseline-capture gate;
+  - saves full after in finally BEFORE original runner.settings_match; validates
+    absence/clock/defaults/frame/context unchanged, exact frozen hidden flags,
+    and separately REQUIRES full RAW after == profile reference == gate read;
+  - only then forms the original-shaped actual-original-T0-physical-template-v1.
+The distinct actual_baseline_reference_replay_receipt binds new source, raw
+before/after/differences/proofs/gate read and prior actual diagnostic. The generic
+template schema describes actual original T0 fields, not execution of the used
+old capture function. The V7 wrapper expressly identifies this new private path.
+
+WHOLE QUALIFICATION / SCIENTIFIC GATES
+V7 deliberately repeats a brief fresh serial capture to run the whole reviewed
+recipe independently; earlier passed serial evidence is provenance only and is
+NOT reused. No old geometry, node map or route is copied. New serial+16 each
+require genuine retained successful normal0 closure and complete absence. The
+new mesh still must pass full new material union,1e-12 geometry, positive-volume,
+orthogonal quality>=.01, complete64routes, all100requested0-10ms preview reports,
+real initialized case+data T0 restoration and all original source/physics gates.
+No refined-mesh/fluid result exists merely because this package is source-ready.
+Mesh preparation runs0fluid steps. No thresholds, motion table, pressure model,
+time window, residual/marker floor, resource floor or ownership gate is lowered.
+
+CALLED-SOURCE INACTIVE-QUERY AUDIT
+The bound independent source audit scans31 exact dependency/SDK sources. The
+known unguarded solid.get_state occurs only in original capture_baseline, which
+this private override replaces. DIAGv2 intentionally captures/preserves that raw
+getter error. Other reachable solid.get_object_names calls use a separate SDK
+RPC already traversed by the earlier actual successful serial prefix. No
+duplicate known get_state trap was found in unchanged configure/settings_match,
+runtime/execute_fluid/settingsReader. No speculative API changes were added.
+
+ROOT ADMISSION (validate-only public API)
+register_baseline_recovery.py exposes verify_ready() and admission(a). Neither
+creates an Owner. Schema authorized-q7-baseline-replay-recovery-registration-v7,
+driverSource exact new driver, with all prior V2/V3/V4/V5/V6 source/review/actual
+Prime/recovery/loss/orphan/current clearance/baseline fields retained. Additional:
+ baselineReplaySourceReadiness -> exact new SOURCE_READY.json
+ baselineReplayIndependentReview -> q7-baseline-replay-recovery-source-review-v7
+ actualSettingsDiagnostic -> actual DiagV2 wrapper
+ actualSettingsDiagnosticCommandExit -> actual root retained0 witness
+ settingsDiagnosticV2SourceReadiness / settingsDiagnosticV2IndependentReview
+ priorV6SettingsFailure / priorV1InactiveSolidFailure / retainedSuccessfulSerialOwner
+ readbackCompatibilityContract -> exact DIAGv2 SDK_SOURCE_CONTRACT.json
+ baselineReplayAndAbsenceCompatibilityOnly=true
+ freshWholeSerialAnd16Qualification=true
+ rootAuthorizedMeshOnly=true; rootAuthorizedFluidPilot is nottrue
+ processorCounts exact integer[1,16]; steps integer100; dtS=.0001
+ maxInnerIterations=600 (kept for later matched bounded recipe)
+Original same-host/boot/300s ownership/old ports/controllers/Native/Docker/resource
+checks are unchanged. Original Owner exclusively acquires current lock and runs
+its fresh guards. Only root performs observations, actual admissions, launches
+and retained waits; source author/reviewer performs none. No old lock moves.
+
+Dry default: <installed python> register_baseline_recovery.py
+Actual root only after frozen source+independent review+fresh guards/admission:
+ <installed python> register_baseline_recovery.py --prepare --admission FILE
+The original whole V2 recipe remains responsible for all engine/mapping steps.
+
+ACTUAL MESH RESULT (future until root genuinely executes)
+Two NEW owner outputs. Serial retains actual_precompiled_capture_copy.json and
+actual_serial_registration_exit.json. New16 adds actual_baseline_before/after_
+and_expected_settings.json, raw_leaf_differences, absence_proof, before_leaf_
+differences, actual_baseline_settings_used_by_original_strict_gate.json and
+actual_baseline_reference_replay_receipt.json. That settings-only evidence may
+exist even if a later mesh gate fails; it never means qualification completed.
+Original V2 actual_refined_preparation_receipt.json remains its exact underlying
+schema/source. New actual_baseline_recovery_preparation_receipt.json has schema
+actual-baseline-replay-recovery-independent-Fluent-preparation-v7 and binds both
+new successful normal owners, baseline adapter evidence, exact V2 prep, new
+serial capture/registration, preview/final registration/T0 and prior outcomes.
+Final stdout baselineRecoveryPreparation binds it. Only genuine root retained
+terminal0 AND both normal0/successtrue owner receipts admit later fluid review.
+
+SEPARATE FUTURE FLUID CONSUMER
+baseline_fluid_runner.py is dry without --run. Schema authorized-q7-baseline-
+replay-recovery-fluid-v7 requires a separate fresh rootAuthorizedFluidPilot=true
+admission, baselineReplayPreparationReceipt V7 wrapper, exact underlying
+preparationReceipt/preparationOwnerExit and all same inherited/new provenance.
+It accepts only the new actual V7 wrapper. Original fluid admission has exactly
+the prior reviewed two procedural AST differences: new schema and original
+Prime failure routed through unchanged recovery.check_recovery. All scientific
+closure/material/route/preview/T0/residual/marker gates remain. execute_fluid is
+the exact ORIGINAL function object/code; no iteration/physics body copy/change.
+Fresh fluid Owner16 restores genuine T0, obtains fresh64routes, repeats full
+requested preview, restores genuineT0 again, then original100steps100us600inner.
+No longer cycles, model/control reruns, mesher or queued engines are authorized.
+Wrapper actual_baseline_recovery_fluid_end_receipt.json uses distinct v7 schema,
+binds original fluid end+normal owner+V7 mesh/provenance, preserves every strict
+residual miss and keeps physicalAccuracyQualified/fullCycleAdmitted=false.
+
+SOURCE FREEZE / REVIEW
+freeze_ready.py is dry without --freeze. One-time freeze writes only new source
+evidence/readiness after blocked process/kernel/socket CPU/file tests. Fixtures
+exercise the actual complete V2 code through serial closure, real new baseline
+read/replay/strictgate, rank16 sys.modules lookup, mocked preview/restoration and
+both fixture closures. Engine-facing calls alone are mocked, explicitly labelled
+TEST_ONLY and temporary. Separate identity tests ensure production physical/
+runtime functions are original. Negatives include incomplete/contradictory
+activity/inventory/count/extraquery evidence and raw equality failure even when
+the original disabled-save metadata normalization would pass. All prior70tests
+also run. Real engines, RPCs, machine checks, locks or admissions never occur in
+source checks/defaults. Independent review must bind final frozen bytes.

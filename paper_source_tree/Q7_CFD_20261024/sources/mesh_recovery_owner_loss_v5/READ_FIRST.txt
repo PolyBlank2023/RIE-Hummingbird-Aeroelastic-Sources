@@ -1,0 +1,110 @@
+V5 SOURCE-ONLY OPERATIONAL RETRY AFTER LOST EXECUTOR/OWNER EVIDENCE
+
+This new namespace does not alter the used V2, V3 or V4 sources or records.
+The old retained92903 command is unavailable, its original launcher/controller
+and engines are absent in root's actual audit, and no actual_owner_exit.json
+or preparation receipt exists for p_b47b999d0513. Actual outer and owner exit
+codes remain UNKNOWN. The old attempt is scientifically INCOMPLETE. Current
+absence never becomes historical normal closure, success, ownershipReleased,
+compile0 or an owner-exit receipt. No such old receipt may be manufactured.
+
+The first host compiler child25864 interruption1 was separately user approved
+and actually observed; its exact46c9bcb7 receipt remains bound. No second-node
+interruption approval/action is created or claimed. No termination is needed
+or performed by this package. The old historical generic capture compiler0
+and forced runtime1 remain distinct. Prime parent1/server3221225786 remain
+explicit. The finite baseline600-inner99/100 result stays diagnostic only.
+
+Only the old operational admission predicate changes from V4. The V5 driver
+uses the exact V2 run.__code__ and unchanged Owner lifecycle; only the serial
+capture build is the exact V4 verified copy function. Its actual copy receipt
+honestly retains V4 provenance. The V5 preparation wrapper has a new schema,
+source/readiness and oldExecutionLossProof. V5 fluid admission retains V2's
+full predicate with the same two reviewed operational schema/Prime deltas.
+The physical execute_fluid function itself is the exact original V2 function.
+
+Still mandatory: wholly fresh serial then16-rank successful normal owner0,
+new material assignments and complete boundary union,1e-12m geometry,
+positive volume and quality>=.01,all64 fresh route files,100 mesh-only preview
+steps, genuine quiescent case+dataT0 save/restore and fresh registration.
+Only after those actual gates and BOTH new normal0 closures may separate
+root admission start fluid:16ranks,100us,100steps,600inner. All original
+finite residual/active-equation/final-marker, signed loads and scientific
+assessment rules remain. No mesher, longer cycle, queue or threshold change.
+
+No process/port queries or mutation occur on import, tests or no-flag defaults.
+No code here moves/deletes a lock. Root alone establishes that an exact stale
+shared lock is orphaned and preserves the original bytes before moving it.
+Future actual launch fails if a shared lock is present. The unchanged Owner
+atomically acquires the original exclusive lock, then repeats live no-engine/
+Native/Docker checks and20GiBphysical/18GiBcommit/50GiBdisk floors. Runtime
+commit12GiB/disk50GiB floors remain unchanged. Snapshot clearance is not an
+atomic reservation. No surviving launch-capable old controller is allowed.
+
+CPU/file-only commands (installed ANSYS Python3.10 or equivalent dependencies):
+  python -B -m unittest -v test_owner_loss
+  python -B register_owner_loss.py
+  python -B owner_loss_fluid_runner.py
+  python -B freeze_ready.py --freeze
+The freeze command creates source-only readiness and actual bounded test logs;
+it does not create approval, execution-loss proof, clearance or admission.
+
+ROOT-ONLY FUTURE COMMANDS, after actual reviewed proof/clearance/admission:
+  python -B register_owner_loss.py --prepare --admission FRESH_V5.json
+  python -B owner_loss_fluid_runner.py --run --admission FRESH_V5_FLUID.json
+Do not execute these in source review. They are distinct independent attempts.
+
+ADMISSION CONTRACT: keep all original V2/V3/V4 Prime, audit, baseline, source
+and review bindings; add ownerLossSourceReadiness and ownerLossIndependentReview
+(schema q7-owner-loss-operational-recovery-source-review-v5,passed:true,
+sourceReadiness actual V5 binding,engineLaunched:false). driverSource must be
+the actual V5 script; checkedUtc same-host within300seconds. Explicitly set
+oldExecutionLossIsOperationalOnly:true,oldAttemptScientificCompletionClaimed:false,
+precompiledCaptureReuseAcknowledged:true,historicalNormalCaptureRuntimeZeroClaimed:false,
+originalPrimeNonzeroExitAcknowledged:true,recoveryForIndependentFluentQualificationOnly:true.
+Registration schema authorized-q7-owner-loss-capture-registration-v5,
+rootAuthorizedMeshOnly:true,steps100,dtS.0001. Fluid schema
+authorized-q7-owner-loss-capture-fluid-v5,rootAuthorizedFluidPilot:true,
+steps100,dtS.0001,maxInnerIterations600,ownerLossPreparationReceipt actual V5
+wrapper,preparationReceipt its actualV2RecipePreparation,preparationOwnerExit
+its actualParallelOwnerExit. The same oldExecutionLossProof binding must
+follow preparation into fluid; no old priorBlockedCommandClosure substitution.
+
+oldExecutionLossProof -> root-observed-q7-execution-loss-current-ownership-clear-v5:
+ retainedSessionId92903,priorOwnerToken b47b999d05134917a897b0766cba51df,
+ priorOutput Q/runs/p_b47b999d0513,priorRuntime Q/runtime/e_b47b999d,
+ originalReadiness actual90a8165e binding,actualFirstCompilerInterruption
+ actual46c9bcb7 binding,retainedToolObservation actual Unknown process id binding,
+ checkedUtc/computerName/windowsBootUtc,currentOwnershipAudit actual binding.
+ historicalOutcome:actualToolExitCode:null,actualOwnerExitCode:null,
+ actualOwnerExitReceiptPresent:false,actualPreparationReceiptPresent:false,
+ normalClosureEstablished:false,scientificCompletionEstablished:false,
+ attemptIncomplete:true,secondCompilerActionApproved:false,secondCompilerActionPerformed:false.
+ currentOwnership:allOriginalIdentitiesAbsent:true,noFluentOrPrimeProcesses:true,
+ oldPort54449Absent:true,primePort63415Absent:true,noNativeOverlap:true,
+ noPriorLaunchCapableController:true,unexpectedRecoveryControllers:[],
+ processMutationPerformed:false. Actual inventory must cover original
+ source/admission/runtime/token references and launch-capable outer controllers.
+ sharedLock:path exact Q/.fresh_fluent16.lock,token exact original,currentAbsent:true,
+ handling originally-absent OR root-verified-orphan-preserved. The latter also
+ requires orphanAudit binding,originalBinding naming original path,
+ preservedOriginal binding with identical original bytes+sha256 and token text,
+ relocationReceipt binding. Relocation receipt requires originalBinding,
+ originalPath,token,preservedOriginal,rootVerifiedExactOrphanProof:true,
+ processMutationPerformed:false,historicalOwnerClosureClaimed:false.
+
+rootCurrentOwnershipClearance -> root-current-q7-engine-free-clearance-v5:
+ checkedUtc within300seconds,computerName,windowsBootUtc same as loss proof,
+ oldExecutionLossProof exact binding,sharedOwnerLockAbsent:true,hostEngines:[],
+ nativeOverlapAbsent:true,dockerOverlapAbsent:true,oldPort54449Absent:true,
+ primePort63415Absent:true,noPriorLaunchCapableController:true,
+ unexpectedRecoveryControllers:[],processMutationPerformed:false,
+ resources:{availablePhysicalGiB>=20,availableCommitGiB>=18,DfreeGiB>=50},
+ actualEvidence actual audit binding. All resource values must be finite.
+ This fresh root audit is in addition to unchanged actual live Owner guards.
+
+NEW actual result schemas (no result exists merely because source is ready):
+ actual-owner-loss-capture-independent-Fluent-preparation-v5
+ actual-owner-loss-capture-bounded-fluid-result-v5
+Existing V3/V4 consumers must not silently accept V5; any later actual-data
+consumer adaptation requires narrow review. No manuscript or plot is edited.

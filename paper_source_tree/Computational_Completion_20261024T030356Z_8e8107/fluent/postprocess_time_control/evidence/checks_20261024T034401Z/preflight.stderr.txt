@@ -1,0 +1,1 @@
+SyntaxError: Non-UTF-8 code starting with '\xb5' in file D:\A_paper_revision_RIE\Computational_Completion_20261024T030356Z_8e8107\fluent\postprocess_time_control\analyze_closed_time_control.py on line 185, but no encoding declared; see https://peps.python.org/pep-0263/ for details

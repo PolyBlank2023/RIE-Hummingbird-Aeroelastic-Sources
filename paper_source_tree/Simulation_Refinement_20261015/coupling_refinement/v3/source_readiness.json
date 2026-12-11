@@ -1,0 +1,147 @@
+{
+  "schema": "coupling-v3-canonical-clock-source-readiness-1",
+  "createdUtc": "2026-10-15T16:31:48.804076+00:00",
+  "sourceRoot": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v2",
+  "runtimeRoot": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3",
+  "nativeExecutionPerformed": false,
+  "allCopiedV2RuntimeSourcesStillExactlyPreserved": true,
+  "sourceCopyReceiptSha256": "fade2a0c72481ab7c9f1751b6ec42a08cc8665b7490c15d9aaa8ee880b0083a3",
+  "changedCopiedFiles": [
+    "coupled_backend.py",
+    "run_refinement_sequence.py",
+    "transactional_aero/run_native_probe.py",
+    "transactional_aero/READINESS.md",
+    "structural_interface/fixed_rig_interface.py",
+    "structural_interface/test_fixed_rig_interface.py",
+    "structural_interface/README.md",
+    "coupling_controller/implicit_interval.py",
+    "coupling_controller/test_implicit_interval.py",
+    "coupling_controller/README.md"
+  ],
+  "unchangedPolicySha256": "2e17d39cd0922a8ece62ea0dc1fc73b03f971d50207b46b3d4df3a34f843830f",
+  "transactionalAeroSourceBitExactCopyOfV2": true,
+  "sourceFilesCompileAndParse": true,
+  "actualTests": {
+    "totalPassed": 52,
+    "structuralInterface": {
+      "passed": 14,
+      "exitCode": 0,
+      "actualToolChunk": "7b8ee9"
+    },
+    "controller": {
+      "passed": 16,
+      "exitCode": 0,
+      "actualToolChunk": "6779e8"
+    },
+    "transactionalAero": {
+      "passed": 12,
+      "exitCode": 0,
+      "actualToolChunk": "edd481"
+    },
+    "backend": {
+      "passed": 8,
+      "exitCode": 0,
+      "actualToolChunk": "d15d08"
+    },
+    "driverReceipts": {
+      "passed": 2,
+      "exitCode": 0,
+      "actualToolChunk": "d1352b"
+    }
+  },
+  "failedManufacturedTestBeforeCorrection": {
+    "actualToolChunk": "1a3053",
+    "exitCode": 1,
+    "cause": "Test start index10 has no sum/product difference; endpoint10 corresponds to start index9. Corrected test then passed."
+  },
+  "actualV2FailureDiagnosis": {
+    "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v2\\failure_diagnosis\\commit_timestamp_ulp_20261016\\diagnosis.json",
+    "sha256": "7c90efa045786eafc1f0edd84449e24713a9917acb19a1cd45c9dcda660d2556"
+  },
+  "sourceBindings": {
+    "coupled_backend.py": {
+      "sha256": "8a92aa0e8bac17ae56dfd75f4837baed9448ac7de3a534cec4402d664340e21a",
+      "bytes": 22864
+    },
+    "run_refinement_sequence.py": {
+      "sha256": "9e11839708891fdba6112f229b2ae6006b0a51661683e0ef1959dd6b2c1eec47",
+      "bytes": 8658
+    },
+    "test_coupled_backend.py": {
+      "sha256": "795948a8f4d542af22678b4a773f9aff8c3c0b063154415c9bce78c40871c8bd",
+      "bytes": 13391
+    },
+    "coupling_policy.json": {
+      "sha256": "2e17d39cd0922a8ece62ea0dc1fc73b03f971d50207b46b3d4df3a34f843830f",
+      "bytes": 1742
+    },
+    "source_copy_receipt.json": {
+      "sha256": "fade2a0c72481ab7c9f1751b6ec42a08cc8665b7490c15d9aaa8ee880b0083a3",
+      "bytes": 9000
+    },
+    "test_refinement_sequence.py": {
+      "sha256": "23ad14ad5cfbfe4ba16ccabca8fc04c882d313903ff8155e2d8dcda194d9ea92",
+      "bytes": 2507
+    },
+    "READINESS.md": {
+      "sha256": "d156b564ef2dadff6585fc6f52798fa5c31a46511d61ef93f46866dfe53f8f26",
+      "bytes": 3791
+    },
+    "source_changes.patch": {
+      "sha256": "18f6d393572c1225accb3e583dc0bb1c5e1f14ce65251c569a5082966c4b18e4",
+      "bytes": 24463
+    },
+    "transactional_aero/run_native_probe.py": {
+      "sha256": "871b8c319df3044d1153145c5d22bbf2337f8e888ad9c40666b45545ff4b5632",
+      "bytes": 16358
+    },
+    "transactional_aero/test_probe_contract.py": {
+      "sha256": "04a87f01a1352acf441435ae097dcffef902dc1d006f433b22e0641454858794",
+      "bytes": 1590
+    },
+    "transactional_aero/test_transactional_aero.py": {
+      "sha256": "421f672660f6f643b878e0f3005f99184403a37e996646b3c90b2ad2269e00fb",
+      "bytes": 15265
+    },
+    "transactional_aero/transactional_aero.py": {
+      "sha256": "23ed33b329008299d254d7ce14b0eea10c5e5d06558f983615e4433ad94a04fd",
+      "bytes": 24954
+    },
+    "transactional_aero/READINESS.md": {
+      "sha256": "132e410a6ce71daa88dc0a2e1d94d655860596672c3b8228bf02a260ad2bda86",
+      "bytes": 5758
+    },
+    "structural_interface/fixed_rig_interface.py": {
+      "sha256": "fe865a14f246b934d425db41cd74a1902fefbe0651d274ce7388bf9021b6f4f1",
+      "bytes": 16711
+    },
+    "structural_interface/test_fixed_rig_interface.py": {
+      "sha256": "438d1721680d8fd28c7924df777075b46c6c3328c718c39696aedf04e5fee008",
+      "bytes": 17620
+    },
+    "structural_interface/README.md": {
+      "sha256": "f4fac6613d59a604252ac4f803f98ea77123ac51835ce80adceec22a78311d5f",
+      "bytes": 4439
+    },
+    "coupling_controller/implicit_interval.py": {
+      "sha256": "5d57156c93502c487834d7a3cfd72550f875432cbb3a7f28125c4e7423e56b07",
+      "bytes": 19922
+    },
+    "coupling_controller/test_implicit_interval.py": {
+      "sha256": "a7a6c3aa1ee87482599d91c91b2eb7f3521112c5e0ea574f0c671ad88a9ff106",
+      "bytes": 19390
+    },
+    "coupling_controller/README.md": {
+      "sha256": "7f57f2d6a16facb6cfdd66663c370de092301b03ff7b9d1e2bde0e7244afab0a",
+      "bytes": 5146
+    }
+  },
+  "priorV2NativeResultsInherited": false,
+  "nativeGateRequirements": [
+    "Fresh native exact-reference and A/B/A transaction proof",
+    "Fresh short coupled implementation prefix",
+    "Fresh complete three-cycle coupled gate with actual spectral inspection"
+  ],
+  "nativeFSIStabilityEstablished": false,
+  "physicalValidationEstablished": false
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "versioned-camber-envelope-copy-v1",
+  "createdUtc": "2026-10-17T23:02:09.936771+00:00",
+  "noNativeLaunched": true,
+  "originals": {
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\geometry.py": {
+      "sha256": "148e615aa21f9af172cc7525e93ab26ea586c8db49590e6e394ef3eb0194509b",
+      "bytes": 11425
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\structural.py": {
+      "sha256": "056e2bf31de4f0081c554ca7fe97283528e8e62ad90822c5ce6ee6746ea2a511",
+      "bytes": 8300
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\coupled_backend_elastic.py": {
+      "sha256": "a8fd6d9527411bbf744e14a39bedfff18be493325e9e5853b62de13314bcbed9",
+      "bytes": 29085
+    }
+  },
+  "changeScope": [
+    "explicit exponent only in two factor envelope powers",
+    "exact neutral mesh and membrane reconstruction copies with exponent argument",
+    "subclass frozen native-elastic interface replacing reconstruction instance only",
+    "backend import/provenance/exponent argument only; numerical coupling loops unchanged"
+  ],
+  "allFrozenOriginalsReadOnly": true
+}

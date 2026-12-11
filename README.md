@@ -1,0 +1,109 @@
+# A PteraSoftware–SHARPy Framework for Deformation-Informed Hummingbird Wing Design
+
+Research source release accompanying the Results in Engineering paper.
+Repository: https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources
+The final article DOI must be supplied by the authors; no DOI is inferred here.
+
+## What this repository contains
+
+This is the paper's **fixed-vehicle coupled wing-design code**, based on the
+verified `Simulator_Source_and_Inputs_Rev65_v2.zip` archival delivery. It is not
+the later V5 MuJoCo hovering/path-control simulator and is not a portable GUI
+installer. Rev66 changed authorship/declarations, while retaining the scientific
+results; the November journal packaging also retained those results.
+
+The original `paper_source_tree/` relative layout and scientific file bytes are
+preserved. Patched PteraSoftware, two persistent effective SHARPy beam interfaces,
+force/moment and virtual-work transfer, BDF2/telemetry branches, same-time coupling,
+elastic-rate variants, case inputs and study sources retain their distinct
+identities. The upstream Ptera version string alone does not identify the
+patched paper implementation.
+
+The selected tree contains **2,727 archived files** and retains all **1,905
+source-guard-required scientific bindings** identified in the archived audit.
+That claim concerns the selected file bindings, not all raw study data or a new
+solver validation. `provenance/RELEASE_CONTENTS.json` gives every selected file's
+archive path, original source path, byte size and SHA256.
+
+## Inspect and verify without running a solver
+
+Use Python 3.10 or newer with its standard library only:
+
+```text
+python -B tools/verify_source.py
+```
+
+The verifier checks byte hashes, selected/excluded coverage, all required
+scientific bindings and Python syntax. It imports no archived payload modules,
+starts no native solver, creates no process ownership and needs no Docker.
+Known invalid-escape SyntaxWarnings are reported separately from parse errors.
+
+On Windows, use a short checkout directory and enable Git's long-path support:
+
+```text
+git clone -c core.longpaths=true -c core.autocrlf=false <repository-url> C:\RIE
+```
+
+The repository's `.gitattributes` preserves original line endings and scientific
+file hashes. Windows and the chosen Python runtime must also support the long
+paths used by this archived tree; this repository changes no operating-system
+settings. These checkout settings are separate from native-solver portability.
+
+## Find the relevant implementation
+
+- `paper_source_tree/Simulation_Refinement_20261015/experimental_bdf2/v4/runtime_revision/01_sources/donor_native/`: patched aerodynamic code, source notices, geometry/frame/load maps and structural transport.
+- The adjacent `02_simulator/.../hummingbird_simulator/revision_native/`: the paper's native fixed-vehicle configuration and kinematics port, not a full independent GUI distribution.
+- `paper_source_tree/Simulation_Refinement_20261015/coupling_refinement/`: separately frozen v1/v2/v3 interfaces, elastic-rate/long/time-step and numerical-study branches.
+- The Nan, controlled-comparison, stiffness and Fluent/UDF subtrees retain their own case identities and limitations.
+- `external_context/`: recorded environment pins, requirements, policies and historical reproduction-command context.
+- `README_EDITOR_SIMULATOR_SOURCES.txt`: original archival source-map and detailed scope notes.
+
+## Execution and scientific limits
+
+Many historical drivers contain original absolute `D:` paths, strict source
+bindings and completed ownership identities. Do not run old recorded commands
+blindly or replace all paths inside sealed sources/receipts. Relocation requires
+a separately qualified working copy with fresh inputs, output/owner identities
+and source/environment checks. This staging performs no clean-machine native
+solve, Fluent reopening, UDF rebuild, Docker image load or GUI validation.
+
+SHARPy remains an external digest-pinned Linux container; Python/runtime records
+are dependency evidence, not redistributed installers. Install authorized host
+dependencies separately. No ANSYS binaries or licence material are included.
+
+The effective structural model does not identify complete membrane/rod mechanics
+or establish matched physical validation. The paper's failed, partial and
+provisional studies remain distinct; source packaging does not repair missing
+historical evidence or numerical convergence.
+
+## Data, omissions and retained fixtures
+
+`provenance/EXCLUDED_ARCHIVE_MEMBERS.json` explicitly lists every omitted member
+of the source archive and its reason. Bulk generated motion headers/arrays,
+nested historical ZIPs, native campaign fields and operational records are not
+ordinary Git source payloads. Large Fluent case/data files and the optional Docker
+export remain in the separate author archive and are not in this repository.
+This repository does not claim that all data needed for every archived run are
+present or that all drivers can execute without external retained evidence.
+
+Seven small source-required regression fixtures are deliberately retained: one
+9.8 MB compressed accepted-frame reference and six tiny numeric NPY files.
+The directory name `Reviewer_Remaining_Evidence` for six of those numerical
+fixtures is historical: the files are regression arrays, not reviewer
+correspondence. Some fixture bytes repeat under different guarded paths; retain
+those paths to preserve the original source bindings. See
+`provenance/REGRESSION_FIXTURES.json` for their purpose and exact hashes.
+
+## Licence and citation
+
+Original author/custom code and release tooling are available under the MIT
+License in `LICENSE`, as authorized by PolyBlank2023 on 11 December 2026.
+Third-party components retain their existing licences, including PteraSoftware
+MIT, CMOcean MIT and Liberation Fonts SIL OFL 1.1. Their notices remain
+byte-for-byte intact; `THIRD_PARTY_NOTICES.md` identifies them.
+`LICENSE_STATUS.md` explains scope and the older archived packaging notes that
+predate this licence authorization.
+
+For citation, use the published article titled **A PteraSoftware–SHARPy Framework
+for Deformation-Informed Hummingbird Wing Design** and its author-confirmed final
+bibliographic record. This source repository has not been assigned a DOI.

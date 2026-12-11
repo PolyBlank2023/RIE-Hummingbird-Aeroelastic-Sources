@@ -1,0 +1,1 @@
+{"sourcePreflightPassed": true, "profile": {"path": "D:\\A_paper_revision_RIE\\Computational_Completion_20261024T030356Z_8e8107\\fluent\\pilot100_profile.json", "bytes": 26670, "sha256": "3ba8c82ff41f1d232b91b4ee4bbd1c1a40678124e7f060b8253c0093b185b35b"}, "solverLaunched": false, "fluidStepsExecuted": 0}

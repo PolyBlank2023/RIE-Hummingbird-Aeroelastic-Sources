@@ -1,0 +1,9 @@
+{
+  "destination": "coupled_backend_elastic.py",
+  "nativeExecuted": false,
+  "scope": "Independent host copy plus separate ElasticRigInterface/ElasticTransactionalAero imports; frozen V3 controller, structural interval, policy, donor and native kernels retained",
+  "schema": "elastic-velocity-host-copy-v1",
+  "sourceSha256": "5604d0750b39c50ac23d1b71bac556067b7fd94b01f65aa3b83419b0334799c1",
+  "sourcePath": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\family_ops_v1\\coupled_backend_ops.py",
+  "preservedCopy": "provenance/coupled_backend_ops.py.original"
+}

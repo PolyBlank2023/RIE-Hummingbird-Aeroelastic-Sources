@@ -1,0 +1,26 @@
+{
+  "schema": "fixed-area-ar-frequency-source-copy-v1",
+  "createdUtc": "2026-10-17T23:13:04.586827+00:00",
+  "nativeLaunched": false,
+  "originals": {
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\03_cases\\native_inputs\\S6_C1_baseline\\case.dat": {
+      "sha256": "1c3061a5e8af5b5b2870df45a302514a014d46e6c81a798452703f09fb56700a",
+      "bytes": 12924
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\coupled_backend_elastic.py": {
+      "sha256": "a8fd6d9527411bbf744e14a39bedfff18be493325e9e5853b62de13314bcbed9",
+      "bytes": 29085
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\geometry.py": {
+      "sha256": "148e615aa21f9af172cc7525e93ab26ea586c8db49590e6e394ef3eb0194509b",
+      "bytes": 11425
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\sharpy_worker.py": {
+      "sha256": "6fc59c441ffc1ed9668629eefcb91a88f5e90e1711afd1eb1e2b79b96d6e8bc9",
+      "bytes": 9478
+    }
+  },
+  "baselineDatCopiedByteIdentically": true,
+  "physicalModel": "unchanged empirical effective uniformbeam/nativeSHARPy+elasticrateUVLM",
+  "newGeometryScope": "constantarea andtaper; spans60/70/80mm,frequency20/25/30Hz; rodsmetadataonly"
+}

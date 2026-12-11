@@ -1,0 +1,10 @@
+{
+  "schema": "two-prefix-source-mock-checks-v1",
+  "checksRun": 26,
+  "checksPassed": 26,
+  "sourceMockChecksPassed": true,
+  "nativeLaunched": false,
+  "realSubprocessLaunched": false,
+  "numbaImported": false,
+  "failures": []
+}

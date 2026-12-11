@@ -1,0 +1,6 @@
+{
+  "actualNumbaPoolBeforeAeroKernelImport": 12,
+  "aeroKernelImportedAtObservation": false,
+  "expectedKernelDispatchCeiling": 9,
+  "environmentNUMBA_NUM_THREADS": "12"
+}

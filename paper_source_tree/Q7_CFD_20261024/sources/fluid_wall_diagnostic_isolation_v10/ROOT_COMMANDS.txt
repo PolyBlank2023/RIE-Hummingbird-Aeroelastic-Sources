@@ -1,0 +1,35 @@
+Templates only. No command here is evidence or authorization.
+Use explicit UTF-8: Python -X utf8 -B; text sources/receipts are UTF-8.
+
+$AnsysPy = 'C:\Program Files\ANSYS Inc\v261\commonfiles\CPython\3_10\winx64\Release\python\python.exe'
+
+Source-only defaults:
+& $AnsysPy -X utf8 -B '<Q>\sources\fluid_wall_diagnostic_isolation_v10\freeze_ready.py'
+& $AnsysPy -X utf8 -B '<Q>\sources\fluid_wall_diagnostic_isolation_v10\wall_isolated_fluid_runner.py'
+The driver requires actual frozen readiness first. A missing gate is a stop.
+
+Source authoring/freeze only, after meaningful CPU checks (no native/engine tests):
+& $AnsysPy -X utf8 -B '<Q>\sources\fluid_wall_diagnostic_isolation_v10\freeze_ready.py' --freeze
+Then obtain a separately bound independent frozen-source review. Do not infer a
+new CFD result or runtime permission from readiness, a fixture or a dry default.
+
+Root-only fresh operational preparation after actual package/writer reviews:
+& $AnsysPy -X utf8 -B '<Q>\analysis\prepare_wall_isolation_v10_fluid_root_20261025.py' --prepare --output '<NEW_ROOT_ADMISSION_OUTPUT>' --preparation '<EXACT_QUALIFIED_V8_PREPARATION>' --command-exit '<GENUINE_V8_QUALIFICATION_TERMINAL0>' --registration-admission '<USED_V8_REGISTRATION_ADMISSION>' --namespace-review '<ACTUAL_V8_PACKAGE_REVIEW>' --capture-review '<ACTUAL_V9_HELD_CAPTURE_REVIEW>' --isolation-review '<ACTUAL_V10_ISOLATION_REVIEW>' --writer-review '<ACTUAL_V10_ROOT_WRITER_REVIEW>'
+All paths above are placeholders. Preserve exact previously qualified V8 mesh;
+no serial/mesher/compiler repeat. Root alone performs fresh original ownership,
+Native/Docker/controller/resource/same-host/boot<=300s/lock and exact owner/kernel
+birth/RPC-port guards. No existing lock is moved and no process is stopped.
+
+Root-only separately authorized bounded launch:
+& $AnsysPy -X utf8 -B '<Q>\sources\fluid_wall_diagnostic_isolation_v10\wall_isolated_fluid_runner.py' --run --admission '<ACTUAL_FRESH_V10_ADMISSION_FROM_PASSED_PREFLIGHT>'
+Retain actual start/session ID, every raw nonterminal observation and genuine
+terminal tool result. Wait using only that actual retained session. Never poll
+old89750 or50767, kill/restart, or infer terminal0 from elapsed time/empty output.
+Preserve all failures and partial data without control statistics or promotion.
+
+Only a genuinely complete new100-step result with successful normal owner/root0,
+exact source/wrapper, all24 held proofs,105 guard snapshot pairs and five explicit
+omissions may enter a separately authorized V10 consumer. No native wall/y-plus
+result is claimed; original reference equality is never relaxed/reset. Closure
+does not mean all100 strict residual screens passed. No plot/manuscript/revision
+or physical-accuracy/full-cycle promotion is authorized by this template.

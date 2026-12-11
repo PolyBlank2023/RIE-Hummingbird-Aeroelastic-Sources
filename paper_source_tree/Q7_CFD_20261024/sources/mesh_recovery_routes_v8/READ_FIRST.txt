@@ -1,0 +1,35 @@
+V8 post-initialization / post-save route recovery - source intent only
+
+Package: Q7_CFD_20261024/sources/mesh_recovery_routes_v8
+This note describes current production source. It is not SOURCE_READY, independent review, operational admission, an actual execution receipt, or scientific qualification. Those require their own exact frozen bindings and retained actual evidence. No historical record is repaired by this package.
+
+Scope and private seam
+routes_recovery.py reuses baseline_recovery V7 and its verified DiagV2 baseline replay/cell-zone compatibility. The exact whole V2 run function code is retained in a fresh private recipe module. Only its copied builtins __import__ intercepts the exact plain import refined_runtime. Original sys.modules entries and original scientific function objects are not replaced. V7's private baseline capture function is reused. Original physical.configure, settings_match, preview and execute_fluid function bodies remain unchanged.
+
+The private runtime overrides exactly register16, restore_T0, save_T0. register16 and restore_T0 call the original function objects, then track the fresh owner's serial/helper/registration context. restore_T0 retains the original fresh registration, configure(initialize=False), zero-clock, full current node/thread membership and 1e-12 m geometry/quality proof.
+
+save_T0 first requires owned registration context and idle zero-time/zero-step strict settings. It invokes original save_T0, preserves that actual case/data pair and prior manifest, performs fresh register16, calls original physical.configure(initialize=False) to restore hooks/settings, then rechecks zero-time/steps, the original full capture_geometry gate and final mesh quality. It updates only that owner's registration dictionary after these gates pass. The final proof occurs after the hook/configuration writes. It adds no initialization, motion or fluid step. Prior manifests and raw files remain preserved.
+
+The seam covers own_quiescent_refined100us_T0 before initial preview, prepared_refined100us_T0 after the original final restore, and a future separate fluid owner's own_refined_fluid_true_T0. Original final restore/full geometry proof and original preview remain required; no intersection, coordinate-only substitution, old mapper or serial map reuse replaces current rank-local proof.
+
+Future schemas and paths (not actual results)
+SOURCE_READY.json: q7-post-initialization-routes-source-readiness-v8.
+Independent source review: q7-post-initialization-routes-source-review-v8.
+register_routes_recovery.py admission: authorized-q7-post-initialization-routes-registration-v8.
+Mesh wrapper: actual-post-initialization-routes-independent-Fluent-preparation-v8 at runs/<new16owner>/actual_post_initialization_routes_preparation_receipt.json.
+Each owned T0 save proof: actual-v8-post-save-fresh-route-proof-v1 at runs/<newowner>/<T0-name>_actual_post_save_routes_receipt.json. It binds priorRegistration, actualFreshRegistration, actualTrueT0Pair, actualFinalFreshGeometry and actualFinalFreshQuality, plus exact source/readiness.
+Future routes_fluid_runner.py admission: authorized-q7-post-initialization-routes-fluid-v8.
+Future wrapper: actual-post-initialization-routes-bounded-fluid-result-v8 at runs/<newowner>/actual_post_initialization_routes_fluid_end_receipt.json.
+Future fluid requires a separately admitted actual complete V8 mesh preparation, both post-save proofs and actual normal closure. It is not authorized by source readiness or this note.
+
+Unchanged gates and provenance
+Mesh-only admission is fresh serial plus16 ranks,100 preview steps, dt=0.0001s, cap600; no fluid pilot. Require complete serial material boundary union, complete new material coverage, all64 route outputs, full current rank-local node/member equality, all32 final geometry captures, maximum error<=1e-12m, minimum volume>0, minimum quality>=0.01, zero clock/steps and original retained-owner normal closure. Original ownership/resource/controller/Docker guards, full source bindings and fresh root admission remain required.
+
+Actual V7 evidence is preserved: root command61377 terminal dfed00/exit1; serial p_6710110b5283 succeeded and normal launcher0;16-rank p_acd7bfa4a24a owner success=false with normal launcher0 closure, failed initial T0 membership before preview motion. Initial2911 keys versus fresh2882, missing298/extra269; saved unique global geometry agrees, but the strict current rank-local gate remains mandatory. No exact single RPC trigger is asserted. actual_V7_T0_membership_gate_failure_20261025.json and the independent failure assessment stay failed/incomplete.
+
+Retain original Prime parent1/server3221225786, historical intentional capture engine1, earlier V5/V6/DiagV1 failures and original lost-executor unknown outcome. Precompiled capture library copying is source reuse only; new geometry/registration must be captured by the new serial owner. No historical normal0 is invented, no compiler is repeated, no orphan lock is moved again. Procedural recovery is not a scientific pass; fluid, full-cycle, mesh/model/physical qualification must follow actual evidence and separate gates.
+
+Current source bindings at documentation authoring (freeze must bind exact final files):
+routes_recovery.py: bytes=12326 sha256=368744e28572c02d28348344ac0e783a061fc695ea8a6fc8ba7016b6f8bd9654
+register_routes_recovery.py: bytes=8626 sha256=a6357be927536aa8263ed7800f9418c505c7d8526d60814290395409f161c7e3
+routes_fluid_runner.py: bytes=11515 sha256=185e6a0b06cfc2d0ee9ea9fd43d09459dc90bd7cccce046717118cfdbb83804d

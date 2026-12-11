@@ -1,0 +1,60 @@
+{
+  "schema": "rineng-experimental-bdf2-native-v4-short-cache",
+  "case_dat": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\inputs\\r070_f20\\case.dat",
+  "frequency_hz": 20.0,
+  "flap_amplitude_deg": 55.0,
+  "twist_amplitude_deg": 24.0,
+  "twist_phase_deg": 90.0,
+  "membrane_flexibility": 0.35,
+  "stiffness_scale": 4.285714285714286,
+  "effective_beam_thickness_m": 0.001,
+  "user_film_material": "polyimide",
+  "user_film_thickness_m": 2.5e-05,
+  "native_dt_s": 0.001,
+  "steps_per_cycle": 640,
+  "duration_s": 0.4,
+  "cycle_count": 3,
+  "span_panels": 20,
+  "chord_panels": 8,
+  "beam_elements": 10,
+  "structural_substeps": 4,
+  "wake_horizon_s": 0.064,
+  "wake_periods": 2,
+  "wake_marker_velocity_world_mps": [
+    0.0,
+    0.0,
+    -2.0
+  ],
+  "physical_ambient_world_mps": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "quaternion_body_to_world": [
+    1,
+    0,
+    0,
+    0
+  ],
+  "rig_origin_to_reference_body_m": [
+    0,
+    0,
+    0
+  ],
+  "position_world_m": [
+    0,
+    0,
+    0.2
+  ],
+  "shared_root_x_mm": 0,
+  "shared_root_y_mm": 0,
+  "rig_mount_height_m": 0.025,
+  "gravity_mps2": 9.80665,
+  "method_branch": "experimental_bdf2_native_pair_all_ring_influences_v3",
+  "geometry_branch": "live_effective_beam_z",
+  "storage_branch": "bounded_adjacent_native",
+  "implementation_branch": "fixed_port",
+  "diagnostics_stride": 20,
+  "wake_output_stride": 1,
+  "wall_budget_s": 3600.0
+}

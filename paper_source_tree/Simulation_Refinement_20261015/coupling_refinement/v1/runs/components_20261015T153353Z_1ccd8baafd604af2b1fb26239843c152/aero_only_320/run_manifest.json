@@ -1,0 +1,538 @@
+{
+  "schema": "true-aero-only-component-v1",
+  "status": "completed",
+  "startedUtc": "2026-10-15T15:33:56.667375+00:00",
+  "sourceBindings": {
+    "branchManifestSha256": "41243d6acf2ad36a1dcf907a54e9efe5d5930008eb10187ad86d921e09bdf017",
+    "donorSnapshotSha256": "94e8bce67e46f6a1a33ae09ed05d955827a714e43450828635e0c0dc830c47e9",
+    "allDonorSnapshotRowsVerified": 1689,
+    "files": {
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\branch_manifest.json": {
+        "sha256": "41243d6acf2ad36a1dcf907a54e9efe5d5930008eb10187ad86d921e09bdf017",
+        "bytes": 7843
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\03_cases\\configs\\bdf2_time_320_12cycles_bounded.json": {
+        "sha256": "4e943bd5b630fdad7bed715849619026735488bb48a0de9bb01fb8988b42ac81",
+        "bytes": 1532
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v1\\aero_component\\run_aero_component.py": {
+        "sha256": "58e3e41e0191cd380b69e8db3ac2630b0f4c551e6d4a8d438c52cb6378b434c1",
+        "bytes": 25872
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\snapshot_manifest.json": {
+        "sha256": "94e8bce67e46f6a1a33ae09ed05d955827a714e43450828635e0c0dc830c47e9",
+        "bytes": 1012342
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\02_simulator\\Hummingbird_Robot_Wing_Simulator_V2_Pure\\hummingbird_simulator\\revision_native\\source_freeze.json": {
+        "sha256": "abe3245be180e0f3362de9d327fc07ba0d4a3489727f36e067bec86e1eb34797",
+        "bytes": 1793
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\02_simulator\\Hummingbird_Robot_Wing_Simulator_V2_Pure\\hummingbird_simulator\\revision_native\\__init__.py": {
+        "sha256": "03959255de8298638a6e1efe81429595ac0d0df6533db4a05da35bf5d16c7806",
+        "bytes": 85
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\02_simulator\\Hummingbird_Robot_Wing_Simulator_V2_Pure\\hummingbird_simulator\\revision_native\\configuration.py": {
+        "sha256": "5ba93af3d7056f97814a2e416c4d5031e05abab62d13295fae0347a2a73cf30d",
+        "bytes": 8011
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\02_simulator\\Hummingbird_Robot_Wing_Simulator_V2_Pure\\hummingbird_simulator\\revision_native\\fixed_kinematics.py": {
+        "sha256": "b082f32b549b61fd3ed3e156227b96cdeeeafbeb4163fe40f84ab8c49bbbb627",
+        "bytes": 4225
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\02_simulator\\Hummingbird_Robot_Wing_Simulator_V2_Pure\\hummingbird_simulator\\revision_native\\backend.py": {
+        "sha256": "d001ebaf5c3791dc12a90551be1aaba1c0b3d61d953ebfc184af7d89f77a86f6",
+        "bytes": 24861
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\02_simulator\\Hummingbird_Robot_Wing_Simulator_V2_Pure\\hummingbird_simulator\\revision_native\\compare_runs.py": {
+        "sha256": "0737fe980e616548371465c9ef10bf8e0927f0ac32c2f9d73dbcbbf98b0b3ab8",
+        "bytes": 5016
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\02_simulator\\Hummingbird_Robot_Wing_Simulator_V2_Pure\\hummingbird_simulator\\revision_native\\runtime_provenance.py": {
+        "sha256": "e1b1ed065fa15cae7cc3b7a216ed56da0f9309845c883e5618fec246dccbec05",
+        "bytes": 3270
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\02_simulator\\Hummingbird_Robot_Wing_Simulator_V2_Pure\\hummingbird_simulator\\revision_native\\runtime_paths.py": {
+        "sha256": "91cc33f2900be300a33aebab45f8502c11fbf55cf9f9a0e0e6b6721a02159354",
+        "bytes": 6354
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\scripts\\run_bdf2_case.py": {
+        "sha256": "5c635b59447a767a43d046f8c473f19cd003caefc379c45654095fb018fb6a35",
+        "bytes": 11038
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\tests\\test_bdf2_runtime_preparation.py": {
+        "sha256": "230b25c62a318e47d220802bafaeca32333ed97d88c1d7c75e1ac8a0326ba2d3",
+        "bytes": 21011
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\03_cases\\verification_criteria_frozen.json": {
+        "sha256": "94c8aceab41d70e130987e60e82316dba42ae5c33ddec4989774940fddb92360",
+        "bytes": 1891
+      },
+      "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\03_cases\\native_inputs\\S6_C1_baseline\\case.dat": {
+        "sha256": "1c3061a5e8af5b5b2870df45a302514a014d46e6c81a798452703f09fb56700a",
+        "bytes": 12924
+      }
+    }
+  },
+  "resolvedConfig": {
+    "schema": "rineng-experimental-bdf2-native-v4-short-cache",
+    "case_dat": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\03_cases\\native_inputs\\S6_C1_baseline\\case.dat",
+    "frequency_hz": 25.0,
+    "flap_amplitude_deg": 55.0,
+    "twist_amplitude_deg": 24.0,
+    "twist_phase_deg": 90.0,
+    "membrane_flexibility": 0.35,
+    "stiffness_scale": 4.285714285714286,
+    "effective_beam_thickness_m": 0.001,
+    "user_film_material": "polyimide",
+    "user_film_thickness_m": 2.5e-05,
+    "native_dt_s": 0.001,
+    "steps_per_cycle": 320,
+    "duration_s": 0.4,
+    "cycle_count": 12,
+    "span_panels": 20,
+    "chord_panels": 8,
+    "beam_elements": 10,
+    "structural_substeps": 4,
+    "wake_horizon_s": 0.064,
+    "wake_periods": 2,
+    "wake_marker_velocity_world_mps": [
+      0.0,
+      0.0,
+      -2.0
+    ],
+    "physical_ambient_world_mps": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "quaternion_body_to_world": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "rig_origin_to_reference_body_m": [
+      0,
+      0,
+      0
+    ],
+    "position_world_m": [
+      0,
+      0,
+      0.2
+    ],
+    "shared_root_x_mm": 0,
+    "shared_root_y_mm": 0,
+    "rig_mount_height_m": 0.025,
+    "gravity_mps2": 9.80665,
+    "method_branch": "experimental_bdf2_native_pair_all_ring_influences_v3",
+    "geometry_branch": "prescribed_rigid_comparison",
+    "storage_branch": "bounded_adjacent_native",
+    "implementation_branch": "fixed_port",
+    "diagnostics_stride": 20,
+    "wake_output_stride": 1,
+    "wall_budget_s": 3600.0,
+    "resolved_native_dt_s": 0.000125,
+    "resolved_structural_dt_s": 3.125e-05,
+    "resolved_duration_s": 0.48,
+    "num_intervals": 3840,
+    "num_frames": 3841,
+    "max_wake_rows": 640,
+    "resolved_wake_horizon_s": 0.08,
+    "structural_model": "empirical-effective-uniform-beam; retained Z interface",
+    "film_hardware_facts_consumed_by_constitutive_law": false,
+    "saved_rods_consumed_by_constitutive_law": false,
+    "vehicle_fixed": true,
+    "free_body_integration": false,
+    "controller_enabled": false,
+    "potential_flow_with_imposed_marker_transport": true,
+    "temporal_algorithm_branch": "experimental-causal-bdf2-local-aero-derivatives-runtime-v3",
+    "temporal_startup": "native zero movement at n0; backward first-order movement at n1; Gamma first-order at n0/n1",
+    "full_coupled_second_order_qualified": false,
+    "runtime_implementation_branch": "short-D-fresh-per-run-cache-v4"
+  },
+  "runtimePaths": {
+    "NUMBA_CACHE_DIR": "D:\\RIE_coupling_runtime\\run_d18a915dda01\\numba_cache",
+    "TEMP": "D:\\RIE_coupling_runtime\\run_d18a915dda01\\temp",
+    "TMP": "D:\\RIE_coupling_runtime\\run_d18a915dda01\\temp"
+  },
+  "componentAblation": "live beam-Z displacement feedback fixed exactly at zero; no structure is integrated",
+  "prescribedGeometryNotGeometricallyRigid": true,
+  "prescribedGeometryExplanation": "Frozen analytic flap, feathering and empirical camber remain. Only live elastic beam-Z feedback is removed.",
+  "fixedVehicle": true,
+  "structuralEngineLaunched": false,
+  "controllerEnabled": false,
+  "gravityTreatment": "No replacement gravity or support load enters aerodynamic loads; gravity belongs to the separate structural component.",
+  "forceAuthority": "Unchanged private BDF2 v4 native Ptera dimensional panel loads",
+  "nativeWakeRows": 640,
+  "rawFullFramesRequested": false,
+  "output": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v1\\runs\\components_20261015T153353Z_1ccd8baafd604af2b1fb26239843c152\\aero_only_320",
+  "endedUtc": "2026-10-15T15:56:47.074719+00:00",
+  "elapsedWallS": 1370.3943926999927,
+  "completedNativeFrames": 3841,
+  "completedDurationS": 0.479999999999961,
+  "failure": null,
+  "nativeConvergenceEstablished": false,
+  "physicalValidationEstablished": false,
+  "actualImportsAfterRun": {
+    "files": {
+      "configuration": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\02_simulator\\Hummingbird_Robot_Wing_Simulator_V2_Pure\\hummingbird_simulator\\revision_native\\configuration.py",
+        "sha256": "5ba93af3d7056f97814a2e416c4d5031e05abab62d13295fae0347a2a73cf30d"
+      },
+      "native_bounded_transport_runtime_20261003": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\native_bounded_transport_runtime_20261003.py",
+        "sha256": "d5fe705aa4b857be5a0fd6d7552177eaf4d78757c868b97a31c87bc5c9680deb"
+      },
+      "v5_app": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\__init__.py",
+        "sha256": "b62b73cf8db8755a6c2c7bd3c2cb95135f37cdce951b6b9e7c2d6f209578990f"
+      },
+      "v5_app.frames": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\frames.py",
+        "sha256": "46f924a515cd72c508b4445957273e1afd79226af0c407c3e53073a7c986b914"
+      },
+      "v5_app.scientific_contract": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\scientific_contract.py",
+        "sha256": "8a59c9d25afb1c35979f96f44920fb61970183634a6d6df8513d2c16300adf03"
+      },
+      "pterasoftware._logging": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\_logging.py",
+        "sha256": "e06b522dcc7ea47661e79231659e6729f2b9760d214c4762af442765f77f1a26"
+      },
+      "pterasoftware._panel": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\_panel.py",
+        "sha256": "2b24dbf042f6b3336db88db1c0dde804495a954c86c39338c3fd0f9674432731"
+      },
+      "pterasoftware._transformations": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\_transformations.py",
+        "sha256": "9e9b1bf4a958f78d32ed720242a45e909f2bb04bb32f9f6fbcc30fd1424fb62e"
+      },
+      "pterasoftware._functions": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\_functions.py",
+        "sha256": "1154ff2a1e5bbd9c83848ab436d8f7f37f0f1b35325e3574372914b259bcedf3"
+      },
+      "pterasoftware._parameter_validation": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\_parameter_validation.py",
+        "sha256": "1f146a8d9d59f684721661b584e3f81b2c63ab154e2c6376eef96d2fe0fe4708"
+      },
+      "pterasoftware.geometry.airfoil": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\geometry\\airfoil.py",
+        "sha256": "b580a3cd295886f22494c716260cb408a8280f5b3ff8fec0bdd18e58cb11f28e"
+      },
+      "pterasoftware.geometry.wing_cross_section": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\geometry\\wing_cross_section.py",
+        "sha256": "09f21b6baa71cefc82fe3aa4f33550dda0e9204eda860d21c2a89a49bafa2276"
+      },
+      "pterasoftware.geometry._meshing": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\geometry\\_meshing.py",
+        "sha256": "49a3589bead7af854006ca977ac63d96a385a0d2ca4704b38219b272752bb160"
+      },
+      "pterasoftware.geometry.wing": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\geometry\\wing.py",
+        "sha256": "5622d1e0e253421238197459d2f48098a40c0ae0675a8aef6bdf324a1419eeb2"
+      },
+      "pterasoftware.geometry.airplane": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\geometry\\airplane.py",
+        "sha256": "c6e9204ddd522fa85a7d592289e8d315e5b03f298bee780eb1d806148c74aace"
+      },
+      "pterasoftware.geometry": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\geometry\\__init__.py",
+        "sha256": "1bfd81bd05b036faf4718c3af1b161f491573b75a5001935a6991164aabc5441"
+      },
+      "pterasoftware._oscillation": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\_oscillation.py",
+        "sha256": "9ecc2290a24d0c164c049963868391c4136a158135ce81f493787dbf43ea7d9f"
+      },
+      "pterasoftware.operating_point": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\operating_point.py",
+        "sha256": "f7c107b40f47af283cb755f00d6dab8f10f6afe419f38c98620a695cfbae7e75"
+      },
+      "pterasoftware._core": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\_core.py",
+        "sha256": "4c47c64db97c4f78f6eefd4ee09ebd980b3dd1abdf52397c1afcc522dfc253d2"
+      },
+      "pterasoftware.movements.aeroelastic_wing_cross_section_movement": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\movements\\aeroelastic_wing_cross_section_movement.py",
+        "sha256": "277fe6e72a1ab176b846fb0fd6ccfd7a37b6edf889c2f1b746e642b9e8c0ecd5"
+      },
+      "pterasoftware.movements.aeroelastic_wing_movement": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\movements\\aeroelastic_wing_movement.py",
+        "sha256": "4edb616871db025b9d41d432f70351bdbcae93e4655b31ec6fe5cc69b3f9c6b9"
+      },
+      "pterasoftware.movements.wing_cross_section_movement": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\movements\\wing_cross_section_movement.py",
+        "sha256": "a63981dc4dd42574c933828e848eca931e4bb117617fd43d18348e19b896e973"
+      },
+      "pterasoftware.movements.wing_movement": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\movements\\wing_movement.py",
+        "sha256": "8a42be2a498cd7b602656c5aae62a8da9ef8dbc7726c63f46834ba7c0ce3e18d"
+      },
+      "pterasoftware.movements.aeroelastic_airplane_movement": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\movements\\aeroelastic_airplane_movement.py",
+        "sha256": "1ac9e8d841c1b0b7f3fcaa0fc31f234d5616b332d0c3a26603d5473f72a59f48"
+      },
+      "pterasoftware.movements.operating_point_movement": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\movements\\operating_point_movement.py",
+        "sha256": "45c6b1dad4be8d676f07102669eed90016d3f6678b60f4641cb7adc714ce24cf"
+      },
+      "pterasoftware.movements.aeroelastic_movement": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\movements\\aeroelastic_movement.py",
+        "sha256": "27f6c726e8490e91c3b05dc477e9a65d03ce8033f7fad3b7c530ef442306d247"
+      },
+      "pterasoftware.movements.airplane_movement": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\movements\\airplane_movement.py",
+        "sha256": "d5170f9388770a839a480bc7a3ad4b2b203a3ce6827552337db6db9247e77d3b"
+      },
+      "pterasoftware.movements.free_flight_operating_point_movement": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\movements\\free_flight_operating_point_movement.py",
+        "sha256": "3d2fe2a75f92daeb31b355b1ff1421a4f35a6e7af1ff45b98fc64e1518d2cb09"
+      },
+      "pterasoftware.movements.free_flight_movement": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\movements\\free_flight_movement.py",
+        "sha256": "496e6726d34cd6fcc9abc1964562eb5302679e2e481309a7574964a544802142"
+      },
+      "pterasoftware._fixed_point_relaxation": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\_fixed_point_relaxation.py",
+        "sha256": "ee631d6c528024172528e80b9a8939ea62a5153fce4bf0b620d12bf0916989e1"
+      },
+      "pterasoftware._mujoco_model": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\_mujoco_model.py",
+        "sha256": "141d5476769fa298cbc1bd483a1c524283d672a166f090303b5b3ef8564624c6"
+      },
+      "pterasoftware._private_access": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\_private_access.py",
+        "sha256": "1b15b2b7ba26841b06e77c16e41af922977d1c3b5753999609c43deafa7cf76e"
+      },
+      "pterasoftware.problems": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\problems.py",
+        "sha256": "5a1a3d21d8beb0386cd15917f4deb3fd7cbd1b0385f95c4bda02024feb67cc42"
+      },
+      "pterasoftware.movements.movement": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\movements\\movement.py",
+        "sha256": "94125e478eec6c1a792e3b4108fc829f3df28f2377b3d5046c91578fe07a9137"
+      },
+      "pterasoftware.movements": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\movements\\__init__.py",
+        "sha256": "24811b04817b88f7c84d6ddce43fd0d077371531f81c036dbae2cf8a426f3fa6"
+      },
+      "pterasoftware": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\__init__.py",
+        "sha256": "52464beee36171f0dc7dcb442fe6cb56838b7afc9f49a80acd42da5352c60017"
+      },
+      "pterasoftware._aerodynamics_functions": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\_aerodynamics_functions.py",
+        "sha256": "fc83811d0bf44b3d7c152feed465632ef20e6720d418aef5ee77f521880b0c3b"
+      },
+      "pterasoftware.unsteady_ring_vortex_lattice_method": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\unsteady_ring_vortex_lattice_method.py",
+        "sha256": "aae76507a325b0b2aee7a3aa1c428e8943c8718e33331dfc200a62db4444ed64"
+      },
+      "modern_external_bridge": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\modern_external_bridge.py",
+        "sha256": "66f48d91bf85c00acc95c1d9ce9fa3e816ef59a0cdca8a2599410f4003c63ead"
+      },
+      "modern_external_streaming": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\modern_external_streaming.py",
+        "sha256": "2ab07f7a91cdf38d350cfab2e2592c09365d29a8a82283722c337001e9410de6"
+      },
+      "modern_external_objective": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\modern_external_objective.py",
+        "sha256": "1fd25c68ab0715f8922148c1bb7dec8d9b496471e6f4121136262dd85b55cfdd"
+      },
+      "modern_external_finite_material_core": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\modern_external_finite_material_core.py",
+        "sha256": "05a71cac1b7ca3bd5ad8fb71ef321897d6a1f8dee5f63ef2fc68746d3d66d7b7"
+      },
+      "modern_external_finite_core_prescribed_transport": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\modern_external_finite_core_prescribed_transport.py",
+        "sha256": "f907fa2088f70046449ec13924467201c4fe8a924989bf905b0fb56ba18398dd"
+      },
+      "v5_app.geometry": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\geometry.py",
+        "sha256": "148e615aa21f9af172cc7525e93ab26ea586c8db49590e6e394ef3eb0194509b"
+      },
+      "v5_app.actuation": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\actuation.py",
+        "sha256": "3400d01047eca1aa8fd282548c51658c86ba5084e4253b312cfed3937dadd528"
+      },
+      "v5_app.kinematics": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\kinematics.py",
+        "sha256": "ffdcd345d26368b52644eddbce5525c61b929b7227de5e4fff2480cd02a84687"
+      },
+      "v5_app.structural": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\structural.py",
+        "sha256": "056e2bf31de4f0081c554ca7fe97283528e8e62ad90822c5ce6ee6746ea2a511"
+      },
+      "fixed_kinematics": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\02_simulator\\Hummingbird_Robot_Wing_Simulator_V2_Pure\\hummingbird_simulator\\revision_native\\fixed_kinematics.py",
+        "sha256": "b082f32b549b61fd3ed3e156227b96cdeeeafbeb4163fe40f84ab8c49bbbb627"
+      },
+      "v5_app.load_transfer": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\v5_app\\load_transfer.py",
+        "sha256": "0f5ac178ef19ea0e681a01bd5d7696e09f3fcc26d9e1a16a1082ff61848f6c94"
+      },
+      "pterasoftware.steady_horseshoe_vortex_lattice_method": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\steady_horseshoe_vortex_lattice_method.py",
+        "sha256": "388207f99c73ba8d65561f3a7d99ca0142acdbd4a667e70cb35d92abc11fafe4"
+      },
+      "pterasoftware.steady_ring_vortex_lattice_method": {
+        "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\experiments\\ptera_mujoco\\upstream\\pterasoftware\\steady_ring_vortex_lattice_method.py",
+        "sha256": "b8b00a39a81d0826a5642abe9b6202d9375a56cb0fc3902cdc03a1bffcfc83a2"
+      }
+    },
+    "noSharpyImportsObserved": true,
+    "note": "v5_app.structural supplies only the exact deterministic ReferenceMembraneAdapter geometry; no SHARPy adapter or worker is used."
+  },
+  "boundedStorageDiagnostics": {
+    "policy": "three-adjacent-native-states-explicit-bdf2-point-cache-v3",
+    "currentNativeStep": 3840,
+    "physicalWakeRowsUnchanged": 640,
+    "problemHistory": {
+      "acceptedPrefixFrames": 3841,
+      "retainedSteps": [
+        3838,
+        3839,
+        3840
+      ],
+      "maximumRetainedSteps": 3
+    },
+    "initializedNativeSteps": [
+      3839,
+      3840
+    ],
+    "arrayHistories": {
+      "_listStackBrbrvp_GP1_CgP1": {
+        "retainedSteps": [
+          3839,
+          3840
+        ],
+        "maximumRetainedSteps": 3,
+        "totalAllocations": 3841,
+        "retainedArrayBytes": 15360
+      },
+      "_listStackFrbrvp_GP1_CgP1": {
+        "retainedSteps": [
+          3839,
+          3840
+        ],
+        "maximumRetainedSteps": 3,
+        "totalAllocations": 3841,
+        "retainedArrayBytes": 15360
+      },
+      "_listStackFlbrvp_GP1_CgP1": {
+        "retainedSteps": [
+          3839,
+          3840
+        ],
+        "maximumRetainedSteps": 3,
+        "totalAllocations": 3841,
+        "retainedArrayBytes": 15360
+      },
+      "_listStackBlbrvp_GP1_CgP1": {
+        "retainedSteps": [
+          3839,
+          3840
+        ],
+        "maximumRetainedSteps": 3,
+        "totalAllocations": 3841,
+        "retainedArrayBytes": 15360
+      },
+      "_list_wake_vortex_strengths": {
+        "retainedSteps": [
+          3839,
+          3840
+        ],
+        "maximumRetainedSteps": 3,
+        "totalAllocations": 3841,
+        "retainedArrayBytes": 409600
+      },
+      "_list_wake_r_c0s": {
+        "retainedSteps": [
+          3839,
+          3840
+        ],
+        "maximumRetainedSteps": 3,
+        "totalAllocations": 3841,
+        "retainedArrayBytes": 409600
+      },
+      "listStackBrwrvp_GP1_CgP1": {
+        "retainedSteps": [
+          3839,
+          3840
+        ],
+        "maximumRetainedSteps": 3,
+        "totalAllocations": 3841,
+        "retainedArrayBytes": 1228800
+      },
+      "listStackFrwrvp_GP1_CgP1": {
+        "retainedSteps": [
+          3839,
+          3840
+        ],
+        "maximumRetainedSteps": 3,
+        "totalAllocations": 3841,
+        "retainedArrayBytes": 1228800
+      },
+      "listStackFlwrvp_GP1_CgP1": {
+        "retainedSteps": [
+          3839,
+          3840
+        ],
+        "maximumRetainedSteps": 3,
+        "totalAllocations": 3841,
+        "retainedArrayBytes": 1228800
+      },
+      "listStackBlwrvp_GP1_CgP1": {
+        "retainedSteps": [
+          3839,
+          3840
+        ],
+        "maximumRetainedSteps": 3,
+        "totalAllocations": 3841,
+        "retainedArrayBytes": 1228800
+      }
+    },
+    "nativeEquivalenceEstablished": false,
+    "meshHistory": {
+      "acceptedPrefixFrames": 3841,
+      "retainedSteps": [
+        3838,
+        3839,
+        3840
+      ],
+      "maximumRetainedSteps": 3
+    },
+    "initialMeshRetainedForUnchangedClockAndTopologyChecks": true
+  },
+  "outputs": {
+    "resolved_config.json": {
+      "sha256": "978b209dc1c4e2eef18bc56987fc6e1c9e355e38539cf1ca846b61dbf7683277",
+      "bytes": 2436
+    },
+    "drive_metadata.json": {
+      "sha256": "ba75d6fa30ca6693e169a66ff443065691b67a509432f0fa4ba0cb47ee633b51",
+      "bytes": 9751
+    },
+    "actual_imports.json": {
+      "sha256": "07875cf5128a6e5b71b1cf758c6fe773dcb909120543c438e4f4597dda9d4d9d",
+      "bytes": 17074
+    },
+    "aerodynamic_provenance.json": {
+      "sha256": "4e6c3add1a1177bcde336f75eaa604b506e19d7b202a5f4e4cadc8f936d8c45d",
+      "bytes": 5187
+    },
+    "native_component_frames.jsonl.gz": {
+      "sha256": "ad631fd1a2de1eb148de2caf3c5ad2c0b489def5f0947c444f8bafafbb85e729",
+      "bytes": 364065583
+    },
+    "structural_drive.jsonl.gz": {
+      "sha256": "242ae23201f8ef262272b978095597c247e30a96a16ac753832e6bb367c25d5c",
+      "bytes": 55595705
+    },
+    "history.csv": {
+      "sha256": "8887fc825cb98f02be690827d8ef95d47ce107bdf02f766537e91f3faa55618d",
+      "bytes": 2061164
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "nan-five-family-actual-dry-cli-v1",
+  "command": [
+    "D:\\RIE_runtime_20261014_235156\\native_venv\\Scripts\\python.exe",
+    "-B",
+    "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\sources\\native\\run_study.py"
+  ],
+  "startedUtc": "2026-10-21T15:00:59.189063+00:00",
+  "completedUtc": "2026-10-21T15:01:28.176048+00:00",
+  "actualExitCode": 0,
+  "actualReturned": true,
+  "elapsedWallS": 28.986981500056572,
+  "nativeLaunched": false,
+  "stdout": {
+    "path": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\sources\\native\\dry_plan.json",
+    "bytes": 683913,
+    "sha256": "d6002c88df48d6ff2417b76a0af659e9571fd5543e0549408685cbe333085caf"
+  },
+  "stderr": {
+    "path": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\sources\\native\\dry_stderr.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

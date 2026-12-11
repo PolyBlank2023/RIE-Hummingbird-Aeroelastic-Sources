@@ -1,0 +1,263 @@
+{
+  "schema": "native-same-time-coupled-family-host-operations-v1",
+  "status": "failed",
+  "startedUtc": "2026-10-15T17:44:16.047948+00:00",
+  "sourceBindings": {
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\family_ops_v1\\coupled_backend_ops.py": {
+      "sha256": "cb2b66e258f5a5128d82b51d74486855a95e72072ebe8adfc33e0161fc7c8b9b",
+      "bytes": 24001
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\family_ops_v1\\run_family.py": {
+      "sha256": "b3b32acf3335eed4cd6049920af278d8e6b178400599660f469d0beeaaf53b26",
+      "bytes": 18929
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\family_ops_v1\\run_short_gate.py": {
+      "sha256": "7f1bb6b292cc872d55388f5835e20a61a30db902a8d2bbaf6c5285c49b23a767",
+      "bytes": 15101
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\family_ops_v1\\test_family_operations.py": {
+      "sha256": "128a2ec972e6e165dd5aa215228441976f8661a4b8e7cd9d60c316e7fc1bff5e",
+      "bytes": 9954
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\family_ops_v1\\test_short_gate.py": {
+      "sha256": "64137046f3a6e89d487c570c1caf50f6a748af39c8461ba272d0984779e972f5",
+      "bytes": 7225
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\coupling_policy.json": {
+      "sha256": "2e17d39cd0922a8ece62ea0dc1fc73b03f971d50207b46b3d4df3a34f843830f",
+      "bytes": 1742
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\branch_manifest.json": {
+      "sha256": "41243d6acf2ad36a1dcf907a54e9efe5d5930008eb10187ad86d921e09bdf017",
+      "bytes": 7843
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\01_sources\\donor_native\\snapshot_manifest.json": {
+      "sha256": "94e8bce67e46f6a1a33ae09ed05d955827a714e43450828635e0c0dc830c47e9",
+      "bytes": 1012342
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\03_cases\\configs\\bdf2_time_320_12cycles_bounded.json": {
+      "sha256": "4e943bd5b630fdad7bed715849619026735488bb48a0de9bb01fb8988b42ac81",
+      "bytes": 1532
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\transactional_aero\\run_native_probe.py": {
+      "sha256": "871b8c319df3044d1153145c5d22bbf2337f8e888ad9c40666b45545ff4b5632",
+      "bytes": 16358
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\transactional_aero\\test_probe_contract.py": {
+      "sha256": "04a87f01a1352acf441435ae097dcffef902dc1d006f433b22e0641454858794",
+      "bytes": 1590
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\transactional_aero\\test_transactional_aero.py": {
+      "sha256": "421f672660f6f643b878e0f3005f99184403a37e996646b3c90b2ad2269e00fb",
+      "bytes": 15265
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\transactional_aero\\transactional_aero.py": {
+      "sha256": "23ed33b329008299d254d7ce14b0eea10c5e5d06558f983615e4433ad94a04fd",
+      "bytes": 24954
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\structural_interface\\fixed_rig_interface.py": {
+      "sha256": "fe865a14f246b934d425db41cd74a1902fefbe0651d274ce7388bf9021b6f4f1",
+      "bytes": 16711
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\structural_interface\\test_fixed_rig_interface.py": {
+      "sha256": "438d1721680d8fd28c7924df777075b46c6c3328c718c39696aedf04e5fee008",
+      "bytes": 17620
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\coupling_controller\\implicit_interval.py": {
+      "sha256": "5d57156c93502c487834d7a3cfd72550f875432cbb3a7f28125c4e7423e56b07",
+      "bytes": 19922
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\coupling_controller\\test_implicit_interval.py": {
+      "sha256": "a7a6c3aa1ee87482599d91c91b2eb7f3521112c5e0ea574f0c671ad88a9ff106",
+      "bytes": 19390
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\coupled_backend.py": {
+      "sha256": "8a92aa0e8bac17ae56dfd75f4837baed9448ac7de3a534cec4402d664340e21a",
+      "bytes": 22864
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\family_ops_v1\\host_copy_receipt.json": {
+      "sha256": "7c7343b141fa5bed0901a0d0e841d59a348503fc8c68ff2ea43849da07397092",
+      "bytes": 612
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v1\\structure_component\\guard_utils.py": {
+      "sha256": "bf13a0d31192ae43f2e0fa8ec7c1347d6a2ae44b54c25b52e5d2d67d7faf8d22",
+      "bytes": 4542
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v1\\structure_component\\guarded_session.py": {
+      "sha256": "ae391b5db2ccf2255ede8daadcefa84aaf020b61379cc0ae9ac2a22d9b588029",
+      "bytes": 2398
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v1\\structure_component\\guarded_worker.py": {
+      "sha256": "23d93bb5ada450f976638458c9ccf77d9bc24f5197b2efde001c2b10490f59ee",
+      "bytes": 9251
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v1\\structure_component\\run_replay.py": {
+      "sha256": "207fe23459f4f95a1796a0e96e91667b6fca4983c9ac613bf2fa2636db02f93c",
+      "bytes": 9379
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v1\\structure_component\\test_guard_utils.py": {
+      "sha256": "f3898b438ec8b24c6a1825aa8d63b9bee11f162523aac864ac49faf76323fd64",
+      "bytes": 2946
+    }
+  },
+  "resolvedConfig": {
+    "schema": "rineng-experimental-bdf2-native-v4-short-cache",
+    "case_dat": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\experimental_bdf2\\v4\\runtime_revision\\03_cases\\native_inputs\\S6_C1_baseline\\case.dat",
+    "frequency_hz": 25.0,
+    "flap_amplitude_deg": 55.0,
+    "twist_amplitude_deg": 24.0,
+    "twist_phase_deg": 90.0,
+    "membrane_flexibility": 0.35,
+    "stiffness_scale": 4.285714285714286,
+    "effective_beam_thickness_m": 0.001,
+    "user_film_material": "polyimide",
+    "user_film_thickness_m": 2.5e-05,
+    "native_dt_s": 0.001,
+    "steps_per_cycle": 320,
+    "duration_s": 0.4,
+    "cycle_count": 3,
+    "span_panels": 20,
+    "chord_panels": 8,
+    "beam_elements": 10,
+    "structural_substeps": 4,
+    "wake_horizon_s": 0.064,
+    "wake_periods": 2,
+    "wake_marker_velocity_world_mps": [
+      0.0,
+      0.0,
+      -2.0
+    ],
+    "physical_ambient_world_mps": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "quaternion_body_to_world": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "rig_origin_to_reference_body_m": [
+      0,
+      0,
+      0
+    ],
+    "position_world_m": [
+      0,
+      0,
+      0.2
+    ],
+    "shared_root_x_mm": 0,
+    "shared_root_y_mm": 0,
+    "rig_mount_height_m": 0.025,
+    "gravity_mps2": 9.80665,
+    "method_branch": "experimental_bdf2_native_pair_all_ring_influences_v3",
+    "geometry_branch": "live_effective_beam_z",
+    "storage_branch": "bounded_adjacent_native",
+    "implementation_branch": "fixed_port",
+    "diagnostics_stride": 20,
+    "wake_output_stride": 1,
+    "wall_budget_s": 3600.0,
+    "resolved_native_dt_s": 0.000125,
+    "resolved_structural_dt_s": 3.125e-05,
+    "resolved_duration_s": 0.12,
+    "num_intervals": 960,
+    "num_frames": 961,
+    "max_wake_rows": 640,
+    "resolved_wake_horizon_s": 0.08,
+    "structural_model": "empirical-effective-uniform-beam; retained Z interface",
+    "film_hardware_facts_consumed_by_constitutive_law": false,
+    "saved_rods_consumed_by_constitutive_law": false,
+    "vehicle_fixed": true,
+    "free_body_integration": false,
+    "controller_enabled": false,
+    "potential_flow_with_imposed_marker_transport": true,
+    "temporal_algorithm_branch": "experimental-causal-bdf2-local-aero-derivatives-runtime-v3",
+    "temporal_startup": "native zero movement at n0; backward first-order movement at n1; Gamma first-order at n0/n1",
+    "full_coupled_second_order_qualified": false,
+    "runtime_implementation_branch": "short-D-fresh-per-run-cache-v4"
+  },
+  "numericalCouplingPolicyPath": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3\\coupling_policy.json",
+  "numericalCouplingPolicySha256": "2e17d39cd0922a8ece62ea0dc1fc73b03f971d50207b46b3d4df3a34f843830f",
+  "requestedFullResearchIntervals": 960,
+  "requestedExecutedIntervals": 960,
+  "requestedFullResearchDurationS": 0.12,
+  "requestedExecutedDurationS": 0.12,
+  "explicitLimitedPrefix": false,
+  "scope": "full requested coupled native research horizon",
+  "fourQuarterCheckpointReplayIndicesRequested": [
+    0,
+    320
+  ],
+  "forceAuthority": "unchanged native dimensional independent wing panel loads; six signed components retained",
+  "coupling": "same-time endpoint trials; four actual native structural quarters with linearly interpolated generalized endpoint loads",
+  "acceptedWakeExportStride": 20,
+  "trialWakeGeometryExport": false,
+  "internalNativeWakeRowLimit": 640,
+  "physicalModelParametersChanged": false,
+  "nativePositiveStructuralConvergenceFlagAvailable": false,
+  "endpointClockPolicy": "integer native quarter-step times native structural dt; committed map uses actual recorded timestamp",
+  "priorV2NativeEquivalenceInherited": false,
+  "numericalRuntimeRoot": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\v3",
+  "originalConfigurationWallBudgetS": 3600.0,
+  "effectiveOperationalWallBudgetS": 7200.0,
+  "operationalWallBudgetOverrideS": 7200.0,
+  "operationalOverrideScope": "Elapsed host wall-time abort guard only; physical model, native numerical kernels and numerical acceptance policy unchanged",
+  "nativeConvergenceEstablished": false,
+  "physicalValidationEstablished": false,
+  "fullCoupledSecondOrderEstablished": false,
+  "PI_CFRPMembraneQualified": false,
+  "globalOwnershipAndResourceAdmission": "external retained driver responsibility",
+  "endedUtc": "2026-10-15T17:44:16.101967+00:00",
+  "elapsedWallS": 0.054034899978432804,
+  "metrics": {
+    "acceptedPhysicalIntervals": 0,
+    "acceptedRecordedFrames": 0,
+    "requestedExecutedIntervals": 960,
+    "requestedFullResearchIntervals": 960,
+    "acceptedDurationS": 0.0,
+    "explicitLimitedPrefix": false,
+    "completeRequestedExecutedHorizon": false,
+    "completeFullResearchHorizon": false,
+    "successfulFourQuarterReplayProbeIndices": [],
+    "trialEvidenceEvents": 0,
+    "acceptedEndpointCouplingIterations": [],
+    "maximumAcceptedEndpointCouplingIterations": null,
+    "nativeConvergenceEstablished": false,
+    "temporalRefinementEstablished": false,
+    "nativeFSIStabilityEstablished": false,
+    "physicalValidationEstablished": false,
+    "aerodynamicTransactionDiagnostics": null
+  },
+  "failure": {
+    "type": "FileNotFoundError",
+    "message": "[Errno 2] No such file or directory: 'D:\\\\A_paper_revision_RIE\\\\Simulation_Refinement_20261015\\\\coupling_refinement\\\\family_ops_v1\\\\runs\\\\shortgateops1_20261015T174415Z_db6769bcb2bf47afacbe3eb9bd15b0c9\\\\coupled320_three_cycles_fresh_7200s_c417661728344b0796aa4b2751621351\\\\raw_outputs\\\\accepted_frames.jsonl.gz'",
+    "traceback": "Traceback (most recent call last):\n  File \"D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\family_ops_v1\\coupled_backend_ops.py\", line 230, in run\n    with gzip.open(output / \"raw_outputs/accepted_frames.jsonl.gz\", \"wt\", encoding=\"utf-8\", compresslevel=1) as accepted_stream, \\\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python313\\Lib\\gzip.py\", line 66, in open\n    binary_file = GzipFile(filename, gz_mode, compresslevel)\n  File \"C:\\Python313\\Lib\\gzip.py\", line 203, in __init__\n    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')\n                               ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\A_paper_revision_RIE\\\\Simulation_Refinement_20261015\\\\coupling_refinement\\\\family_ops_v1\\\\runs\\\\shortgateops1_20261015T174415Z_db6769bcb2bf47afacbe3eb9bd15b0c9\\\\coupled320_three_cycles_fresh_7200s_c417661728344b0796aa4b2751621351\\\\raw_outputs\\\\accepted_frames.jsonl.gz'\n",
+    "attachedFailureEvidence": null,
+    "lastAttemptedStructuralInterval": null,
+    "lastControllerResult": null,
+    "lastAcceptedNativeStates": null,
+    "lastAcceptedGeneralizedLoads": null,
+    "aerodynamicTransactionDiagnostics": null
+  },
+  "workerOwnership": null,
+  "outputs": {
+    "case.json": {
+      "sha256": "d1b0240549bb0780e46c1a9117d9e1cb539af53ae40701727fa358162981a108",
+      "bytes": 1531
+    },
+    "resolved_config.json": {
+      "sha256": "08ce8cf87187d69ea592a812b3341e81b449894dd28b2c11ef459a4db1259e61",
+      "bytes": 2427
+    },
+    "failure.json": {
+      "sha256": "d378ca1232258e59f3800b2d955b83426d540588985b94c43f4b64358d2fe486",
+      "bytes": 1746
+    },
+    "metrics.json": {
+      "sha256": "69fd07aac271021d391a1cb93d266fca2e8534d8d08a61fc57630bb89d3dc91f",
+      "bytes": 698
+    }
+  }
+}

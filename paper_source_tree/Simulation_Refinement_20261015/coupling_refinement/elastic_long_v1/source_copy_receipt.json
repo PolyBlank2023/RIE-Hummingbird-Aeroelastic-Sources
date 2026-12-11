@@ -1,0 +1,18 @@
+{
+  "admissionSource": {
+    "sha256": "41532e84b0c81f459a135bb45d6987be6212ad0f789eae3bc7b1e0c01f2e41f2",
+    "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\run_candidate.py"
+  },
+  "nativeLaunched": false,
+  "frozenOriginalReadiness": {
+    "sha256": "3a2ec8f963740911e501231a978495d21429026ee1fde37c8d14ad6fb91b95ae",
+    "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\source_readiness.json"
+  },
+  "schema": "elastic-velocity-long-wrapper-source-basis-v1",
+  "backend": {
+    "sha256": "a8fd6d9527411bbf744e14a39bedfff18be493325e9e5853b62de13314bcbed9",
+    "preservedCopy": "provenance/coupled_backend_elastic.py.original",
+    "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\elastic_velocity_v1\\coupled_backend_elastic.py"
+  },
+  "implementation": "External new host-only wrapper calls exact original backend; no numerical/runtime source copy is executed"
+}

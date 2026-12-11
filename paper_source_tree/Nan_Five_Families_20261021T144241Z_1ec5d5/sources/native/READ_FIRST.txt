@@ -1,0 +1,54 @@
+Five-family current native geometry-trend study — independent source packet
+
+Dry default:
+  D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe -B sources/native/run_study.py
+Explicit retained execution (parent queue only, after actual CFD closure):
+  D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe -B sources/native/run_study.py --launch
+Optional fresh-control-only selection: --only-control --launch
+Continuation uses --completed-campaign <this-study/runs/s_...> plus an actual
+closed terminal receipt, never an old PID, partial state or existing container.
+
+All original data/sources stay read-only. The first fresh case has byte-identical
+baseline DAT and all original physical inputs. Its 1,921 full recorded physical
+frames and 7,681 accepted quarter rows are compared against the actual closed
+three-cycle elastic-velocity control using the original 1e-12 absolute and
+1e-10 relative tolerances. No altered geometry may follow a failed control.
+
+Every case retains 640 intervals/cycle, three cycles, 20x8 panels per wing,
+four actual SHARPy structural quarters, two retained wake periods and the frozen
+same-time coupling residual criteria. PteraSoftware joint signed panel loads,
+actual full geometry/elastic rates, all trials and all 18 signed pair/left/right
+force and moment channels are written under this study's new runs folder.
+
+The existing prescribed bulge beta is assigned the published assembly angle.
+That numerical mapping does not reproduce experimentally identified slackness,
+film/rod constitutive properties, passive twist or measured kinematics. Rounded
+published area and actual polygon area stay distinct; no lift/area correction
+or force tuning is applied. These three-cycle trends do not establish settled
+ranking, physical accuracy, experimental confidence intervals or an optimum.
+The imposed motion stays at the current baseline +/-55-degree stroke and
++/-24-degree prescribed feathering. Physical ambient velocity remains zero;
+the separate imposed wake-marker convection is WORLD (0,0,-2) m/s. These are
+retained simulator assumptions, not recovered experimental wing kinematics.
+
+Native execution waits for the actual retained exit of all three aggregate
+Fluent drivers, every launched solver owner to release, fresh Fluent process
+absence, no SHARPy container, and exclusive original native leases. Scientific
+CFD failures remain failures; their safe resource closure is sufficient here.
+Admission floors are 8 GiB physical, 6 GiB commit and 50 GiB free D:; the original
+16 GiB live storage-abort reserve remains. Each case uses fresh short-D cache
+paths, host Numba four threads/BLAS one and one pinned SHARPy worker (one thread).
+No foreign process/container is attached, stopped, restarted or resumed.
+
+Closed nine-case runs took 2.921–3.179 hours/case (median 3.139 h), with accepted
+and trial raw gzip outputs about 4.293–4.587 GiB/case. This is a rough forecast,
+not a runtime guarantee: geometry/coupling iterations differ. All 29 cases may
+exceed presently available D: storage. The 50 GiB per-case floor can stop the
+sequence cleanly between cases; stopped_resource is not all-case completion.
+Outputs are not deleted or thinned. Failed actual cases stop without retries.
+
+Surgical source provenance is in copy_journal.json. Backend loops and original
+analysis arithmetic are inherited. check_source.py uses actual frozen geometry
+and a mocked immutable frame container, not aerodynamic or structural solves.
+SOURCE_READY.json is published only after all focused checks and actual dry CLI
+return successfully. Its nativeExecuted=false describes source preparation.

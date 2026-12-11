@@ -1,0 +1,1277 @@
+{
+  "simulator": "Hummingbird Robot Wing Simulator",
+  "exportedAt": "2026-09-23T00:00:00.000Z",
+  "model": {
+    "version": "0.1.0",
+    "shapeMode": "curve",
+    "wingGap": 0.03,
+    "structure": {
+      "enabled": true,
+      "defaultDiameterM": 0.0008,
+      "carbonDensityKgM3": 1600,
+      "manualBars": [
+        {
+          "id": "bar-1",
+          "label": "Inner stiffener",
+          "start": {
+            "spanFraction": 0.11002297709940421,
+            "chordFraction": 0.27172536868620883
+          },
+          "end": {
+            "spanFraction": 0.3533211714147889,
+            "chordFraction": 0.9685675541066058
+          },
+          "diameterM": 0.0008
+        },
+        {
+          "id": "bar-2",
+          "label": "Outer stiffener",
+          "start": {
+            "spanFraction": 0.1347389855402626,
+            "chordFraction": 0.2322606957634913
+          },
+          "end": {
+            "spanFraction": 0.5618624586038711,
+            "chordFraction": 0.9554683211441012
+          },
+          "diameterM": 0.0008
+        },
+        {
+          "id": "bar-3",
+          "label": "CF Bar 3",
+          "start": {
+            "spanFraction": 0.15559310388792189,
+            "chordFraction": 0.18612673674886024
+          },
+          "end": {
+            "spanFraction": 0.707841364821853,
+            "chordFraction": 0.9034592858781377
+          },
+          "diameterM": 0.0008
+        },
+        {
+          "id": "bar-4",
+          "label": "CF Bar 4",
+          "start": {
+            "spanFraction": 0.1671787482393968,
+            "chordFraction": 0.12360030050166962
+          },
+          "end": {
+            "spanFraction": 0.8684954326514935,
+            "chordFraction": 0.6944701754425334
+          },
+          "diameterM": 0.0008
+        },
+        {
+          "id": "bar-5",
+          "label": "CF Bar 5",
+          "start": {
+            "spanFraction": 0.08298985015949972,
+            "chordFraction": 0.29902170057144306
+          },
+          "end": {
+            "spanFraction": 0.19961848501040882,
+            "chordFraction": 0.9597362695651558
+          },
+          "diameterM": 0.0008
+        }
+      ]
+    },
+    "points": {
+      "U0": {
+        "x": 0,
+        "y": 0,
+        "lockedRootX": true
+      },
+      "U1": {
+        "x": 0.023333333333333334,
+        "y": 0
+      },
+      "U2": {
+        "x": 0.05600000000000001,
+        "y": 0
+      },
+      "U3": {
+        "x": 0.105,
+        "y": 0
+      },
+      "L0": {
+        "x": 0,
+        "y": -0.025,
+        "lockedRootX": true
+      },
+      "L1": {
+        "x": 0.03263283333333333,
+        "y": -0.030439
+      },
+      "L2": {
+        "x": 0.08081616666666668,
+        "y": -0.022119
+      },
+      "L3": {
+        "x": 0.105,
+        "y": -0.004
+      }
+    },
+    "constraints": {
+      "minX": -0.06,
+      "maxX": 0.16,
+      "minY": -0.05,
+      "maxY": 0.05
+    }
+  },
+  "metrics": {
+    "halfWingAreaM2": 0.0022093436271063346,
+    "fullWingAreaM2": 0.004418687254212669,
+    "semiSpanM": 0.105,
+    "aerodynamicSpanM": 0.21,
+    "totalTipToTipSpanM": 0.24,
+    "rootChordM": 0.025,
+    "tipChordM": 0.004,
+    "meanChordM": 0.021041367877203187,
+    "aspectRatio": 9.98033973958128,
+    "taperRatio": 0.16,
+    "centroidM": {
+      "x": 0.044335750889114844,
+      "y": -0.011458944793117355
+    },
+    "chordData": [
+      {
+        "x": 0,
+        "upper": 0,
+        "lower": -0.025,
+        "chord": 0.025
+      },
+      {
+        "x": 0.0008823529411764705,
+        "upper": 0,
+        "lower": -0.025142655571036343,
+        "chord": 0.025142655571036343
+      },
+      {
+        "x": 0.001764705882352941,
+        "upper": 0,
+        "lower": -0.025277897171685205,
+        "chord": 0.025277897171685205
+      },
+      {
+        "x": 0.0026470588235294116,
+        "upper": 0,
+        "lower": -0.02540590641064934,
+        "chord": 0.02540590641064934
+      },
+      {
+        "x": 0.003529411764705882,
+        "upper": 0,
+        "lower": -0.025526855915982315,
+        "chord": 0.025526855915982315
+      },
+      {
+        "x": 0.004411764705882353,
+        "upper": 0,
+        "lower": -0.025640245068081977,
+        "chord": 0.025640245068081977
+      },
+      {
+        "x": 0.005294117647058823,
+        "upper": 0,
+        "lower": -0.025746618750260054,
+        "chord": 0.025746618750260054
+      },
+      {
+        "x": 0.006176470588235294,
+        "upper": 0,
+        "lower": -0.025846456576688118,
+        "chord": 0.025846456576688118
+      },
+      {
+        "x": 0.007058823529411764,
+        "upper": 0,
+        "lower": -0.025939896394819036,
+        "chord": 0.025939896394819036
+      },
+      {
+        "x": 0.007941176470588234,
+        "upper": 0,
+        "lower": -0.02602706942543485,
+        "chord": 0.02602706942543485
+      },
+      {
+        "x": 0.008823529411764706,
+        "upper": 0,
+        "lower": -0.026107805267382017,
+        "chord": 0.026107805267382017
+      },
+      {
+        "x": 0.009705882352941177,
+        "upper": 0,
+        "lower": -0.026182085768177044,
+        "chord": 0.026182085768177044
+      },
+      {
+        "x": 0.010588235294117647,
+        "upper": 0,
+        "lower": -0.02625049684308261,
+        "chord": 0.02625049684308261
+      },
+      {
+        "x": 0.011470588235294118,
+        "upper": 0,
+        "lower": -0.026313143849323397,
+        "chord": 0.026313143849323397
+      },
+      {
+        "x": 0.012352941176470587,
+        "upper": 0,
+        "lower": -0.026370127116089857,
+        "chord": 0.026370127116089857
+      },
+      {
+        "x": 0.013235294117647059,
+        "upper": 0,
+        "lower": -0.026421542172499625,
+        "chord": 0.026421542172499625
+      },
+      {
+        "x": 0.014117647058823528,
+        "upper": 0,
+        "lower": -0.026467479961308885,
+        "chord": 0.026467479961308885
+      },
+      {
+        "x": 0.015,
+        "upper": 0,
+        "lower": -0.026507671439903253,
+        "chord": 0.026507671439903253
+      },
+      {
+        "x": 0.01588235294117647,
+        "upper": 0,
+        "lower": -0.026542392561491164,
+        "chord": 0.026542392561491164
+      },
+      {
+        "x": 0.01676470588235294,
+        "upper": 0,
+        "lower": -0.026571909901987906,
+        "chord": 0.026571909901987906
+      },
+      {
+        "x": 0.01764705882352941,
+        "upper": 0,
+        "lower": -0.026596296325998407,
+        "chord": 0.026596296325998407
+      },
+      {
+        "x": 0.018529411764705885,
+        "upper": 0,
+        "lower": -0.026615621082236196,
+        "chord": 0.026615621082236196
+      },
+      {
+        "x": 0.019411764705882354,
+        "upper": 0,
+        "lower": -0.02662994994343918,
+        "chord": 0.02662994994343918
+      },
+      {
+        "x": 0.020294117647058824,
+        "upper": 0,
+        "lower": -0.0266393453376515,
+        "chord": 0.0266393453376515
+      },
+      {
+        "x": 0.021176470588235293,
+        "upper": 0,
+        "lower": -0.02664386647137837,
+        "chord": 0.02664386647137837
+      },
+      {
+        "x": 0.022058823529411766,
+        "upper": 0,
+        "lower": -0.02664356944508221,
+        "chord": 0.02664356944508221
+      },
+      {
+        "x": 0.022941176470588236,
+        "upper": 0,
+        "lower": -0.026638327340465045,
+        "chord": 0.026638327340465045
+      },
+      {
+        "x": 0.023823529411764705,
+        "upper": 0,
+        "lower": -0.026628200104141474,
+        "chord": 0.026628200104141474
+      },
+      {
+        "x": 0.024705882352941175,
+        "upper": 0,
+        "lower": -0.026613420356094618,
+        "chord": 0.026613420356094618
+      },
+      {
+        "x": 0.025588235294117648,
+        "upper": 0,
+        "lower": -0.02659403177028029,
+        "chord": 0.02659403177028029
+      },
+      {
+        "x": 0.026470588235294117,
+        "upper": 0,
+        "lower": -0.02657007543520279,
+        "chord": 0.02657007543520279
+      },
+      {
+        "x": 0.027352941176470587,
+        "upper": 0,
+        "lower": -0.026541589928346838,
+        "chord": 0.026541589928346838
+      },
+      {
+        "x": 0.028235294117647056,
+        "upper": 0,
+        "lower": -0.026508611385543487,
+        "chord": 0.026508611385543487
+      },
+      {
+        "x": 0.02911764705882353,
+        "upper": 0,
+        "lower": -0.026471173565504942,
+        "chord": 0.026471173565504942
+      },
+      {
+        "x": 0.03,
+        "upper": 0,
+        "lower": -0.026429307909744695,
+        "chord": 0.026429307909744695
+      },
+      {
+        "x": 0.03088235294117647,
+        "upper": 0,
+        "lower": -0.026383043598081968,
+        "chord": 0.026383043598081968
+      },
+      {
+        "x": 0.03176470588235294,
+        "upper": 0,
+        "lower": -0.02633240759991329,
+        "chord": 0.02633240759991329
+      },
+      {
+        "x": 0.03264705882352941,
+        "upper": 0,
+        "lower": -0.02627742472141857,
+        "chord": 0.02627742472141857
+      },
+      {
+        "x": 0.03352941176470588,
+        "upper": 0,
+        "lower": -0.026218117648854712,
+        "chord": 0.026218117648854712
+      },
+      {
+        "x": 0.03441176470588235,
+        "upper": 0,
+        "lower": -0.02615449683040018,
+        "chord": 0.02615449683040018
+      },
+      {
+        "x": 0.03529411764705882,
+        "upper": 0,
+        "lower": -0.026086369475793708,
+        "chord": 0.026086369475793708
+      },
+      {
+        "x": 0.03617647058823529,
+        "upper": 0,
+        "lower": -0.02601397863236784,
+        "chord": 0.02601397863236784
+      },
+      {
+        "x": 0.03705882352941177,
+        "upper": 0,
+        "lower": -0.025937338214632392,
+        "chord": 0.025937338214632392
+      },
+      {
+        "x": 0.037941176470588235,
+        "upper": 0,
+        "lower": -0.02585646019194657,
+        "chord": 0.02585646019194657
+      },
+      {
+        "x": 0.03882352941176471,
+        "upper": 0,
+        "lower": -0.025771354609058772,
+        "chord": 0.025771354609058772
+      },
+      {
+        "x": 0.039705882352941174,
+        "upper": 0,
+        "lower": -0.025682029603500096,
+        "chord": 0.025682029603500096
+      },
+      {
+        "x": 0.04058823529411765,
+        "upper": 0,
+        "lower": -0.025588491419885635,
+        "chord": 0.025588491419885635
+      },
+      {
+        "x": 0.04147058823529411,
+        "upper": 0,
+        "lower": -0.02549074442116827,
+        "chord": 0.02549074442116827
+      },
+      {
+        "x": 0.042352941176470586,
+        "upper": 0,
+        "lower": -0.02538879109688033,
+        "chord": 0.02538879109688033
+      },
+      {
+        "x": 0.04323529411764705,
+        "upper": 0,
+        "lower": -0.02528263206838961,
+        "chord": 0.02528263206838961
+      },
+      {
+        "x": 0.04411764705882353,
+        "upper": 0,
+        "lower": -0.025172266091187223,
+        "chord": 0.025172266091187223
+      },
+      {
+        "x": 0.045,
+        "upper": 0,
+        "lower": -0.025057690054216125,
+        "chord": 0.025057690054216125
+      },
+      {
+        "x": 0.04588235294117647,
+        "upper": 0,
+        "lower": -0.024938898976240017,
+        "chord": 0.024938898976240017
+      },
+      {
+        "x": 0.04676470588235294,
+        "upper": 0,
+        "lower": -0.024815885999244055,
+        "chord": 0.024815885999244055
+      },
+      {
+        "x": 0.04764705882352941,
+        "upper": 0,
+        "lower": -0.024688642378849514,
+        "chord": 0.024688642378849514
+      },
+      {
+        "x": 0.048529411764705876,
+        "upper": 0,
+        "lower": -0.024557157471716082,
+        "chord": 0.024557157471716082
+      },
+      {
+        "x": 0.04941176470588235,
+        "upper": 0,
+        "lower": -0.024421418719896233,
+        "chord": 0.024421418719896233
+      },
+      {
+        "x": 0.050294117647058816,
+        "upper": 0,
+        "lower": -0.024281311083983747,
+        "chord": 0.024281311083983747
+      },
+      {
+        "x": 0.051176470588235295,
+        "upper": 0,
+        "lower": -0.024136790103934075,
+        "chord": 0.024136790103934075
+      },
+      {
+        "x": 0.05205882352941176,
+        "upper": 0,
+        "lower": -0.023987960380389237,
+        "chord": 0.023987960380389237
+      },
+      {
+        "x": 0.052941176470588235,
+        "upper": 0,
+        "lower": -0.023834800792395944,
+        "chord": 0.023834800792395944
+      },
+      {
+        "x": 0.0538235294117647,
+        "upper": 0,
+        "lower": -0.023677288160003945,
+        "chord": 0.023677288160003945
+      },
+      {
+        "x": 0.054705882352941174,
+        "upper": 0,
+        "lower": -0.02351539720705413,
+        "chord": 0.02351539720705413
+      },
+      {
+        "x": 0.05558823529411764,
+        "upper": 0,
+        "lower": -0.023349100520322404,
+        "chord": 0.023349100520322404
+      },
+      {
+        "x": 0.05647058823529411,
+        "upper": 0,
+        "lower": -0.023178368504893725,
+        "chord": 0.023178368504893725
+      },
+      {
+        "x": 0.05735294117647059,
+        "upper": 0,
+        "lower": -0.023003169335628154,
+        "chord": 0.023003169335628154
+      },
+      {
+        "x": 0.05823529411764706,
+        "upper": 0,
+        "lower": -0.022823468904566983,
+        "chord": 0.022823468904566983
+      },
+      {
+        "x": 0.05911764705882353,
+        "upper": 0,
+        "lower": -0.02263923076411315,
+        "chord": 0.02263923076411315
+      },
+      {
+        "x": 0.06,
+        "upper": 0,
+        "lower": -0.02245041606580507,
+        "chord": 0.02245041606580507
+      },
+      {
+        "x": 0.06088235294117647,
+        "upper": 0,
+        "lower": -0.022256983494486852,
+        "chord": 0.022256983494486852
+      },
+      {
+        "x": 0.06176470588235294,
+        "upper": 0,
+        "lower": -0.022058889197661042,
+        "chord": 0.022058889197661042
+      },
+      {
+        "x": 0.06264705882352942,
+        "upper": 0,
+        "lower": -0.02185603856226621,
+        "chord": 0.02185603856226621
+      },
+      {
+        "x": 0.06352941176470588,
+        "upper": 0,
+        "lower": -0.02164811919709298,
+        "chord": 0.02164811919709298
+      },
+      {
+        "x": 0.06441176470588235,
+        "upper": 0,
+        "lower": -0.02143537348600294,
+        "chord": 0.02143537348600294
+      },
+      {
+        "x": 0.06529411764705882,
+        "upper": 0,
+        "lower": -0.021217745438235444,
+        "chord": 0.021217745438235444
+      },
+      {
+        "x": 0.0661764705882353,
+        "upper": 0,
+        "lower": -0.020995176032782285,
+        "chord": 0.020995176032782285
+      },
+      {
+        "x": 0.06705882352941175,
+        "upper": 0,
+        "lower": -0.020767603109040383,
+        "chord": 0.020767603109040383
+      },
+      {
+        "x": 0.06794117647058823,
+        "upper": 0,
+        "lower": -0.02053496125028979,
+        "chord": 0.02053496125028979
+      },
+      {
+        "x": 0.0688235294117647,
+        "upper": 0,
+        "lower": -0.02029718165957194,
+        "chord": 0.02029718165957194
+      },
+      {
+        "x": 0.06970588235294117,
+        "upper": 0,
+        "lower": -0.020054192027508865,
+        "chord": 0.020054192027508865
+      },
+      {
+        "x": 0.07058823529411765,
+        "upper": 0,
+        "lower": -0.019805916391566758,
+        "chord": 0.019805916391566758
+      },
+      {
+        "x": 0.0714705882352941,
+        "upper": 0,
+        "lower": -0.01955203259711481,
+        "chord": 0.01955203259711481
+      },
+      {
+        "x": 0.07235294117647058,
+        "upper": 0,
+        "lower": -0.019292376763613457,
+        "chord": 0.019292376763613457
+      },
+      {
+        "x": 0.07323529411764705,
+        "upper": 0,
+        "lower": -0.01902715194999412,
+        "chord": 0.01902715194999412
+      },
+      {
+        "x": 0.07411764705882354,
+        "upper": 0,
+        "lower": -0.018756263958021355,
+        "chord": 0.018756263958021355
+      },
+      {
+        "x": 0.075,
+        "upper": 0,
+        "lower": -0.018479613964276394,
+        "chord": 0.018479613964276394
+      },
+      {
+        "x": 0.07588235294117647,
+        "upper": 0,
+        "lower": -0.018197098306566756,
+        "chord": 0.018197098306566756
+      },
+      {
+        "x": 0.07676470588235294,
+        "upper": 0,
+        "lower": -0.017908608256305386,
+        "chord": 0.017908608256305386
+      },
+      {
+        "x": 0.07764705882352942,
+        "upper": 0,
+        "lower": -0.01761371178950834,
+        "chord": 0.01761371178950834
+      },
+      {
+        "x": 0.07852941176470588,
+        "upper": 0,
+        "lower": -0.017312123217540512,
+        "chord": 0.017312123217540512
+      },
+      {
+        "x": 0.07941176470588235,
+        "upper": 0,
+        "lower": -0.017004152650615913,
+        "chord": 0.017004152650615913
+      },
+      {
+        "x": 0.08029411764705882,
+        "upper": 0,
+        "lower": -0.016689665363838285,
+        "chord": 0.016689665363838285
+      },
+      {
+        "x": 0.0811764705882353,
+        "upper": 0,
+        "lower": -0.016368519976410582,
+        "chord": 0.016368519976410582
+      },
+      {
+        "x": 0.08205882352941175,
+        "upper": 0,
+        "lower": -0.016040568100305748,
+        "chord": 0.016040568100305748
+      },
+      {
+        "x": 0.08294117647058823,
+        "upper": 0,
+        "lower": -0.015704668047267317,
+        "chord": 0.015704668047267317
+      },
+      {
+        "x": 0.0838235294117647,
+        "upper": 0,
+        "lower": -0.015361518050220272,
+        "chord": 0.015361518050220272
+      },
+      {
+        "x": 0.08470588235294117,
+        "upper": 0,
+        "lower": -0.015010999390461304,
+        "chord": 0.015010999390461304
+      },
+      {
+        "x": 0.08558823529411765,
+        "upper": 0,
+        "lower": -0.014652926878722916,
+        "chord": 0.014652926878722916
+      },
+      {
+        "x": 0.0864705882352941,
+        "upper": 0,
+        "lower": -0.014286462250163072,
+        "chord": 0.014286462250163072
+      },
+      {
+        "x": 0.08735294117647059,
+        "upper": 0,
+        "lower": -0.013911299966214171,
+        "chord": 0.013911299966214171
+      },
+      {
+        "x": 0.08823529411764706,
+        "upper": 0,
+        "lower": -0.013527875924728466,
+        "chord": 0.013527875924728466
+      },
+      {
+        "x": 0.08911764705882354,
+        "upper": 0,
+        "lower": -0.013135956988379204,
+        "chord": 0.013135956988379204
+      },
+      {
+        "x": 0.09,
+        "upper": 0,
+        "lower": -0.012734066811923867,
+        "chord": 0.012734066811923867
+      },
+      {
+        "x": 0.09088235294117647,
+        "upper": 0,
+        "lower": -0.012322643133093454,
+        "chord": 0.012322643133093454
+      },
+      {
+        "x": 0.09176470588235294,
+        "upper": 0,
+        "lower": -0.011901823525817522,
+        "chord": 0.011901823525817522
+      },
+      {
+        "x": 0.09264705882352942,
+        "upper": 0,
+        "lower": -0.011470265080923515,
+        "chord": 0.011470265080923515
+      },
+      {
+        "x": 0.09352941176470587,
+        "upper": 0,
+        "lower": -0.011027617607812972,
+        "chord": 0.011027617607812972
+      },
+      {
+        "x": 0.09441176470588235,
+        "upper": 0,
+        "lower": -0.0105744770718376,
+        "chord": 0.0105744770718376
+      },
+      {
+        "x": 0.09529411764705882,
+        "upper": 0,
+        "lower": -0.010108762697764964,
+        "chord": 0.010108762697764964
+      },
+      {
+        "x": 0.0961764705882353,
+        "upper": 0,
+        "lower": -0.009630927963356272,
+        "chord": 0.009630927963356272
+      },
+      {
+        "x": 0.09705882352941175,
+        "upper": 0,
+        "lower": -0.009140644991139221,
+        "chord": 0.009140644991139221
+      },
+      {
+        "x": 0.09794117647058823,
+        "upper": 0,
+        "lower": -0.008635694722916764,
+        "chord": 0.008635694722916764
+      },
+      {
+        "x": 0.0988235294117647,
+        "upper": 0,
+        "lower": -0.008117746282469746,
+        "chord": 0.008117746282469746
+      },
+      {
+        "x": 0.09970588235294117,
+        "upper": 0,
+        "lower": -0.007582865442604422,
+        "chord": 0.007582865442604422
+      },
+      {
+        "x": 0.10058823529411763,
+        "upper": 0,
+        "lower": -0.007033580312011761,
+        "chord": 0.007033580312011761
+      },
+      {
+        "x": 0.10147058823529412,
+        "upper": 0,
+        "lower": -0.006465348064041241,
+        "chord": 0.006465348064041241
+      },
+      {
+        "x": 0.10235294117647059,
+        "upper": 0,
+        "lower": -0.005880312438942822,
+        "chord": 0.005880312438942822
+      },
+      {
+        "x": 0.10323529411764706,
+        "upper": 0,
+        "lower": -0.005274557816644396,
+        "chord": 0.005274557816644396
+      },
+      {
+        "x": 0.10411764705882352,
+        "upper": 0,
+        "lower": -0.00464815769726639,
+        "chord": 0.00464815769726639
+      },
+      {
+        "x": 0.105,
+        "upper": 0,
+        "lower": -0.004,
+        "chord": 0.004
+      }
+    ]
+  },
+  "structure": {
+    "settings": {
+      "enabled": true,
+      "defaultDiameterM": 0.0008,
+      "carbonDensityKgM3": 1600,
+      "manualBars": [
+        {
+          "id": "bar-1",
+          "label": "Inner stiffener",
+          "start": {
+            "spanFraction": 0.11002297709940421,
+            "chordFraction": 0.27172536868620883
+          },
+          "end": {
+            "spanFraction": 0.3533211714147889,
+            "chordFraction": 0.9685675541066058
+          },
+          "diameterM": 0.0008
+        },
+        {
+          "id": "bar-2",
+          "label": "Outer stiffener",
+          "start": {
+            "spanFraction": 0.1347389855402626,
+            "chordFraction": 0.2322606957634913
+          },
+          "end": {
+            "spanFraction": 0.5618624586038711,
+            "chordFraction": 0.9554683211441012
+          },
+          "diameterM": 0.0008
+        },
+        {
+          "id": "bar-3",
+          "label": "CF Bar 3",
+          "start": {
+            "spanFraction": 0.15559310388792189,
+            "chordFraction": 0.18612673674886024
+          },
+          "end": {
+            "spanFraction": 0.707841364821853,
+            "chordFraction": 0.9034592858781377
+          },
+          "diameterM": 0.0008
+        },
+        {
+          "id": "bar-4",
+          "label": "CF Bar 4",
+          "start": {
+            "spanFraction": 0.1671787482393968,
+            "chordFraction": 0.12360030050166962
+          },
+          "end": {
+            "spanFraction": 0.8684954326514935,
+            "chordFraction": 0.6944701754425334
+          },
+          "diameterM": 0.0008
+        },
+        {
+          "id": "bar-5",
+          "label": "CF Bar 5",
+          "start": {
+            "spanFraction": 0.08298985015949972,
+            "chordFraction": 0.29902170057144306
+          },
+          "end": {
+            "spanFraction": 0.19961848501040882,
+            "chordFraction": 0.9597362695651558
+          },
+          "diameterM": 0.0008
+        }
+      ]
+    },
+    "manualBars": [
+      {
+        "id": "bar-1",
+        "label": "Inner stiffener",
+        "start": {
+          "spanFraction": 0.11002297709940421,
+          "chordFraction": 0.27172536868620883
+        },
+        "end": {
+          "spanFraction": 0.3533211714147889,
+          "chordFraction": 0.9685675541066058
+        },
+        "diameterM": 0.0008
+      },
+      {
+        "id": "bar-2",
+        "label": "Outer stiffener",
+        "start": {
+          "spanFraction": 0.1347389855402626,
+          "chordFraction": 0.2322606957634913
+        },
+        "end": {
+          "spanFraction": 0.5618624586038711,
+          "chordFraction": 0.9554683211441012
+        },
+        "diameterM": 0.0008
+      },
+      {
+        "id": "bar-3",
+        "label": "CF Bar 3",
+        "start": {
+          "spanFraction": 0.15559310388792189,
+          "chordFraction": 0.18612673674886024
+        },
+        "end": {
+          "spanFraction": 0.707841364821853,
+          "chordFraction": 0.9034592858781377
+        },
+        "diameterM": 0.0008
+      },
+      {
+        "id": "bar-4",
+        "label": "CF Bar 4",
+        "start": {
+          "spanFraction": 0.1671787482393968,
+          "chordFraction": 0.12360030050166962
+        },
+        "end": {
+          "spanFraction": 0.8684954326514935,
+          "chordFraction": 0.6944701754425334
+        },
+        "diameterM": 0.0008
+      },
+      {
+        "id": "bar-5",
+        "label": "CF Bar 5",
+        "start": {
+          "spanFraction": 0.08298985015949972,
+          "chordFraction": 0.29902170057144306
+        },
+        "end": {
+          "spanFraction": 0.19961848501040882,
+          "chordFraction": 0.9597362695651558
+        },
+        "diameterM": 0.0008
+      }
+    ],
+    "generatedPhysicalBars": [
+      {
+        "id": "bar-1",
+        "label": "Inner stiffener",
+        "type": "manual-carbon-bar",
+        "start": {
+          "spanFraction": 0.11002297709940421,
+          "chordFraction": 0.27172536868620883
+        },
+        "end": {
+          "spanFraction": 0.3533211714147889,
+          "chordFraction": 0.9685675541066058
+        },
+        "diameterM": 0.0008,
+        "points": [
+          {
+            "x": 0.011552412595437442,
+            "y": -0.007151459544134081
+          },
+          {
+            "x": 0.03709872299855283,
+            "y": -0.025118561769191805
+          }
+        ],
+        "lengthM": 0.03123188655169578,
+        "angleDeg": -35.11929365417342
+      },
+      {
+        "id": "bar-2",
+        "label": "Outer stiffener",
+        "type": "manual-carbon-bar",
+        "start": {
+          "spanFraction": 0.1347389855402626,
+          "chordFraction": 0.2322606957634913
+        },
+        "end": {
+          "spanFraction": 0.5618624586038711,
+          "chordFraction": 0.9554683211441012
+        },
+        "diameterM": 0.0008,
+        "points": [
+          {
+            "x": 0.014147593481727571,
+            "y": -0.006147711395318948
+          },
+          {
+            "x": 0.05899555815340646,
+            "y": -0.021655627581094718
+          }
+        ],
+        "lengthM": 0.0474535077693652,
+        "angleDeg": -19.07480349948809
+      },
+      {
+        "id": "bar-3",
+        "label": "CF Bar 3",
+        "type": "manual-carbon-bar",
+        "start": {
+          "spanFraction": 0.15559310388792189,
+          "chordFraction": 0.18612673674886024
+        },
+        "end": {
+          "spanFraction": 0.707841364821853,
+          "chordFraction": 0.9034592858781377
+        },
+        "diameterM": 0.0008,
+        "points": [
+          {
+            "x": 0.016337275908231797,
+            "y": -0.004943212437409604
+          },
+          {
+            "x": 0.07432334330629456,
+            "y": -0.016887822436254852
+          }
+        ],
+        "lengthM": 0.05920352793809835,
+        "angleDeg": -11.639607640940376
+      },
+      {
+        "id": "bar-4",
+        "label": "CF Bar 4",
+        "type": "manual-carbon-bar",
+        "start": {
+          "spanFraction": 0.1671787482393968,
+          "chordFraction": 0.12360030050166962
+        },
+        "end": {
+          "spanFraction": 0.8684954326514935,
+          "chordFraction": 0.6944701754425334
+        },
+        "diameterM": 0.0008,
+        "points": [
+          {
+            "x": 0.017553768565136664,
+            "y": -0.003287027949745662
+          },
+          {
+            "x": 0.09119202042840682,
+            "y": -0.008456332679217396
+          }
+        ],
+        "lengthM": 0.07381946795300376,
+        "angleDeg": -4.015498209115541
+      },
+      {
+        "id": "bar-5",
+        "label": "CF Bar 5",
+        "type": "manual-carbon-bar",
+        "start": {
+          "spanFraction": 0.08298985015949972,
+          "chordFraction": 0.29902170057144306
+        },
+        "end": {
+          "spanFraction": 0.19961848501040882,
+          "chordFraction": 0.9597362695651558
+        },
+        "diameterM": 0.0008,
+        "points": [
+          {
+            "x": 0.008713934266747471,
+            "y": -0.007803896725362305
+          },
+          {
+            "x": 0.020959940926092924,
+            "y": -0.025570248983705243
+          }
+        ],
+        "lengthM": 0.021577950590087568,
+        "angleDeg": -55.42224750956797
+      }
+    ],
+    "stats": {
+      "halfBarCount": 5,
+      "fullBarCount": 10,
+      "halfLengthM": 0.23328634080225066,
+      "fullLengthM": 0.4665726816045013,
+      "solidRodMassG": 0.3752400150769641,
+      "avgDiameterM": 0.0008,
+      "orientationFactor": 0.46975767578941535,
+      "stiffnessIndex": 0.6220969088060018
+    }
+  },
+  "motion": {
+    "motionLaw": "simple-harmonic",
+    "motionEquation": "phi(t)=Phi*sin(2*pi*f*t); theta(t)=Theta*sin(2*pi*f*t+psi)",
+    "flapAngleDeg": 80,
+    "peakFlapRateDegS": 12566.370614359173,
+    "peakFlapAccelerationDegS2": 1973920.8802178716,
+    "twistAngleDeg": 24,
+    "camberAngleDeg": 16,
+    "membraneInitialPeakM": 0.0017653226009305089,
+    "membranePeakSpanFraction": 0.42,
+    "chamberRootDisplacementM": 0,
+    "camberMethod": "boundary-pinned membrane bulge: z0=(C*tan(beta)/4)*[4*span_fraction*(1-span_fraction)]^0.85*[4*chord_fraction*(1-chord_fraction)]^0.85; aerodynamic pressure shifts and tilts the bulge",
+    "phaseDeg": 90,
+    "udfStrokePlaneAngleDeg": -60,
+    "flappingRateHz": 25,
+    "periodS": 0.04,
+    "wingGapM": 0.03,
+    "meshDensity": 40
+  },
+  "stepExport": {
+    "thicknessM": 0.001,
+    "coordinateConvention": "STEP file uses millimetres for CAD scale; axes are x=left/right spanwise, y=chordwise, z=thickness/vertical; Fluent imported coordinates must be metres",
+    "carbonBarsIncluded": false
+  },
+  "solver": {
+    "mode": "auto",
+    "rho": 1.225,
+    "pitchAngleDeg": 12,
+    "uvlmCycles": 3,
+    "uvlmWakeRows": 28,
+    "uvlmFreestreamMps": 0.45,
+    "flowDirection": "vertical_downwash",
+    "flowDirectionConvention": "wing-designer-u-to-l-original-ptera-wake-v6",
+    "aeroelasticBackend": "hybrid",
+    "aeroelasticScale": 10,
+    "aeroelasticFreeWake": true,
+    "aeroelasticSpanwisePanels": 12,
+    "aeroelasticChordwisePanels": 6,
+    "aeroelasticCycles": 4,
+    "aeroelasticStepsPerCycle": 21,
+    "aeroelasticWakeRows": 96,
+    "aeroelasticStiffnessScale": 5,
+    "aeroelasticLeadingEdgeLock": 1,
+    "aeroelasticMembraneFlexibility": 0.35,
+    "aeroelasticPressureMembraneGain": 1,
+    "wakeDisplayStride": 3
+  },
+  "pteraMesh": {
+    "spanwisePanels": 8,
+    "chordwisePanels": 4,
+    "rootLeading": {
+      "x": 0,
+      "y": 0
+    },
+    "tipLeading": {
+      "x": 0.105,
+      "y": 0
+    },
+    "rootTrailing": {
+      "x": 0,
+      "y": -0.025
+    },
+    "tipTrailing": {
+      "x": 0.105,
+      "y": -0.004
+    }
+  },
+  "results": {
+    "aerodynamicCheck": null,
+    "unsteadyAnimation": null,
+    "forceAnalysis": null,
+    "surfaceLoadAnalysis": null
+  },
+  "exportContents": {
+    "coordinateUnits": "m",
+    "forceUnits": "N",
+    "massEquivalentUnits": "gf",
+    "includesFluentUdfSource": false,
+    "includesValidatedWingStep": false,
+    "includesWingDesignerControlPointCsv": true,
+    "includesChordDistribution": true,
+    "includesGeneratedCarbonBars": true,
+    "includesFullUvlmFrames": false,
+    "includesForceAnalysis": false,
+    "includesPanelSurfaceLoads": false,
+    "motionLaw": "phi(t)=Phi*sin(2*pi*f*t); theta(t)=Theta*sin(2*pi*f*t+psi)"
+  },
+  "caseMetadata": {
+    "name": "Curve_Example_105_SpanOnly",
+    "slug": "Curve_Example_105_SpanOnly",
+    "savedDirectory": "fixtures/v2/Curve_Example_105_SpanOnly"
+  },
+  "designProvenance": {
+    "schema": "v5-v2-span-family-1",
+    "sourceCase": "Curve_Example_90",
+    "method": "Span-coordinate stretch only; unchanged chord coordinates, root mounting and motion law.",
+    "spanScale": 1.1666666666666667,
+    "sourceSemiSpanM": 0.09,
+    "sourceFiles": {
+      "V2_Pure/saved_cases/Curve_Example_90/case.json": "4e0a8149376f2f9f0611cc1c68cdd3eab7cb7307a146fccc4889d01af14475d0",
+      "V2_Pure/saved_cases/Curve_Example_90/case.dat": "aad5adfb28308e18df0ca39ee3efcf5158aaa72eabae900cc0d507cd9b05556f",
+      "V2_Pure/saved_cases/Curve_Example_90/wing_designer_control_points.csv": "c14bb8a19eec7e12132a68806dfe4db04f37a2cdd80341fdc4a4725dea2f1b77",
+      "V2_Pure/hummingbird_simulator/app.py": "3a9a666c234817099fdbbb6cc5dd7b6ca6410f4bf881c8fc71e059ef999c0865",
+      "V2_Pure/hummingbird_simulator/inventor_points.py": "5e154634b7b6422b001e005cfcd72d105700c4630a8c1a18a0b3213b41149a51"
+    },
+    "generator": "scripts/generate_span_family.cjs",
+    "generatorSha256": "b391dc67d06e55bbce29bbe74d4ef6aefa147018721d9138904546be2a755d81",
+    "sourceGeometryFunctions": [
+      "cubicBezier",
+      "sampleStraightSegments",
+      "buildPlanform",
+      "polygonArea",
+      "polygonCentroid",
+      "interpolateY",
+      "computeMetrics",
+      "getBoundaryAtSpan",
+      "clampFraction",
+      "manualEndpointToPoint",
+      "pathLength",
+      "buildCarbonBars",
+      "computeCarbonStats",
+      "membraneBulgeSpanEnvelope",
+      "membraneBulgeChordEnvelope",
+      "membraneBulgeBaseRise",
+      "membraneAirLoadState",
+      "membraneBulgeOffset",
+      "initialMembranePeak",
+      "pteraMeshDefinition"
+    ],
+    "barAssumption": "Same 5 rods per wing, same normalized attachment fractions and 0.8 mm diameters; recomputed straight lengths and solid-rod mass only.",
+    "qualification": "Unsolved candidate. No aerodynamic results, stiffness qualification, whole-vehicle mass/inertia update, or hover claim.",
+    "udfTrajectoryTable": "Omitted: no 90 mm trajectory or solved surface replay is copied."
+  }
+}

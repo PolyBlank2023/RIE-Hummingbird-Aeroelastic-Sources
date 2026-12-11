@@ -1,0 +1,20 @@
+{
+  "sourceMockChecksPassed": true,
+  "checksPassed": 11,
+  "cases": [
+    "copied fresh_environment AST identical except pool string4->12",
+    "source imports initialize no Numba or Ptera aerodynamic kernel",
+    "synthetic actual pre-aero pool12: accepted",
+    "synthetic actual pre-aero pool4: rejected",
+    "reject already imported aero kernel before pool observation",
+    "native call retains exact backend640x3 configuration with explicit32interval prefix",
+    "physical mock equal while allowed historical capture/wall metadata differs",
+    "all signed forceWorldN components protected from false equivalence",
+    "all signed momentAboutCgWorldNm components protected from false equivalence",
+    "failed accepted-interface boolean cannot pass comparison",
+    "long temporal adapter remains blocked until actual fresh prefix passes"
+  ],
+  "NumbaOrPteraKernelImported": false,
+  "nativeLaunched": false,
+  "original15And6ProofsAreBaselineOnly": true
+}

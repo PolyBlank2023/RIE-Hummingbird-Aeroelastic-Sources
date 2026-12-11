@@ -1,0 +1,88 @@
+{
+  "schema": "nan-five-family-surgical-source-adapter-v1",
+  "createdUtc": "2026-10-21T14:51:33.619162+00:00",
+  "nativeExecuted": false,
+  "files": [
+    {
+      "original": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\coupled_backend_ar.py",
+      "originalSha256": "905226888f9b69766c72f15cb4d1ae14d411a76ac537d6ffdc2629edcfbbdf91",
+      "new": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\sources\\native\\coupled_backend_families.py",
+      "newSha256": "c33372d9a32711fd8fa71bac1a2f643df03b467b2ffadf490f90b71a1de2ed63",
+      "changes": [
+        {
+          "old": "NUMERICAL_RUNTIME = HERE.parent / \"v3\"",
+          "new": "NUMERICAL_RUNTIME = Path(r\"D:/A_paper_revision_RIE/Simulation_Refinement_20261015/coupling_refinement/v3\")",
+          "count": 1
+        },
+        {
+          "old": "from ar_interface import ARFrequencyRigInterface as ElasticRigInterface",
+          "new": "from family_interface import FamilyRigInterface as ElasticRigInterface",
+          "count": 1
+        },
+        {
+          "old": "from ar_configuration import ARFrequencyConfig as FixedWingConfig",
+          "new": "from family_configuration import FamilyConfig as FixedWingConfig",
+          "count": 1
+        },
+        {
+          "old": "sys.path.insert(0, str(HERE.parent / \"elastic_velocity_v1\"))",
+          "new": "sys.path.insert(0, str(NUMERICAL_RUNTIME.parent / \"elastic_velocity_v1\"))",
+          "count": 1
+        },
+        {
+          "old": "from ar_support import source_bindings as all_sources",
+          "new": "from family_support import source_bindings as all_sources",
+          "count": 1
+        },
+        {
+          "old": "if not output.is_relative_to(HERE):",
+          "new": "if not output.is_relative_to(HERE.parents[1] / \"runs\" ):",
+          "count": 1
+        },
+        {
+          "old": "\"native-fixed-area-ar-frequency-coupled-v1\"",
+          "new": "\"native-nan-five-family-geometry-coupled-v1\"",
+          "count": 1
+        },
+        {
+          "old": "\"fixed-area span/frequency conditional effective-beam designresponse; not hardwareoptimum or uncertainty\"",
+          "new": "\"published geometry/camber conditional effective-beam trends; prescribed bulge is not identified assembly slackness; not matched validation\"",
+          "count": 1
+        },
+        {
+          "old": "\"fixed-area native geometry/frequency with frozen elastic-rate/Ptera/SHARPy numerical model\"",
+          "new": "\"five-family geometry/camber with unchanged elastic-rate/Ptera/SHARPy numerical model\"",
+          "count": 1
+        },
+        {
+          "old": "from ar_support import load as study_load, ROOT as study_root",
+          "new": "from family_support import load as study_load, ROOT as study_root",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "original": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\analyze_study.py",
+      "originalSha256": "7251f5b555417334b35578dc818be71aa78e69121564ff5396a352fcd8b2a26d",
+      "new": "D:\\A_paper_revision_RIE\\Nan_Five_Families_20261021T144241Z_1ec5d5\\sources\\native\\analyze_families.py",
+      "newSha256": "c95c167c8763f017a563c60deddb5b1eae72be6c783aafc473a149012f880ca4",
+      "changes": [
+        {
+          "old": "from ar_support import load,write,sha,CRITERIA,BASELINE",
+          "new": "from family_support import load,write,sha,CRITERIA,BASELINE",
+          "count": 1
+        },
+        {
+          "old": "\"closed-ar-frequency-startup-analysis-v1\"",
+          "new": "\"closed-nan-five-family-startup-analysis-v1\"",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "driverOriginal": {
+    "path": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018\\run_study.py",
+    "sha256": "76639686472fdb1be8dbe539ea0b2c90b15064b389909a17a7b6f73906d84292",
+    "scope": "independent operational adapter; original scientific backend integration preserved"
+  }
+}

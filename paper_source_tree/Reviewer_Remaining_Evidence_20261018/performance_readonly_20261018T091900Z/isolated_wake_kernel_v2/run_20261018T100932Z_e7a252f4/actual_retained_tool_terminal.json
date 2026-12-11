@@ -1,0 +1,9 @@
+{
+  "schema": "actual-retained-command-terminal-v1",
+  "originalRetainedSession": 75685,
+  "session_id": null,
+  "exit_code": 0,
+  "chunk_id": "fc8c77",
+  "observedUtc": "2026-10-18T10:09:56Z",
+  "result": "success true all three kernel pools completed; fullSolverSpeedClaimAllowedfalse"
+}

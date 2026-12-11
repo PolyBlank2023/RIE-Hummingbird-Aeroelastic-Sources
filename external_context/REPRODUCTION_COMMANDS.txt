@@ -1,0 +1,46 @@
+LOCAL SOURCE SUPPLEMENT: COMMANDS AND LIMITS
+
+Only the following static check is executed in this staging:
+    python -B verify_source_staging.py
+It hashes the local payload and parses Python source without importing it.
+
+Original completed reference driver (historical argument record):
+    D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe -B
+    D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\elastic_velocity_v1\run_candidate.py
+    --stage gate --closed-family-campaign D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\family_ops_v1\runs\f_810927821fe14190 --closed-component-campaign D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\components640_v1\runs\s_e311cb4dec62484b --prefix-campaign D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\elastic_velocity_v1\runs\p_0d318fbd83e745b8 --prefix-review D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\elastic_velocity_v1\runs\p_0d318fbd83e745b8\root_native_prefix_review.json --wall-budget-s 21600 --launch
+The launch helper generates fresh identities. Existing completed output IDs,
+PIDs, containers and archived ownership are never resumed or reused.
+
+Current single fixed-vehicle flapping control wrapper (prospective command, not
+executed by this supplement; the separate live run is excluded from its data):
+    D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe -B
+    D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\ar_parallel_v1_20261018_a19b27\run_batch.py
+    --stage control --prefix-proof
+    D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\two_prefix_v1_20261018\runs\pair_c992568ff6ef --launch
+That wrapper performs its own closed-case analysis after genuine native closure.
+It retains the original resource/ownership/source gates and accepts no automatic
+following matrix. Current resource admission and full-length control comparison
+must be established separately; this document supplies no launch admission.
+
+All code is copied unchanged. Hard-coded original D: paths, source guards,
+closed-reference inputs and pinned external container are deliberately retained.
+SOURCE_PROVENANCE maps each original file to its local source copy. This is an
+inspectable supplementary-code candidate, not a tested relocation installer.
+A new target layout requires explicit path/manifest reconciliation and separate
+validation; blind search-and-replace would break source identity. No claim of
+portable execution or independent native reproduction is made.
+
+Expected actual full three-cycle outputs are run_manifest.json, case.json,
+resolved_config.json, metrics.json, worker_ownership.json, history.csv,
+accepted_quarters.csv, raw_outputs/accepted_frames.jsonl.gz,
+raw_outputs/all_trial_evidence.jsonl.gz; the AR analyzer also writes
+sensitivity_assessment.json and coupling_residuals_vs_time.csv. A full reference
+has1920intervals,1921acceptedframes and7681actualquarter rows. Source-equivalence
+comparison uses the frozen1e-12absolute/1e-10relative tolerances and all13recorded
+physical families plus endpoint/quarter CSV fields. Full-state quarter replays
+remain limited to sampled intervals0/320. The exact closed fine640x12 CSVs are supplied under compact_reference;
+all full raw recordings remain externally indexed and are not replaced by metadata.
+
+Compact reference inspection (standard library only; no recomputation of the
+solver, native solve or statistical inference):
+    python -B inspect_compact_reference.py

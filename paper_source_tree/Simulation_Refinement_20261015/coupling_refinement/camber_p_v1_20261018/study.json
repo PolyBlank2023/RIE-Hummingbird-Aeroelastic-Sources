@@ -1,0 +1,25 @@
+{
+  "schema": "camber-envelope-sensitivity-v1",
+  "controlExponent": 0.85,
+  "perturbationExponents": [
+    0.75,
+    0.95
+  ],
+  "stepsPerCycle": 640,
+  "cycles": 3,
+  "nativeIntervals": 1920,
+  "acceptedFrames": 1921,
+  "acceptedQuarterRows": 7681,
+  "scope": "predeclared local numerical sensitivity, not physical uncertainty or calibration",
+  "baselineConfig": "bdf2_time_320_12cycles_bounded.json, overridden640steps/cycle and3cycles only",
+  "allOtherPhysicalNumericalInputsUnchanged": true,
+  "automaticLongExtension": false,
+  "oneNativeCaseAtATime": true,
+  "minimumResourcesGiB": {
+    "availablePhysicalGiB": 8.0,
+    "commitHeadroomGiB": 6.0,
+    "DfreeGiB": 50.0
+  },
+  "wallBudgetPerCaseS": 21600.0,
+  "outputPolicy": "retain all original trial/accepted evidence and failures; no output thinning"
+}

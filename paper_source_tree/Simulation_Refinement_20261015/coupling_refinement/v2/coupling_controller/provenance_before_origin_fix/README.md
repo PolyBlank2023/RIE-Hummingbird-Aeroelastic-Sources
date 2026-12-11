@@ -1,0 +1,66 @@
+# Prospective same-time interval controller
+
+`implicit_interval.solve_interval(interval, aero, interface, acceptedStates,
+startLoads, on_trial=None)` contains no native engine import or execution code.
+It coordinates the supplied structural and aerodynamic objects under the
+unchanged prospective `v2/coupling_policy.json`, SHA256
+`5e260ddbea0c95cf6be4641f6cac05670026ead7f666147cd95784c7807dfa1a`.
+
+The caller constructs one fresh checkpointed `FixedStructuralInterval` at the
+accepted physical time. The aerodynamic transaction must still be **accepted**
+at entry. This helper owns `aero.begin_endpoint(frame)` once, after the first
+structural trial returns the endpoint frame. It then calls `evaluate_trial` for
+each trial geometry at that same pending endpoint. It never calls `aero.accept`.
+
+The first endpoint guess is the exact accepted-start nodal load. Four structural
+quarters and linearly interpolated interval loads belong to the supplied interval
+implementation. Their requests/states are recorded without substitution.
+
+Both convergence gates must pass:
+
+- Every material generalized Z-load component satisfies
+  `abs(Qnew-Qguess) <= 1e-9 N + 1e-6*max(abs(Qnew),abs(Qguess))`.
+- Every coordinate of both actual complete wing meshes satisfies
+  `abs(Xtrial-XpreviousTrial) <= 1e-9 m + 1e-6*max(abs(Xtrial),abs(XpreviousTrial))`.
+  The first trial has no previous mesh and always fails this geometry gate.
+
+Vector Aitken uses the concatenated independent left/right material Z residual
+vectors. Initial numerical relaxation is 0.2, bounded to [0.01,1.0]. If two
+residual vectors are identical, the previous relaxation is retained because the
+Aitken denominator is zero. A nonfinite dot product/proposal terminates the
+interval. Relaxation changes only the **next input guess**. It does not alter
+accepted native aerodynamic forces, material damping, solver settings or loads
+reported as a result. Nonzero nodal load components outside retained Z are
+rejected exactly; they are never silently dropped.
+
+The callback receives JSON-safe events:
+
+1. `trial_start`: the guess, accepted-start loads/states, endpoint clock/phase.
+2. `structural_trial_returned`: every actual quarter request/state plus endpoint
+   mesh, persisted before the next native aerodynamic call.
+3. `trial_complete`: actual structural record, untouched native aero snapshot,
+   exact mapped loads/transfer evidence, full residual vectors/meshes and gates.
+4. `interval_failed`: all available partial trial data and exception evidence.
+
+Persist callback events immediately. Callback write errors terminate the interval.
+`CouplingFailure.evidence` also carries the last preserved partial/completed
+record. On any failure or 40-trial exhaustion, the helper marks the structural
+interval/session unusable and aborts the aerodynamic transaction. It makes no
+further native evaluation or structural restore after that failure.
+
+On success it returns `finalTrial`, `nativeStates`, `Qnew`, `QguessUsed`, `raw`,
+`transferProof`, `iterations` and `diagnostics`. `Qnew` is the unchanged final
+native-aero-derived generalized load; `raw` is the original final native snapshot
+object. The caller must preserve that evidence, call `aero.accept()` exactly once
+and retain the final structural endpoint before constructing the next interval.
+The native structural endpoint was calculated with `QguessUsed`; the reported
+residual proves its declared agreement with `Qnew`, without snapping state.
+
+The executed source/mock tests use an independent algebraic FSI problem
+`x=Q`, `Q=b+A*x` and compare against `(I-A)^-1*b`, including a case for which
+ordinary unrelaxed Picard diverges. They also check force signs, same-endpoint
+replays, first-trial rejection, whole-mesh drift, terminal 40-iteration exhaustion,
+partial native failures, evidence persistence failures and prohibited non-Z loads.
+They import no PteraSoftware or SHARPy engine. These tests do not establish native
+transaction equivalence, native stability, full coupled temporal order or
+physical PI/CFRP-wing accuracy.

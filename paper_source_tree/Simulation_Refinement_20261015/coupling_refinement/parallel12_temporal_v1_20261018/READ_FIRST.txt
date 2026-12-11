@@ -1,0 +1,38 @@
+NEW prospective runtime-only pool12 temporal adapter. No temporal run launched.
+
+Actual prerequisite: pool12 prefix p12_05e62693ac43/c_88e2436d0aa6 completed,
+retained exit0 and ownership released. Its post-exit assessment passed all33
+accepted frames and129quarters against the exact original closed pool4 prefix
+under frozen abs1e-12+rel1e-10. This establishes only the32interval prefix,
+not three-cycle/general equivalence, stability or physical validation.
+
+This adapter EXECUTES the exact existing elastic_dt_v1_20261018/run_temporal320.py
+main unchanged. In its own fresh process it replaces only three operational
+module attributes: source-binding extension; fresh_environment delegation to
+the already AST-proved copy changing NUMBA string4->12; and additional exclusive
+adapter locks. All hooks are restored in finally; no original file is edited.
+
+The original configuration contract, frozen EV backend/native kernels,
+ScopedGzipProxy,20x8panels/wing,320intervals/cycle x12,0.48s duration,four actual
+structural quarters,0.08s physical wake, gravity/inertia and all force signs,
+coupling criteria and2%/5% temporal comparisons remain exactly original.
+50GiB D admission,16GiB live evidence reserve and24h operational bound remain.
+Original15source and6negative checks are bound as BASELINE evidence; the new
+adapter's checks and actual short prefix proof are identified separately.
+
+Fresh runtime environment remains the proven original short-D cache policy.
+Actual NumBa pool12 is observed after fresh D cache setup and BEFORE first
+aerodynamic kernel import. The new campaign/actual_pre_aero_pool.json, original
+driver environmentOverrides and source-bound lease all record12. A supplemental
+campaign parallel_runtime_receipt.json and case runtime_parallelism_receipt.json
+confirm matching recorded pool12 and actual post-run pool. BLAS/MKL/OMP remain1.
+
+Root future retained command, only after fresh ownership/process/resources:
+& 'D:\RIE_runtime_20261014_235156\native_venv\Scripts\python.exe' -B 'D:\A_paper_revision_RIE\Simulation_Refinement_20261015\coupling_refinement\parallel12_temporal_v1_20261018\run_temporal12.py' --launch
+
+Default without --launch gives only source/config/resource dry plan. Results
+use a fresh original-EV runs/t_<id>/c_<id> so original backend path guards remain
+unchanged. No old ID, PID, completed result or lease is resumed. Retain the
+actual command to its exit. Then save actual_retained_tool_terminal.json and
+use the ORIGINAL analyze_temporal.py --case <actual case> offline. No automatic
+following simulation; failure/incomplete evidence is preserved and cannot pass.

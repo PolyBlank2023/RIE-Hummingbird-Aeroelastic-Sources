@@ -1,0 +1,45 @@
+{
+  "schema": "source-only-parallel12-exact-elastic32prefix-readiness-v1",
+  "sourceMockChecksPassed": true,
+  "sourceMockChecks": 11,
+  "nativePrefixExecuted": false,
+  "sourceBindings": {
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\parallel12_v1_20261018\\parallel_support.py": {
+      "sha256": "1c2c3cba6afd54fc138826238c7d11d5161355fd6c59801f4540fbca5d99d526",
+      "bytes": 7262
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\parallel12_v1_20261018\\run_prefix.py": {
+      "sha256": "a14124bd953581c16b905633abf4b09015be84cad23249dceeaad670e35aa38d",
+      "bytes": 4740
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\parallel12_v1_20261018\\analyze_prefix.py": {
+      "sha256": "55c5eceab53edd4bfe6c051409792bc6618bdadde3db89fd3fc67d50e7b04f21",
+      "bytes": 6962
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\parallel12_v1_20261018\\source_checks.py": {
+      "sha256": "8c0df38a57efa1c82214101f692060cbe00cf2c10a6ef1eb1ed8b4a9147e6424",
+      "bytes": 3564
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\parallel12_v1_20261018\\prepare_readiness.py": {
+      "sha256": "a651595767914767b598656e2853edd307f153948a591bf7f9f5e9ff022d928d",
+      "bytes": 3032
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\parallel12_v1_20261018\\static_bindings.json": {
+      "sha256": "7fe2c85a3c265d168743a10f99bd1c693285b158198ed7c9611889c8636baf8c",
+      "bytes": 8588
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\parallel12_v1_20261018\\source_checks.json": {
+      "sha256": "21df199fa390ac6a1e812540ee90b79b6c2cfaf99cf41affe67661dee100b242",
+      "bytes": 987
+    },
+    "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\parallel12_v1_20261018\\temporal_parallel12_pending.json": {
+      "sha256": "cb7337e98a4823e42a37622e9629c9c69ab6656f9813d4e2c92bdca713147265",
+      "bytes": 775
+    }
+  },
+  "onlyRuntimeChange": "Copied fresh_environment AST changes NUMBA_NUM_THREADS string4->12; pre-import observation verifies actual12 before frozen aero kernel",
+  "scientificKernelBackendPolicyChanged": false,
+  "fullThreeCycleThreadEquivalenceEstablished": false,
+  "temporalParallel12Admitted": false,
+  "automaticFollowingNativeStage": false
+}

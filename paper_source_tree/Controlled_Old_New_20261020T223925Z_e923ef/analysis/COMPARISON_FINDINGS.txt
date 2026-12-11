@@ -1,0 +1,21 @@
+CONTROLLED OLD-TO-NEW LIFT COMPARISON - ACTUAL COMPLETED FINDINGS
+
+Scope: fixed-wing native PteraSoftware/SHARPy assessment, not aircraft flight or PID control.
+14 aerodynamic replays completed in four separately retained batches. Two additional freshly coupled cases completed with changed loads re-driving SHARPy. All runs have actual exit/closure receipts; no fresh Fluent run was performed.
+
+Accounting: archived C1 fourth-cycle signed PAIR lift is39.407848mN. Current640-interval fourth-cycle mean is57.684679mN; its final-three-cycle mean is57.685306mN. The changed reporting window adds only0.000627mN. Both records are treated as signed pair force, not clipped useful lift or per-wing force.
+
+Controlled current-kernel findings (fourth cycle0.12-0.16s):
+-80-interval control57.272743mN. Physical fixture Ry(+90deg) with WORLD wake retained:12.035263mN. This changes vertical projection and orientation relative to the prescribed wake; it is not an exact recovery of the old installation.
+-Identical rotated geometry/elastic displacement/rate at all321timestamps: changing only marker velocity(0,0,-2) to(-2,0,0)m/s changes mean12.035263 to0.889361mN, delta-11.145902mN. This identifies wake-transport sensitivity, not the physically correct wake.
+-Uniform chord feathering adds3.525601mN at the identity fixture, but1.966468mN at the rotated fixture. The-1.559133mN interaction shows these effects cannot be added as independent shares of the historical gap.
+-Ambient(-0.45,0,0)m/s adds0.737481mN;12x6 instead of20x8 panels adds1.359744mN; zero elastic fields changes mean-0.185508mN; initial-bulge scaling0.35 to1 changes mean-0.039797mN. The last parameter is geometric, not measured material stiffness.
+-Current-law controls at20/80/160intervals give60.350086/57.272743/56.559713mN. The rotated80-to160 comparison changes mean by14.51% and waveform by7.54%; coarse completion is not convergence.
+-Proper whole-setup rotation reproduces the rotated force/moment vectors to roundoff. This checks coordinate implementation, not physical accuracy.
+-The separately labelled legacy-style prescribed geometry gives23.156763mN with current kernels; it is a compound reconstruction, not the archived old solver.
+
+Newly coupled confirmation: baseline57.272831mN and rotated fixture12.036369mN. Each independently verified case has320 accepted intervals,321 raw aerodynamic frames,1281 native-quarter rows and320 unchanged-policy endpoint gates. This supports orientation sensitivity at the tested coarse resolution; it does not qualify material fidelity, temporal convergence or physical lift accuracy.
+
+Unresolved historical identity: the exact executed old C1 source, per-wing meshes/forces and live wake were not recovered. Under the documented available-code mapping, archived lateral force grows to-60.755680mN by cycle4; aggregate records cannot identify its cause. Packaging-time environment files are not evidence of the original run environment. A complete causal allocation of the18.277mN historical gap remains unestablished.
+
+Original manuscripts, archived results and frozen algorithm sources were not rewritten. Independent revision: Rev39_CONTROLLED_COMPARISON_20261020T224452Z_5c87e2. Main results, AppendixB.5, reviewer response and source/data package retain these distinctions. R1-06 remains open: no new physical measurements or confidence intervals were created.

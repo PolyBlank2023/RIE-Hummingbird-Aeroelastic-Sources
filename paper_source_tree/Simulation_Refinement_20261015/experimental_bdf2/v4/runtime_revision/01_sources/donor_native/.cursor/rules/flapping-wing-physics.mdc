@@ -1,0 +1,42 @@
+---
+description: V5 flapping-wing geometry, mechanism evidence, and aerodynamic authority
+alwaysApply: true
+---
+
+# Flapping-Wing Physics Contract
+
+- Model this robot as a large-amplitude flapping-wing mechanism, not a fixed-wing
+  aircraft. Never orient its membrane to resemble an airplane or to suggest lift.
+- Keep membrane pose, wingtip stroke plane, hinge axis, feathering, and aerodynamic
+  resultant distinct. A static wing normal is not the useful-force direction.
+- The user clarified: "Membrane vertical; wingtip sweeps forward/backward".
+  This supersedes the earlier ambiguous "vertical stroke plane" wording. Preserve
+  the nominal vertical membrane pose and fore-aft sweep; do not substitute an
+  up/down wingtip stroke. Feathering and elastic deformation may change local pose.
+  Trace the actual hinge axis, neutral phase and signs before changing kinematics;
+  the clarification is not permission for a guessed 90-degree viewer rotation.
+- Trace every sign, phase, rotation, reflection, and unit conversion to source code
+  or a validated case. V2 remains the aerodynamic geometry reference; V4 is the
+  software/integration reference. Preserve all older versions unchanged.
+- U0 and the U leading edge remain rigid in the mechanism frame; constrained L0
+  changes the elastic boundary while preserving the U0-L0 root-chord length.
+  Their world positions still follow prescribed flapping and body motion.
+- Native PteraSoftware dimensional aerodynamic forces and moments are the sole
+  aerodynamic load source for physical body integration. SHARPy supplies structural
+  response. Geometry diagnostics and panel-normal surrogates are not flight loads.
+- Transform the full signed per-wing vectors through the named frame contract:
+  polar force rule, axial moment rule for reflections, and moment shift to the CG.
+  Keep independently resolved left/right contributions, phase, circulation and wake
+  history; never replace one wing with twice the other wing's load.
+- Support force is F_world dot (-g_world / |g_world|); gravity remains separate.
+  Preserve all three force components and all three moments. Do not rectify signs,
+  impose a static-normal lift direction, or invent attitude torque to achieve hover.
+- Net downward air momentum is a hover physics check, not a prescribed force law
+  or a reason to rotate loads. Solver authority does not imply solver qualification.
+- All 3D views must consume the same recorded physical geometry and named transforms.
+  Camera changes may change perspective, never physical wing pose or force direction.
+- Keep missions blocked until geometry, signs, numerical convergence, coupled
+  response, trim and control-authority evidence qualify the configuration.
+- Treat Blender as read-only reference unless an edit is requested. Verify SI scale,
+  explicit U0/L0 correspondences and hinge motion before importing its assembly.
+  Current inspection evidence and unresolved mappings: docs/BLENDER_REFERENCE.md.

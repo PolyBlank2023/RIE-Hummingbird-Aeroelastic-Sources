@@ -1,0 +1,30 @@
+{
+  "schema": "actual-ar-frequency-source-geometry-test-terminal-v1",
+  "command": [
+    "D:/RIE_runtime_20261014_235156/native_venv/Scripts/python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "test_ar_frequency"
+  ],
+  "workingDirectory": "D:\\A_paper_revision_RIE\\Simulation_Refinement_20261015\\coupling_refinement\\ar_f_v1_20261018",
+  "actualExitCode": 0,
+  "actualToolChunkId": "c2de6a",
+  "actualToolWallSeconds": 9.6125868,
+  "unittestReportedSeconds": 8.503,
+  "unittestReportedTests": 15,
+  "observedResult": "OK",
+  "nativeEnginesLaunched": false,
+  "coverage": [
+    "baselineDATbyte-identical;bothwinggeometry/elasticrates/J/Jdot/nativeinitialization/manufactured6signedloadtransferexact8times\u00d72states",
+    "all9actualpolygonsconstantarea/taper;configuredspansandfrequenciesconsumed",
+    "frequencyactualframevelocity/acceleration/Jdotandnative/structuraldt/wakerows",
+    "actualfrozenBeamStateconstructorAPIarithmeticexecutedwithSHARPyclassesmocked;changedmass/inertia/stiffness/nodecoordinates/dt;noactualnativematrixsolve",
+    "sourcebindingsoriginalsprotected",
+    "nativeadvancementloopsAST-identicalexceptnewoperationalprecommitstoragecheck",
+    "incremental50GiBadmissionratherthanbatchpreallocation",
+    "hostpathguardanddeclaredinputsrejected",
+    "registryrejectsforeign/runningownership"
+  ]
+}
