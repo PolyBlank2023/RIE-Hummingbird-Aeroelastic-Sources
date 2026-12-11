@@ -1,0 +1,79 @@
+name: Download and native example checks
+
+on:
+  push:
+    paths:
+      - '.github/workflows/**'
+      - 'examples/**'
+      - 'paper_source_tree/**'
+      - 'tools/verify_source.py'
+      - 'provenance/RELEASE_CONTENTS.json'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  native-example:
+    name: ${{ matrix.os }} / ${{ matrix.mode }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            mode: rigid
+          - os: windows-latest
+            mode: rigid
+          - os: ubuntu-latest
+            mode: coupled
+    steps:
+      - name: Enable preserved long source paths on the hosted Windows runner
+        if: runner.os == 'Windows'
+        run: git config --global core.longpaths true
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: examples/requirements.txt
+      - name: Create a clean virtual environment and install dependencies
+        shell: python
+        run: |
+          import os, pathlib, subprocess, sys
+          subprocess.run([sys.executable, '-m', 'venv', '.venv'], check=True)
+          executable = pathlib.Path('.venv/Scripts/python.exe' if os.name == 'nt' else '.venv/bin/python').resolve()
+          subprocess.run([str(executable), '-m', 'pip', 'install', '--only-binary=:all:', '-r', 'examples/requirements.txt'], check=True)
+          subprocess.run([str(executable), '-m', 'pip', 'check'], check=True)
+      - name: Verify preserved source bytes
+        run: python -B tools/verify_source.py
+      - name: Pull the pinned public SHARPy image
+        if: matrix.mode == 'coupled'
+        run: docker pull ghcr.io/imperialcollegelondon/sharpy@sha256:638f4ef8764a0f5e189f992ad18053b9390f53b093836bb3ad7884372e547c2f
+      - name: Run real native engines and check their output
+        shell: python
+        run: |
+          import os, pathlib, subprocess
+          executable = pathlib.Path('.venv/Scripts/python.exe' if os.name == 'nt' else '.venv/bin/python').resolve()
+          output = 'outputs/${{ matrix.mode }}'
+          env = dict(os.environ, PYTHONNOUSERSITE='1')
+          env.pop('PYTHONPATH', None)
+          subprocess.run([str(executable), '-I', '-B', 'examples/run_minimal_simulation.py', '--mode', '${{ matrix.mode }}', '--steps', '12', '--output', output, '--debug'], check=True, env=env)
+          subprocess.run([str(executable), '-I', '-B', 'examples/check_output.py', output, '--expected-frames', '12'], check=True, env=env)
+      - name: Retain compact example evidence
+        if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: native-example-${{ matrix.os }}-${{ matrix.mode }}
+          path: |
+            outputs/*/configuration.json
+            outputs/*/summary.json
+            outputs/*/loads.csv
+            outputs/*/loads.png
+            outputs/*/worker_ownership.json
+            outputs/*/structural_intervals.json
+          if-no-files-found: ignore

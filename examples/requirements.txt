@@ -1,0 +1,16 @@
+# Minimal headless native example; separate from historical archived locks.
+# Python 3.13 is the initial clean-environment test target.
+numpy==2.3.2
+numba==0.63.0
+scipy==1.16.1
+matplotlib==3.10.5
+threadpoolctl==3.5.0
+tqdm==4.66.3
+# The frozen geometry module imports PyVista eagerly, even for headless solves.
+pyvista==0.47.0
+vtk==9.6.2
+# Eager imports in the preserved Ptera geometry/problem modules require these
+# even though this example does not integrate a MuJoCo flight model.
+mujoco==3.8.0
+webp==0.4.0
+fonttools==4.63.0

@@ -3,6 +3,36 @@
 Research source release accompanying the Results in Engineering paper.
 Repository: https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources
 
+**Start here:** [Setup guide](docs/SETUP.md) · [Small runnable example](examples/run_minimal_simulation.py)
+· [Troubleshooting](docs/TROUBLESHOOTING.md)
+
+## Run a small example
+
+The portable example runs genuine two-wing UVLM aerodynamics, with an optional
+live SHARPy structural coupling. It uses the preserved kernels through a new
+repository-relative entry point; it does not resume historical campaigns.
+
+Windows PowerShell, from a short writable directory:
+
+```powershell
+git clone -c core.longpaths=true -c core.autocrlf=false https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources.git RIE
+Set-Location RIE
+py -3.13 -m venv .venv
+& .\.venv\Scripts\python.exe -m pip install -r examples/requirements.txt
+& .\.venv\Scripts\python.exe -B examples/run_minimal_simulation.py --mode rigid --steps 12 --output outputs/minimal
+& .\.venv\Scripts\python.exe -B examples/check_output.py outputs/minimal --expected-frames 12
+```
+
+Open `outputs/minimal/loads.png` for the signed-load plot. The same directory
+contains `loads.csv`, `frames.jsonl`, `configuration.json` and `summary.json`.
+Output directories are never overwritten: choose a new name for another run.
+The [setup guide](docs/SETUP.md) includes Linux/macOS command forms and the
+Docker-backed `--mode coupled` example. That mode advances two real SHARPy beams.
+
+This coarse 12-frame cold-start example is a runnable engine demonstration,
+not a reproduction of every paper result, a convergence study or a flight test.
+The original paper campaigns have separate historical data and source guards.
+
 **Paper:** [Read on ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2590123026055106)
 | [DOI: 10.1016/j.rineng.2026.114503](https://doi.org/10.1016/j.rineng.2026.114503)
 
@@ -54,7 +84,7 @@ is separate from the MIT licence for code.
 
 ## Inspect and verify without running a solver
 
-Use Python 3.10 or newer with its standard library only:
+Use Python 3.13, the tested setup target, with its standard library only:
 
 ```text
 python -B tools/verify_source.py
@@ -68,7 +98,7 @@ Known invalid-escape SyntaxWarnings are reported separately from parse errors.
 On Windows, use a short checkout directory and enable Git's long-path support:
 
 ```text
-git clone -c core.longpaths=true -c core.autocrlf=false <repository-url> C:\RIE
+git clone -c core.longpaths=true -c core.autocrlf=false https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources.git C:\RIE
 ```
 
 The repository's `.gitattributes` preserves original line endings and scientific
@@ -87,12 +117,14 @@ settings. These checkout settings are separate from native-solver portability.
 
 ## Execution and scientific limits
 
+The new `examples/` route is separate from the archived campaign launchers.
 Many historical drivers contain original absolute `D:` paths, strict source
 bindings and completed ownership identities. Do not run old recorded commands
 blindly or replace all paths inside sealed sources/receipts. Relocation requires
 a separately qualified working copy with fresh inputs, output/owner identities
-and source/environment checks. This staging performs no clean-machine native
-solve, Fluent reopening, UDF rebuild, Docker image load or GUI validation.
+and source/environment checks. The portable demonstration does not supply those
+missing campaign references or establish Fluent reopening, a UDF rebuild,
+paper-result reproduction or GUI portability.
 
 SHARPy remains an external digest-pinned Linux container; Python/runtime records
 are dependency evidence, not redistributed installers. Install authorized host
@@ -111,7 +143,8 @@ nested historical ZIPs, native campaign fields and operational records are not
 ordinary Git source payloads. Large Fluent case/data files and the optional Docker
 export remain in the separate author archive and are not in this repository.
 This repository does not claim that all data needed for every archived run are
-present or that all drivers can execute without external retained evidence.
+present or that the historical campaign drivers can execute without external
+retained evidence. Use the new portable example for the small self-contained run.
 
 Seven small source-required regression fixtures are deliberately retained: one
 9.8 MB compressed accepted-frame reference and six tiny numeric NPY files.

@@ -19100,8 +19100,8 @@
   "authoredFiles": [
     {
       "path": "README.md",
-      "bytes": 7912,
-      "sha256": "1be18758d8ee3761a9a9226647e477a73810118b0b66f19ed0d37ea9a6416134"
+      "bytes": 9760,
+      "sha256": "009b724bcab24d968ab53552e3da115b1c9475d6381fa961f4d08b57fb7af930"
     },
     {
       "path": "LICENSE_STATUS.md",
@@ -19115,8 +19115,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 125,
-      "sha256": "7dcd844e5f73f31a15a3a368ee6099334081437902305b4c979a9792d3793084"
+      "bytes": 144,
+      "sha256": "635b1dd19e299be33ede6f8c3d476f7106b0abf8afdce1de3db5e674cedc599c"
     },
     {
       "path": "tools/verify_source.py",
@@ -19172,6 +19172,46 @@
       "path": "provenance/PAPER_METADATA.json",
       "bytes": 3913,
       "sha256": "56400878598488609fbde9deb13ae40b05a3da223ed90747831b5be1335aa28b"
+    },
+    {
+      "path": "docs/SETUP.md",
+      "bytes": 13305,
+      "sha256": "b233290f0db3f89852fe481a1ee5c44f09ad097f3fd923b367881338958c7140"
+    },
+    {
+      "path": "docs/TROUBLESHOOTING.md",
+      "bytes": 7892,
+      "sha256": "03e5360aa471a51d34ec62d00c0ccb1f0416aff51478cb38a91569d7bcf1513c"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "bytes": 3017,
+      "sha256": "1211397317a070247b2ae2a1464a7fc02949f6e0c29600d5611395063d8e2551"
+    },
+    {
+      "path": "examples/run_minimal_simulation.py",
+      "bytes": 17274,
+      "sha256": "fb4a019aab22a859d60e5573f7236a04f963dc8a4fda1daa5416923d4407ec4e"
+    },
+    {
+      "path": "examples/check_output.py",
+      "bytes": 19937,
+      "sha256": "f8d834726b2c9e867a89adb96e1d1412b92ff195c077736e1bf6f83981fb0a0b"
+    },
+    {
+      "path": "examples/requirements.txt",
+      "bytes": 528,
+      "sha256": "a791c5fce07b33b8b884c6aa3fd40a0b5efbdd0d1e26517b887305d0752da471"
+    },
+    {
+      "path": "examples/requirements-tested-windows-py313.txt",
+      "bytes": 958,
+      "sha256": "bff92fb6c99e03aa6ba8f9424456b5e86a35c74ca85259357f3b375ec8780441"
+    },
+    {
+      "path": ".github/workflows/native-example.yml",
+      "bytes": 3178,
+      "sha256": "aa5db9f7425bfa090e39d39122d45ceac03e215695a9b0de6937f9b616f1f630"
     }
   ],
   "requiredScientificBindingCount": 1905,
@@ -28740,5 +28780,18 @@
     "figureOriginalBytesPreserved": true,
     "scientificSourceBytesChanged": false,
     "nativeSolverRun": false
+  },
+  "portableExampleUpdate": {
+    "createdUtc": "2026-12-11T15:58:08.345249+00:00",
+    "priorManifestSha256": "b6159113f748ddd2df80c732717cb205adb520f8e315a8e4d2ca4183e00fd700",
+    "newEntryPoint": "examples/run_minimal_simulation.py",
+    "frozenScientificFilesChanged": false,
+    "rigidAndCoupledCandidateExecutionPassed": true,
+    "nativeFramesPerCase": 12,
+    "durationS": 0.011,
+    "coupledPairedStructuralSubsteps": 44,
+    "cleanVenvInstallPassed": true,
+    "publicUpdatedZipRetestStatus": "pending after publication",
+    "fullHistoricalPaperReproductionClaim": false
   }
 }
