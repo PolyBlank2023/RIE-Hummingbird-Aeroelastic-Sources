@@ -1,0 +1,55 @@
+{
+  "schema": "rie-public-example-download-and-run-validation-1",
+  "verifiedUtc": "2026-12-11T16:03:45.926845+00:00",
+  "testedEngineCommit": "bd0480413aba64264350523c550c93a1beb90778",
+  "anonymousZipDownload": true,
+  "zipSha256": "9de2d77e9814abca477a17519cd652f1207699686edfb2320efd62c8f2b57888",
+  "downloadedFileCount": 2751,
+  "cleanVirtualEnvironment": true,
+  "systemSitePackages": false,
+  "pythonVersionLocal": "3.13.7",
+  "platformLocal": "Windows x86-64",
+  "privateAuthorProjectRootsBlocked": true,
+  "localModes": [
+    {
+      "mode": "rigid",
+      "nativeCliExitCode": 0,
+      "outputCheckerExitCode": 0,
+      "frames": 12,
+      "durationS": 0.011,
+      "pairedStructuralSubsteps": 0
+    },
+    {
+      "mode": "coupled",
+      "nativeCliExitCode": 0,
+      "outputCheckerExitCode": 0,
+      "frames": 12,
+      "durationS": 0.011,
+      "pairedStructuralSubsteps": 44
+    }
+  ],
+  "hostedCI": {
+    "runId": 48819777683,
+    "url": "https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources/actions/runs/48819777683",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "windows-latest / rigid",
+        "conclusion": "success"
+      },
+      {
+        "name": "ubuntu-latest / rigid",
+        "conclusion": "success"
+      },
+      {
+        "name": "ubuntu-latest / coupled",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "entryPointSha256": "fb4a019aab22a859d60e5573f7236a04f963dc8a4fda1daa5416923d4407ec4e",
+  "requirementsSha256": "a791c5fce07b33b8b884c6aa3fd40a0b5efbdd0d1e26517b887305d0752da471",
+  "checkerSha256": "f8d834726b2c9e867a89adb96e1d1412b92ff195c077736e1bf6f83981fb0a0b",
+  "fullHistoricalPaperReproductionEstablished": false,
+  "physicalOrFlightQualificationEstablished": false
+}

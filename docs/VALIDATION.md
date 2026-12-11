@@ -1,17 +1,21 @@
 # Download and execution checks
 
-The source release is being checked as a fresh user installation, separately
-from the original author's installed simulation environments.
+The portable example passed fresh-download and fresh-environment checks,
+separately from the original author's installed simulation environments.
+The tested engine commit is `bd0480413aba64264350523c550c93a1beb90778`.
+See [machine-readable results](VALIDATION_RESULTS.json) for exact script hashes.
 
 ## Windows native checks
 
-On 11 December 2026, an anonymous GitHub ZIP download was extracted to a new
-directory. A new virtual environment used Python 3.13.7 without system-site
-packages. The portable example was added to that downloaded source tree and
-tested with the pinned example requirements. Python isolation mode (`-I`) and
-disabled user-site imports kept the author environment out of import resolution.
+On 11 December 2026, the updated public GitHub ZIP was downloaded anonymously
+and extracted to a new directory. A separate new virtual environment used
+Python 3.13.7 without system-site packages and installed the pinned example
+requirements in one pass. The example was run directly from that download,
+without overlaying files from the working project. Python isolation mode (`-I`)
+and disabled user-site imports kept the author environment out of import
+resolution; an audit hook blocked access to original private project roots.
 
-The following candidate checks completed with actual CLI exit code zero:
+The following public-download checks completed with actual CLI exit code zero:
 
 - Rigid-wing mode: 12 native aerodynamic frames over 0.011 s, finite nonzero
   signed loads, separate left/right wing outputs and a generated load plot.
@@ -40,8 +44,9 @@ checks fresh hosted environments for Windows rigid mode and Linux rigid/coupled
 modes. Each job creates its own virtual environment, checks preserved source
 bytes, runs the actual example and validates the resulting frames, loads and
 structural receipts. Compact outputs are retained as workflow artifacts.
-Read the linked run's actual status; the existence of a workflow file alone is
-not a passing test.
+All three jobs passed in [run 48819777683](https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources/actions/runs/48819777683).
+For later commits, read the latest run's actual status; the existence of a
+workflow file alone is not a passing test.
 
 macOS commands are provided in the setup guide but have not been executed here.
 No claim is made that every operating system, historical paper campaign or

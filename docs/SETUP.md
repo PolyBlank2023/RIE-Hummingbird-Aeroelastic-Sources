@@ -145,23 +145,25 @@ overwriting it. To see options or request a traceback, use the example's
 
 ### Tested scope
 
-The candidate example passed in a newly created Python **3.13.7** environment
-on Windows, using an anonymous download of public repository commit
-`db405815e75299b68caf13a5e3438f6fdd5e3940` with the new example files overlaid:
+The public GitHub ZIP at engine commit
+`bd0480413aba64264350523c550c93a1beb90778` was downloaded anonymously and
+extracted into a new directory. A separate Python **3.13.7** Windows virtual
+environment installed all 11 direct pins in one pass, without system-site
+packages; `pip check` passed. Both rigid and coupled examples then completed
+with CLI exit 0 and passed the independent output checker. Python isolation
+and an audit hook blocked access to the original private project folders.
 
-- All 11 direct dependency pins installed, and `pip check` exited 0.
-- Rigid mode completed 12 native frames over 0.011 s with CLI exit 0.
-- Coupled mode completed the same 12 frames with CLI exit 0, 44 paired SHARPy
-  structural quarter advances (88 individual wing-beam advances), nonzero
-  maximum beam-Z displacement of approximately 0.158 mm, and actual structural
-  worker exit 0/closure. The measured wall time for that short coupled test was
-  23.85 s on the author's test machine, not a runtime guarantee.
+- Each mode completed 12 native frames over 0.011 s.
+- Coupled mode completed 44 paired SHARPy quarter advances (88 individual
+  wing-beam advances), with nonzero beam-Z response and owned-worker exit 0.
+- Fresh GitHub-hosted Windows rigid, Linux rigid and Linux coupled jobs all
+  passed. See the [verified CI run](https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources/actions/runs/48819777683).
 
-This establishes that candidate's actual execution in that clean environment.
-It does not by itself prove that a subsequent final public ZIP includes every
-new file; the published download needs a separate post-publication check.
-Linux/macOS command forms above are provided for users, but no successful
-Linux/macOS native execution or CI result is claimed by this candidate test.
+[Validation details](VALIDATION.md) and [machine-readable evidence](VALIDATION_RESULTS.json)
+record the tested engine commit and script hashes. These checks establish the
+small example's download-and-run functionality, not full paper reproduction,
+numerical convergence or physical/flight qualification. macOS command forms
+are provided, but macOS native execution has not been tested.
 
 ## 4. Check the downloaded scientific sources
 

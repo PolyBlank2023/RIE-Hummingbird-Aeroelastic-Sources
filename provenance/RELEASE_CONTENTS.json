@@ -19100,8 +19100,8 @@
   "authoredFiles": [
     {
       "path": "README.md",
-      "bytes": 9760,
-      "sha256": "009b724bcab24d968ab53552e3da115b1c9475d6381fa961f4d08b57fb7af930"
+      "bytes": 10091,
+      "sha256": "c220472bc58138a0ee9a7d886aa45b72979217bca538d71f93679d433685c759"
     },
     {
       "path": "LICENSE_STATUS.md",
@@ -19175,8 +19175,8 @@
     },
     {
       "path": "docs/SETUP.md",
-      "bytes": 13305,
-      "sha256": "b233290f0db3f89852fe481a1ee5c44f09ad097f3fd923b367881338958c7140"
+      "bytes": 13755,
+      "sha256": "263866b7966481d82d6a204b1f770b50e20279eee26711c234fb20601d79251b"
     },
     {
       "path": "docs/TROUBLESHOOTING.md",
@@ -19185,8 +19185,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 3017,
-      "sha256": "1211397317a070247b2ae2a1464a7fc02949f6e0c29600d5611395063d8e2551"
+      "bytes": 3485,
+      "sha256": "ddf0dc9f6cf663c57c81a1c0f154f66fb87f8577e8070bdb0d7ad220b75c9df5"
     },
     {
       "path": "examples/run_minimal_simulation.py",
@@ -19212,6 +19212,11 @@
       "path": ".github/workflows/native-example.yml",
       "bytes": 3178,
       "sha256": "aa5db9f7425bfa090e39d39122d45ceac03e215695a9b0de6937f9b616f1f630"
+    },
+    {
+      "path": "docs/VALIDATION_RESULTS.json",
+      "bytes": 1812,
+      "sha256": "ea492aa81486a1ea950039ebc30597835d4c31950632044b9128d7d62d6d4808"
     }
   ],
   "requiredScientificBindingCount": 1905,
@@ -28793,5 +28798,16 @@
     "cleanVenvInstallPassed": true,
     "publicUpdatedZipRetestStatus": "pending after publication",
     "fullHistoricalPaperReproductionClaim": false
+  },
+  "publicValidation": {
+    "recordedUtc": "2026-12-11T16:04:29.864840+00:00",
+    "testedEngineCommit": "bd0480413aba64264350523c550c93a1beb90778",
+    "anonymousDownloadAndCleanVenvPassed": true,
+    "privateAuthorRootsBlocked": true,
+    "windowsRigidAndCoupledPassed": true,
+    "hostedWindowsRigidPassed": true,
+    "hostedLinuxRigidAndCoupledPassed": true,
+    "ciRunURL": "https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources/actions/runs/48819777683",
+    "fullPaperReproductionClaim": false
   }
 }

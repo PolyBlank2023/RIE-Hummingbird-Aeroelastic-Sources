@@ -4,7 +4,7 @@ Research source release accompanying the Results in Engineering paper.
 Repository: https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources
 
 **Start here:** [Setup guide](docs/SETUP.md) · [Small runnable example](examples/run_minimal_simulation.py)
-· [Troubleshooting](docs/TROUBLESHOOTING.md)
+· [Troubleshooting](docs/TROUBLESHOOTING.md) · [Validation results](docs/VALIDATION.md)
 
 ## Run a small example
 
@@ -32,6 +32,11 @@ Docker-backed `--mode coupled` example. That mode advances two real SHARPy beams
 This coarse 12-frame cold-start example is a runnable engine demonstration,
 not a reproduction of every paper result, a convergence study or a flight test.
 The original paper campaigns have separate historical data and source guards.
+
+**Download-and-run checks passed:** an anonymous public ZIP in a clean Windows
+environment ran both modes with private author folders blocked. Fresh
+GitHub-hosted Windows rigid, Linux rigid and Linux coupled jobs also passed.
+See the [tested scope and CI evidence](docs/VALIDATION.md).
 
 **Paper:** [Read on ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2590123026055106)
 | [DOI: 10.1016/j.rineng.2026.114503](https://doi.org/10.1016/j.rineng.2026.114503)
