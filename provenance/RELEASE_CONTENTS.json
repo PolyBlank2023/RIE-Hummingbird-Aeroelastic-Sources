@@ -19150,8 +19150,13 @@
     },
     {
       "path": "docs/GUI.md",
-      "bytes": 7249,
-      "sha256": "6ee82bada7ce96d9ba08af5db9e75c193cd4cf77474dbafc27c76176ec9c3af0"
+      "bytes": 7714,
+      "sha256": "e8791ca13db0caf99e75ea661aad539b75adc6d0c6af157400c8f3ee0206fd0a"
+    },
+    {
+      "path": "docs/GUI_VALIDATION.json",
+      "bytes": 3498,
+      "sha256": "7e591b4c1d867f9358348fc7f4b6cf4b825cb81ee0c0197ed8bdf7877c4efc56"
     },
     {
       "path": "docs/SETUP.md",
@@ -19220,8 +19225,8 @@
     },
     {
       "path": "gui/app.py",
-      "bytes": 36944,
-      "sha256": "7697b50fcae56e10b8b0cdab8f94f23d8ddb4439542576dafb475a08d0e1e30f"
+      "bytes": 37112,
+      "sha256": "8367ff545c905c4ae47149c80f19d570a18446e467705803c0f8fae852000518"
     },
     {
       "path": "gui/jobs.py",
@@ -19260,8 +19265,8 @@
     },
     {
       "path": "tests/test_gui_frontend.py",
-      "bytes": 5277,
-      "sha256": "ee7307ff8466913bdd81084b5d1b7ca49cfcb90f3b720c352ac541e73bdf8674"
+      "bytes": 5672,
+      "sha256": "b0e8f71f4f0a7d52e228baf324b2926eaffaa0a6b699bd22cca1edd8f38caa17"
     },
     {
       "path": "tests/test_gui_jobs.py",
@@ -28875,10 +28880,14 @@
     "priorManifestSha256": "25ade624b48e52e2c29ac3166530ca045600bc8feda93eace7e48b10871ea0de",
     "entryPoint": "Launch_GUI.pyw",
     "frozenScientificFilesChanged": false,
-    "stdlibRegressionTestsPassed": 26,
+    "stdlibRegressionTestsPassed": 27,
     "windowsTkWidgetAndSavedNativeResultDisplayPassed": true,
-    "newNativeJobIntegrationStatus": "Check latest GitHub Actions run; local native execution deferred for low Windows commit headroom.",
+    "newNativeJobIntegrationStatus": "Passed on fresh GitHub-hosted Windows rigid and Linux rigid/coupled jobs.",
     "nativeResultsRemainFixedRigDemonstrator": true,
-    "flightOrHoverClaim": false
+    "flightOrHoverClaim": false,
+    "testedNativeCommit": "15eeb45dc19dedfaa49ef2b3f7998c0f064fdf44",
+    "ciRunURL": "https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources/actions/runs/48902547295",
+    "anonymousPublicZipStdlibAndTkTestsPassed": true,
+    "postNativeTestDisplayCorrectionLocallyVerified": true
   }
 }

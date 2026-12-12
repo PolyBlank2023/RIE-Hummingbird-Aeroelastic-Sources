@@ -538,7 +538,8 @@ class Application(ttk.Frame):
             summary = result.get('summary') or {}
             config = result.get('configuration') or {}
             frames = result.get('frames') or []
-            state = summary.get('status', result.get('job', {}).get('stage', 'unknown'))
+            job = result.get('job') or {}
+            state = job.get('stage') or summary.get('status', 'unknown')
             mode = config.get('mode', result.get('parameters', {}).get('mode', '?'))
             self.result_title.configure(text=f"{str(state).title()} · {mode} native recording · {len(frames)} frames")
             self.result_info.configure(text=f"Saved run {identity}  |  "
@@ -596,6 +597,8 @@ class Application(ttk.Frame):
             text += ['', 'INDEPENDENT OUTPUT CHECK', str(result['independent_validation'])]
         if summary.get('failure'):
             text += ['', 'FAILURE / PARTIAL RESULT', str(summary['failure'])]
+        if result.get('job', {}).get('error'):
+            text += ['', 'DESKTOP JOB / OUTPUT CHECK FAILURE', str(result['job']['error'])]
         if result.get('errors'):
             text += ['', 'RESULT LOADING NOTES', *map(str, result['errors'])]
         text += ['', 'INTERPRETATION',

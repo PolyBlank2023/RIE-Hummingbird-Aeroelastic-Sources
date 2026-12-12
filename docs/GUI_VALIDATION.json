@@ -1,0 +1,103 @@
+{
+  "schema": "rie-desktop-gui-validation-1",
+  "recordedUtc": "2026-12-12T00:05:18.901785+00:00",
+  "testedNativeCommit": "15eeb45dc19dedfaa49ef2b3f7998c0f064fdf44",
+  "nativeEntryAndJobServiceUnchangedAfterTest": true,
+  "nativeBindings": [
+    {
+      "path": "examples/run_minimal_simulation.py",
+      "sha256": "673ab4c94c5d9b67839c1d43a777675b7d310c8afa6bd5d7345cfec7634cf653"
+    },
+    {
+      "path": "examples/check_output.py",
+      "sha256": "f8d834726b2c9e867a89adb96e1d1412b92ff195c077736e1bf6f83981fb0a0b"
+    },
+    {
+      "path": "examples/requirements.txt",
+      "sha256": "a791c5fce07b33b8b884c6aa3fd40a0b5efbdd0d1e26517b887305d0752da471"
+    },
+    {
+      "path": "gui/jobs.py",
+      "sha256": "25705d2db8cdda18cd4c58eab3e8c29884a85101c55bb3cf9b64b1c610e1b25e"
+    },
+    {
+      "path": "gui/rendering.py",
+      "sha256": "54a384b0a3c5d2c8331af74b9f3140a761ff051a0e76b6e16fd1755a6e264440"
+    },
+    {
+      "path": "tools/check_gui_native.py",
+      "sha256": "4c394625db9cd840dce021f887e44690472b9c5d2b9caf9c515a446aa8adcb80"
+    },
+    {
+      "path": ".github/workflows/native-example.yml",
+      "sha256": "b968e44673e75dc67c26fed86fb2e8ac95b070509cb981ca804ea49af860af62"
+    },
+    {
+      "path": "Launch_GUI.pyw",
+      "sha256": "0d2b6e37a9098de70919b1e01c95e171d5184b62f222c74673a171c0b5292e1c"
+    },
+    {
+      "path": "Launch_GUI.cmd",
+      "sha256": "d6307d1b6a0f02e5075f9de7d4abeeec87ca707bb227921f897083583a966c3e"
+    }
+  ],
+  "workflowRun": "https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources/actions/runs/48902547295",
+  "hostedJobs": [
+    {
+      "platform": "Windows",
+      "mode": "rigid",
+      "wingCase": "Curve_Example_105_SpanOnly",
+      "frequencyHz": 22,
+      "flapAmplitudeDeg": 60,
+      "twistAmplitudeDeg": 18,
+      "camberScale": 0.5,
+      "stiffnessScale": 3,
+      "frames": 12,
+      "status": "passed",
+      "freshVenvViaDesktopJobService": true
+    },
+    {
+      "platform": "Linux",
+      "mode": "rigid",
+      "wingCase": "S6_C1_baseline",
+      "frames": 12,
+      "status": "passed",
+      "freshVenvViaDesktopJobService": true
+    },
+    {
+      "platform": "Linux",
+      "mode": "coupled",
+      "wingCase": "S6_C1_baseline",
+      "frames": 12,
+      "status": "passed",
+      "freshVenvViaDesktopJobService": true,
+      "actualSharpyBeams": 2,
+      "pairedStructuralQuarterSteps": 44
+    }
+  ],
+  "anonymousPublicZip": {
+    "commit": "15eeb45dc19dedfaa49ef2b3f7998c0f064fdf44",
+    "bytes": 29184282,
+    "files": 2764,
+    "allArchivedFilesVerified": 2727,
+    "requiredScientificBindingsVerified": 1905,
+    "stdlibAndTkRegressionTestsPassed": 26,
+    "newNativeRunPerformedLocally": false
+  },
+  "subsequentDisplayCorrection": {
+    "change": "Failed desktop/output-check state overrides native-completed summary label.",
+    "stdlibRegressionTestsIncludingActualWindowsTkPassed": 27,
+    "nativeEngineChanges": false,
+    "nativeRetestRequired": false
+  },
+  "windowsVisualCheck": {
+    "actualSavedCoupledRecordingFrames": 12,
+    "independentOutputCheckPassed": true,
+    "nativeWingAndWakeMeshDisplayed": true,
+    "signedLoadPlotDisplayed": true
+  },
+  "localNativeExecutionDeferredReason": "Windows available commit was below the 2 GiB preflight reserve.",
+  "numericalConvergenceEstablished": false,
+  "fullPaperReproductionEstablished": false,
+  "flightOrHoverClaim": false
+}

@@ -110,7 +110,7 @@ For command-line equivalents and dependency details, see [SETUP.md](SETUP.md).
 
 ## Checks included in this release
 
-Twenty-six standard-library regression checks cover parameter bounds, fixture
+Twenty-seven standard-library regression checks cover parameter bounds, fixture
 geometry preservation, cancellation, isolated installation, job ownership,
 saved-result consistency and native widget construction. The Windows visual
 check loaded a real completed coupled recording, displayed its wing/wake mesh
@@ -122,3 +122,9 @@ engines. Windows rigid mode exercises the 105 mm wing at 22 Hz with changed
 stroke, twist and camber; Linux rigid and coupled modes exercise the baseline.
 Read the latest run's actual conclusion for current pass/fail status. Tk tests
 skip when no display exists; pure field-mapping tests and native jobs still run.
+
+All three native jobs passed in [run 48902547295](https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources/actions/runs/48902547295),
+testing engine commit `15eeb45dc19dedfaa49ef2b3f7998c0f064fdf44`. That run
+included 26 regression tests; the subsequent failure-label regression brings
+the locally passing suite to 27. The solver, job service and requirements are
+unchanged by that display correction. [Exact validation record](GUI_VALIDATION.json).

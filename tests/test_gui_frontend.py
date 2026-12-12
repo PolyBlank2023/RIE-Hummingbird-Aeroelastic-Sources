@@ -107,6 +107,13 @@ class TkApplicationTests(unittest.TestCase):
         self.assertIn('25.0 Hz', self.app.result_info['text'])
         self.assertTrue(self.app.viewer.canvas.find_all())
 
+    def test_output_check_failure_overrides_native_completed_label(self):
+        result = self._result()
+        result['job'].update(stage='failed', error='Native frame clocks differ.')
+        self.app._display_result(result)
+        self.assertTrue(self.app.result_title['text'].startswith('Failed'))
+        self.assertIn('Native frame clocks differ.', self.app.details.get('1.0', 'end'))
+
     def test_pause_and_new_recording_cancel_the_replay_callback(self):
         frames = self._result()['frames']
         viewer = self.app.viewer
