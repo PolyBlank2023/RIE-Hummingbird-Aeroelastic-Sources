@@ -1,5 +1,11 @@
 # Download and execution checks
 
+The subsequent [desktop GUI](GUI.md) adds editable parameters, recorded mesh/wake
+playback and saved-result inspection. Its regression and integration scope is
+documented in that guide. The current workflow prepares and runs the native
+example through the same job service as the GUI. The specific earlier evidence
+below remains tied to its recorded engine commit.
+
 The portable example passed fresh-download and fresh-environment checks,
 separately from the original author's installed simulation environments.
 The tested engine commit is `bd0480413aba64264350523c550c93a1beb90778`.

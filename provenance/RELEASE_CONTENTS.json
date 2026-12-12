@@ -19099,19 +19099,14 @@
   ],
   "authoredFiles": [
     {
-      "path": "README.md",
-      "bytes": 10091,
-      "sha256": "c220472bc58138a0ee9a7d886aa45b72979217bca538d71f93679d433685c759"
+      "path": ".gitattributes",
+      "bytes": 88,
+      "sha256": "c098a6c8d8b93deb9ede804c1f9009e30bc3fe4e723fd9a744f065623e879f39"
     },
     {
-      "path": "LICENSE_STATUS.md",
-      "bytes": 1507,
-      "sha256": "55a4a5745b0d738aa889458294500ed3b64d55820cf218fb57a1dafa6e4b01c3"
-    },
-    {
-      "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 1595,
-      "sha256": "dea9e8cf83ca132f3a573d5a44af572f54511178ccec0de922d05a32ba5025a2"
+      "path": ".github/workflows/native-example.yml",
+      "bytes": 3044,
+      "sha256": "b968e44673e75dc67c26fed86fb2e8ac95b070509cb981ca804ea49af860af62"
     },
     {
       "path": ".gitignore",
@@ -19119,29 +19114,9 @@
       "sha256": "635b1dd19e299be33ede6f8c3d476f7106b0abf8afdce1de3db5e674cedc599c"
     },
     {
-      "path": "tools/verify_source.py",
-      "bytes": 3244,
-      "sha256": "4abdac3904b1bee1e888a06f2c66d11d0b5192788203a1569546a94f2cd56a85"
-    },
-    {
-      "path": "provenance/EXCLUDED_ARCHIVE_MEMBERS.json",
-      "bytes": 1085232,
-      "sha256": "5bd3dcb8331b84f91a8d97e110cee1173ddf5ccc94fa5c9892e1e70a87e81cd2"
-    },
-    {
-      "path": "provenance/REGRESSION_FIXTURES.json",
-      "bytes": 4926,
-      "sha256": "fd9e2a92ad5274c6657291c8570cbecd5b5c7fa2ee136ca21adc7f722d76ae1b"
-    },
-    {
-      "path": "provenance/CONTENT_SCREEN_SUMMARY.json",
-      "bytes": 297,
-      "sha256": "887a205424ebd675c70fd68bdc8ced62a0e0e30796c34878350a88af81b46839"
-    },
-    {
-      "path": ".gitattributes",
-      "bytes": 88,
-      "sha256": "c098a6c8d8b93deb9ede804c1f9009e30bc3fe4e723fd9a744f065623e879f39"
+      "path": "CITATION.bib",
+      "bytes": 469,
+      "sha256": "22090c900227488fe616f6f7a539d0ecddc6877869c439f7f6b631415d36822f"
     },
     {
       "path": "LICENSE",
@@ -19149,9 +19124,54 @@
       "sha256": "99b0d13b2d8fd04572d4303b3cdf6c42d156ceb5bf2e147bcf806c3b7e4952fa"
     },
     {
-      "path": "CITATION.bib",
-      "bytes": 469,
-      "sha256": "22090c900227488fe616f6f7a539d0ecddc6877869c439f7f6b631415d36822f"
+      "path": "LICENSE_STATUS.md",
+      "bytes": 1507,
+      "sha256": "55a4a5745b0d738aa889458294500ed3b64d55820cf218fb57a1dafa6e4b01c3"
+    },
+    {
+      "path": "Launch_GUI.cmd",
+      "bytes": 361,
+      "sha256": "d6307d1b6a0f02e5075f9de7d4abeeec87ca707bb227921f897083583a966c3e"
+    },
+    {
+      "path": "Launch_GUI.pyw",
+      "bytes": 1535,
+      "sha256": "0d2b6e37a9098de70919b1e01c95e171d5184b62f222c74673a171c0b5292e1c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10895,
+      "sha256": "aa258e265f378ef4e81029fde861e07d087a0a06f6bfb9ff972e6e0c39c0a48d"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 1595,
+      "sha256": "dea9e8cf83ca132f3a573d5a44af572f54511178ccec0de922d05a32ba5025a2"
+    },
+    {
+      "path": "docs/GUI.md",
+      "bytes": 7249,
+      "sha256": "6ee82bada7ce96d9ba08af5db9e75c193cd4cf77474dbafc27c76176ec9c3af0"
+    },
+    {
+      "path": "docs/SETUP.md",
+      "bytes": 15410,
+      "sha256": "8a7e7995b321011a45303980ad5890c7eac9d6e7b7d54bba477cf201e79e5fba"
+    },
+    {
+      "path": "docs/TROUBLESHOOTING.md",
+      "bytes": 7892,
+      "sha256": "03e5360aa471a51d34ec62d00c0ccb1f0416aff51478cb38a91569d7bcf1513c"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "bytes": 3851,
+      "sha256": "1e344bf7d2477e1e2108c2b3d32f974a5bbadf01eae6fc732be2901cddc79486"
+    },
+    {
+      "path": "docs/VALIDATION_RESULTS.json",
+      "bytes": 1812,
+      "sha256": "ea492aa81486a1ea950039ebc30597835d4c31950632044b9128d7d62d6d4808"
     },
     {
       "path": "docs/images/README.md",
@@ -19169,39 +19189,9 @@
       "sha256": "d4d26149b12d921048479ae834ef91358f67047318e79f1cda15512ce0bc5580"
     },
     {
-      "path": "provenance/PAPER_METADATA.json",
-      "bytes": 3913,
-      "sha256": "56400878598488609fbde9deb13ae40b05a3da223ed90747831b5be1335aa28b"
-    },
-    {
-      "path": "docs/SETUP.md",
-      "bytes": 13755,
-      "sha256": "263866b7966481d82d6a204b1f770b50e20279eee26711c234fb20601d79251b"
-    },
-    {
-      "path": "docs/TROUBLESHOOTING.md",
-      "bytes": 7892,
-      "sha256": "03e5360aa471a51d34ec62d00c0ccb1f0416aff51478cb38a91569d7bcf1513c"
-    },
-    {
-      "path": "docs/VALIDATION.md",
-      "bytes": 3485,
-      "sha256": "ddf0dc9f6cf663c57c81a1c0f154f66fb87f8577e8070bdb0d7ad220b75c9df5"
-    },
-    {
-      "path": "examples/run_minimal_simulation.py",
-      "bytes": 17274,
-      "sha256": "fb4a019aab22a859d60e5573f7236a04f963dc8a4fda1daa5416923d4407ec4e"
-    },
-    {
       "path": "examples/check_output.py",
       "bytes": 19937,
       "sha256": "f8d834726b2c9e867a89adb96e1d1412b92ff195c077736e1bf6f83981fb0a0b"
-    },
-    {
-      "path": "examples/requirements.txt",
-      "bytes": 528,
-      "sha256": "a791c5fce07b33b8b884c6aa3fd40a0b5efbdd0d1e26517b887305d0752da471"
     },
     {
       "path": "examples/requirements-tested-windows-py313.txt",
@@ -19209,14 +19199,84 @@
       "sha256": "bff92fb6c99e03aa6ba8f9424456b5e86a35c74ca85259357f3b375ec8780441"
     },
     {
-      "path": ".github/workflows/native-example.yml",
-      "bytes": 3178,
-      "sha256": "aa5db9f7425bfa090e39d39122d45ceac03e215695a9b0de6937f9b616f1f630"
+      "path": "examples/requirements.txt",
+      "bytes": 528,
+      "sha256": "a791c5fce07b33b8b884c6aa3fd40a0b5efbdd0d1e26517b887305d0752da471"
     },
     {
-      "path": "docs/VALIDATION_RESULTS.json",
-      "bytes": 1812,
-      "sha256": "ea492aa81486a1ea950039ebc30597835d4c31950632044b9128d7d62d6d4808"
+      "path": "examples/run_minimal_simulation.py",
+      "bytes": 20469,
+      "sha256": "673ab4c94c5d9b67839c1d43a777675b7d310c8afa6bd5d7345cfec7634cf653"
+    },
+    {
+      "path": "gui/__init__.py",
+      "bytes": 72,
+      "sha256": "9dcddff779f261d1470a92e81e44cc19d940b4a82a86179f5fa29abb474473bd"
+    },
+    {
+      "path": "gui/__main__.py",
+      "bytes": 143,
+      "sha256": "58ef28d1164a8d28f6e53eaeaaca268e1a496755c3e9971992ccf9b556fcec4d"
+    },
+    {
+      "path": "gui/app.py",
+      "bytes": 36944,
+      "sha256": "7697b50fcae56e10b8b0cdab8f94f23d8ddb4439542576dafb475a08d0e1e30f"
+    },
+    {
+      "path": "gui/jobs.py",
+      "bytes": 43425,
+      "sha256": "25705d2db8cdda18cd4c58eab3e8c29884a85101c55bb3cf9b64b1c610e1b25e"
+    },
+    {
+      "path": "gui/rendering.py",
+      "bytes": 2134,
+      "sha256": "54a384b0a3c5d2c8331af74b9f3140a761ff051a0e76b6e16fd1755a6e264440"
+    },
+    {
+      "path": "provenance/CONTENT_SCREEN_SUMMARY.json",
+      "bytes": 297,
+      "sha256": "887a205424ebd675c70fd68bdc8ced62a0e0e30796c34878350a88af81b46839"
+    },
+    {
+      "path": "provenance/EXCLUDED_ARCHIVE_MEMBERS.json",
+      "bytes": 1085232,
+      "sha256": "5bd3dcb8331b84f91a8d97e110cee1173ddf5ccc94fa5c9892e1e70a87e81cd2"
+    },
+    {
+      "path": "provenance/PAPER_METADATA.json",
+      "bytes": 3913,
+      "sha256": "56400878598488609fbde9deb13ae40b05a3da223ed90747831b5be1335aa28b"
+    },
+    {
+      "path": "provenance/REGRESSION_FIXTURES.json",
+      "bytes": 4926,
+      "sha256": "fd9e2a92ad5274c6657291c8570cbecd5b5c7fa2ee136ca21adc7f722d76ae1b"
+    },
+    {
+      "path": "tests/test_example_parameters.py",
+      "bytes": 6260,
+      "sha256": "09a8764b851d11b0286a874450a13d3c5ae6f7c7533059ddbe6fa333f13454c2"
+    },
+    {
+      "path": "tests/test_gui_frontend.py",
+      "bytes": 5277,
+      "sha256": "ee7307ff8466913bdd81084b5d1b7ca49cfcb90f3b720c352ac541e73bdf8674"
+    },
+    {
+      "path": "tests/test_gui_jobs.py",
+      "bytes": 12017,
+      "sha256": "98165252ca41569415bd643b8d0e6d29c6620ba902f88d14d476f884723d8cc3"
+    },
+    {
+      "path": "tools/check_gui_native.py",
+      "bytes": 3672,
+      "sha256": "4c394625db9cd840dce021f887e44690472b9c5d2b9caf9c515a446aa8adcb80"
+    },
+    {
+      "path": "tools/verify_source.py",
+      "bytes": 3244,
+      "sha256": "4abdac3904b1bee1e888a06f2c66d11d0b5192788203a1569546a94f2cd56a85"
     }
   ],
   "requiredScientificBindingCount": 1905,
@@ -28809,5 +28869,16 @@
     "hostedLinuxRigidAndCoupledPassed": true,
     "ciRunURL": "https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources/actions/runs/48819777683",
     "fullPaperReproductionClaim": false
+  },
+  "desktopGuiUpdate": {
+    "createdUtc": "2026-12-12T00:00:34.418776+00:00",
+    "priorManifestSha256": "25ade624b48e52e2c29ac3166530ca045600bc8feda93eace7e48b10871ea0de",
+    "entryPoint": "Launch_GUI.pyw",
+    "frozenScientificFilesChanged": false,
+    "stdlibRegressionTestsPassed": 26,
+    "windowsTkWidgetAndSavedNativeResultDisplayPassed": true,
+    "newNativeJobIntegrationStatus": "Check latest GitHub Actions run; local native execution deferred for low Windows commit headroom.",
+    "nativeResultsRemainFixedRigDemonstrator": true,
+    "flightOrHoverClaim": false
   }
 }

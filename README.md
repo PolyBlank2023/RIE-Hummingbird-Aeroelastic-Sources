@@ -3,8 +3,21 @@
 Research source release accompanying the Results in Engineering paper.
 Repository: https://github.com/PolyBlank2023/RIE-Hummingbird-Aeroelastic-Sources
 
-**Start here:** [Setup guide](docs/SETUP.md) · [Small runnable example](examples/run_minimal_simulation.py)
+**Start here:** [Desktop GUI](docs/GUI.md) · [Setup guide](docs/SETUP.md) · [Small runnable example](examples/run_minimal_simulation.py)
 · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Validation results](docs/VALIDATION.md)
+
+## Open the desktop GUI
+
+On Windows, install Python 3.13 with Tcl/Tk, extract this repository, and
+double-click **Launch_GUI.pyw** (or **Launch_GUI.cmd**). Click **Prepare
+environment**, choose a 70 mm or 105 mm wing, adjust the flapping settings, and
+run the calculation. View signed load plots and replay the calculated wing mesh
+and wake inside the window. Coupled mode uses real SHARPy beams and requires
+Docker. [GUI guide and limits](docs/GUI.md).
+
+The GUI controls the portable fixed-body example below. It is separate from
+the later V5 hovering/path-control simulator. Python and native dependencies
+remain prerequisites; the launcher prepares an isolated local environment.
 
 ## Run a small example
 
@@ -56,8 +69,9 @@ the method; they are not measured deformation.*
 
 This is the paper's **fixed-vehicle coupled wing-design code**, based on the
 verified `Simulator_Source_and_Inputs_Rev65_v2.zip` archival delivery. It is not
-the later V5 MuJoCo hovering/path-control simulator and is not a portable GUI
-installer. Rev66 changed authorship/declarations, while retaining the scientific
+the later V5 MuJoCo hovering/path-control simulator. A new desktop GUI wraps the
+portable example; it is separate from the archived study interfaces.
+Rev66 changed authorship/declarations, while retaining the scientific
 results; the November journal packaging also retained those results.
 
 The original `paper_source_tree/` relative layout and scientific file bytes are
@@ -129,7 +143,7 @@ blindly or replace all paths inside sealed sources/receipts. Relocation requires
 a separately qualified working copy with fresh inputs, output/owner identities
 and source/environment checks. The portable demonstration does not supply those
 missing campaign references or establish Fluent reopening, a UDF rebuild,
-paper-result reproduction or GUI portability.
+paper-result reproduction or portability of the archived GUI applications.
 
 SHARPy remains an external digest-pinned Linux container; Python/runtime records
 are dependency evidence, not redistributed installers. Install authorized host

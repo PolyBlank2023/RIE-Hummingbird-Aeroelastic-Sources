@@ -5,6 +5,11 @@ Use a fresh checkout and a fresh Python environment. The existing
 `paper_source_tree/` is an archival scientific source tree; its historical
 campaign commands are not a portable installer or a ready-to-resume job.
 
+For an interface without simulation commands, use the new [desktop GUI](GUI.md).
+On Windows, double-click `Launch_GUI.pyw` or `Launch_GUI.cmd`, then prepare the
+environment and run from its controls. The steps below remain available for
+command-line use and detailed dependency setup.
+
 ## 1. Download the repository
 
 Git is recommended because it preserves the layout and lets you update the
@@ -123,6 +128,29 @@ aerodynamic load is held through four structural quarter steps and the beam
 response updates the following wing geometry. It does not implement the full
 paper's converged same-time Native-F5 trial iteration. Its outputs must not be
 labelled a numerical reproduction of those Native-F5 results.
+
+### Adjust wing and motion settings
+
+The [desktop GUI](GUI.md) exposes the following options without typing commands.
+The equivalent CLI selects a complete archived planform and overrides motion:
+
+```text
+python -B examples/run_minimal_simulation.py --wing-case Curve_Example_105_SpanOnly --frequency-hz 22 --flap-amplitude-deg 60 --twist-amplitude-deg 18 --camber-scale 0.5 --stiffness-scale 3 --mode rigid --steps 12 --output outputs/wing105
+```
+
+Use your `.venv` Python executable as in the preceding examples. Omitted motion
+options retain the selected fixture's values: the 70 mm baseline uses 25 Hz,
+55° stroke amplitude and 24° twist; the 105 mm design uses 25 Hz, 80° and 24°.
+The camber default is 0.35 and effective stiffness default is 4.285714285714286.
+The stiffness scale affects coupled mode only. Input bounds and their meaning
+are listed in the GUI guide. These are short fixed-rig tests; input flexibility
+does not establish valid settled loads for every combination.
+
+The GUI also passes `--cancel-file` with an owner-created marker path. A stop
+request is checked at safe native boundaries, preserves partial output and
+closes the run's own structural worker. Cancelled runs exit 130 and cannot pass
+the completed-output checker. An in-progress native request can take time to
+return before cancellation is handled.
 
 ### Generated files and checks
 

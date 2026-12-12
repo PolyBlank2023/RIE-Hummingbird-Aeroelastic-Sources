@@ -27,9 +27,31 @@ REVISION = ROOT/'paper_source_tree/Simulation_Refinement_20261015/experimental_b
 DONOR = REVISION/'01_sources/donor_native'
 PORT = REVISION/'02_simulator/Hummingbird_Robot_Wing_Simulator_V2_Pure/hummingbird_simulator/revision_native'
 CASE = REVISION/'03_cases/native_inputs/S6_C1_baseline/case.dat'
+WING_CASES = {
+    'S6_C1_baseline': CASE,
+    'Curve_Example_105_SpanOnly': DONOR/'fixtures/v2/Curve_Example_105_SpanOnly/case.dat',
+}
 
 
-def arguments():
+class CancelledError(RuntimeError):
+    """The owner requested a stop at a safe native boundary."""
+
+
+def check_cancelled(cancel_file):
+    if cancel_file is not None and cancel_file.exists():
+        raise CancelledError('Calculation cancelled; completed native output is retained.')
+
+
+def configured_case(case, args):
+    """Change motion only, retaining every source-bound planform coordinate."""
+    changes = {field: value for field, value in (
+        ('flapping_rate_hz', args.frequency_hz),
+        ('flapping_angle_deg', args.flap_amplitude_deg),
+        ('twist_angle_deg', args.twist_amplitude_deg)) if value is not None}
+    return replace(case, **changes)
+
+
+def arguments(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--mode', choices=('rigid', 'coupled'), default='rigid',
                         help='rigid: genuine UVLM with prescribed geometry; coupled: UVLM plus two live SHARPy beams')
@@ -37,12 +59,34 @@ def arguments():
     parser.add_argument('--output', type=Path, default=ROOT/'outputs/minimal',
                         help='new output directory; an existing directory is never overwritten')
     parser.add_argument('--wall-budget-s', type=float, default=300.0)
+    parser.add_argument('--wing-case', choices=tuple(WING_CASES), default='S6_C1_baseline',
+                        help='source-bound planform fixture; preserves all control points and lengths')
+    parser.add_argument('--frequency-hz', type=float, default=None,
+                        help='flapping frequency, 1 to 40 Hz; omitted uses the fixture value')
+    parser.add_argument('--flap-amplitude-deg', type=float, default=None,
+                        help='flapping angular amplitude, 1 to 85 degrees; omitted uses the fixture value')
+    parser.add_argument('--twist-amplitude-deg', type=float, default=None,
+                        help='twist amplitude, 0 to 85 degrees; omitted uses the fixture value')
+    parser.add_argument('--camber-scale', type=float, default=.35,
+                        help='reference membrane camber multiplier, 0.01 to 1 (not a material property)')
+    parser.add_argument('--stiffness-scale', type=float, default=4.285714285714286,
+                        help='effective SHARPy beam stiffness scale, 0.1 to 20; coupled mode only')
+    parser.add_argument('--cancel-file', type=Path, default=None,
+                        help='stop at a safe native boundary if this owner-created marker exists')
     parser.add_argument('--debug', action='store_true', help='print traceback details when setup or native execution fails')
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     if not 2 <= args.steps <= 128:
         parser.error('--steps must be between 2 and 128')
     if not math.isfinite(args.wall_budget_s) or args.wall_budget_s <= 0:
         parser.error('--wall-budget-s must be positive and finite')
+    for flag, value, low, high in (
+        ('--frequency-hz', args.frequency_hz, 1., 40.),
+        ('--flap-amplitude-deg', args.flap_amplitude_deg, 1., 85.),
+        ('--twist-amplitude-deg', args.twist_amplitude_deg, 0., 85.),
+        ('--camber-scale', args.camber_scale, .01, 1.),
+        ('--stiffness-scale', args.stiffness_scale, .1, 20.)):
+        if value is not None and (not math.isfinite(value) or not low <= value <= high):
+            parser.error(f'{flag} must be finite and between {low:g} and {high:g}')
     return args
 
 
@@ -56,6 +100,7 @@ def run(args):
         raise ValueError('Output must not be inside the frozen scientific source tree.')
     output.mkdir(parents=True, exist_ok=False)
     args._output_created = True
+    check_cancelled(args.cancel_file)
     cache = output/'.cache'
     cache.mkdir()
     os.environ['NUMBA_CACHE_DIR'] = str(cache/'numba')
@@ -79,10 +124,12 @@ def run(args):
 
     # Same parser relocation seam used by the retained fixed-vehicle backend.
     # Only a runtime directory variable changes; the source file is untouched.
-    material_geometry.FIXTURE_ROOT = CASE.parent.parent
-    case = material_geometry.load_v2_case(CASE.parent.name)
+    case_path = WING_CASES[args.wing_case]
+    material_geometry.FIXTURE_ROOT = case_path.parent.parent
+    case = configured_case(material_geometry.load_v2_case(case_path.parent.name), args)
+    material_geometry.validate_case(case)
     dt, span_panels, chord_panels, elements = .001, 4, 2, 2
-    flexibility, stiffness, mount_height = .35, 4.285714285714286, .025
+    flexibility, stiffness, mount_height = args.camber_scale, args.stiffness_scale, .025
     reference = material_geometry.planform_area(case)/case.semi_span_m
     phase_rate = 2*math.pi*case.flapping_rate_hz
     cg = np.zeros(3)
@@ -93,7 +140,9 @@ def run(args):
     started = time.perf_counter()
     configuration = {
         'schema': 'rie-portable-minimal-example-1', 'mode': args.mode,
-        'case': CASE.relative_to(ROOT).as_posix(), 'caseSha256': hashlib.sha256(CASE.read_bytes()).hexdigest(),
+        'wingCase': args.wing_case,
+        'case': case_path.relative_to(ROOT).as_posix(), 'caseSha256': hashlib.sha256(case_path.read_bytes()).hexdigest(),
+        'semiSpanM': case.semi_span_m, 'rootChordM': case.root_chord_m, 'tipChordM': case.tip_chord_m,
         'nativeDtS': dt, 'structuralDtS': dt/4, 'nativeFramesRequested': args.steps,
         'spanPanels': span_panels, 'chordPanels': chord_panels, 'beamElements': elements,
         'frequencyHz': case.flapping_rate_hz, 'flapAmplitudeDeg': case.flapping_angle_deg,
@@ -110,6 +159,7 @@ def run(args):
     write_json(output/'configuration.json', configuration)
 
     def budget():
+        check_cancelled(args.cancel_file)
         if time.perf_counter()-started > args.wall_budget_s:
             raise TimeoutError('Minimal example wall budget exceeded; partial output retained.')
 
@@ -152,6 +202,7 @@ def run(args):
         return loads, receipts
 
     session_context = nullcontext(None)
+    budget()
     if args.mode == 'coupled':
         from scripts.experimental_bounded_sharpy_session import ExperimentalBoundedSharpySession
         from v5_app.sharpy_bridge import image_available, SHARPY_IMAGE
@@ -165,9 +216,11 @@ def run(args):
     failure = None
     worker = None
     try:
+        budget()
         with session_context as session, (output/'frames.jsonl').open('w', encoding='utf-8') as stream:
+            worker = session
+            budget()
             if session is not None:
-                worker = session
                 beam = {'dtS': dt/4, 'numSteps': (args.steps-1)*4, 'spanM': case.semi_span_m,
                         'meanChordM': reference, 'elements': elements, 'stiffnessScale': stiffness,
                         'thicknessM': .001}
@@ -223,6 +276,8 @@ def run(args):
             aero.run(geometry_frame(), next_geometry, on_frame)
             status = 'completed' if len(rows) == args.steps else 'failed'
     except Exception as exc:
+        if isinstance(exc, CancelledError):
+            status = 'cancelled'
         failure = {'type': type(exc).__name__, 'message': str(exc)}
         if args.debug:
             failure['traceback'] = traceback.format_exc()
@@ -267,7 +322,7 @@ def run(args):
         ax.legend(); fig.tight_layout(); fig.savefig(output/'loads.png', dpi=150); plt.close(fig)
     print(json.dumps({'status': status, 'mode': args.mode, 'output': str(output),
         'completedNativeFrames': len(rows), 'completedDurationS': summary['completedDurationS'], 'failure': failure}))
-    return 0 if status == 'completed' else 1
+    return 0 if status == 'completed' else 130 if status == 'cancelled' else 1
 
 
 def main():
@@ -287,7 +342,7 @@ def main():
                 'leftAndRightSolvedIndependently': False, 'flightOrHoverClaim': False,
             }
             summary['nativeRecordingCompletedBeforeOutputError'] = summary.get('status') == 'completed'
-            summary['status'] = 'failed'
+            summary['status'] = 'cancelled' if isinstance(exc, CancelledError) else 'failed'
             summary['failure'] = {'type': type(exc).__name__, 'message': str(exc)}
             if args.debug:
                 summary['failure']['traceback'] = traceback.format_exc()
@@ -295,7 +350,7 @@ def main():
         print(type(exc).__name__+': '+str(exc), file=sys.stderr)
         if args.debug:
             traceback.print_exc()
-        return 1
+        return 130 if isinstance(exc, CancelledError) else 1
 
 
 if __name__ == '__main__':
